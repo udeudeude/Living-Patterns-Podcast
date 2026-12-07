@@ -1,4 +1,5 @@
 name: Render sound-design listening comparison
+# Second attempt: corrected detection of short natural pauses.
 
 on:
   push:
@@ -18,8 +19,10 @@ jobs:
           fetch-depth: 0
       - name: Install audio production tools
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg
+          if ! command -v ffmpeg; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
           python3 -m pip install numpy
       - name: Render, analyze and validate 3 full-length audition mixes
         run: |
