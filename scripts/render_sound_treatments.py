@@ -191,8 +191,11 @@ def loop_field(raw, size):
         if start >= size:
             break
         stop = min(size, start + len(raw))
-        out[start:stop] += raw[:stop-start] * taper[:stop-start]
-        weights[start:stop] += taper[:stop-start]
+        window = taper[:stop-start].copy()
+        if i == 0:
+            window[:min(cross, len(window))] = 1.0
+        out[start:stop] += raw[:stop-start] * window
+        weights[start:stop] += window
     valid = weights > .001
     out[valid] /= weights[valid]
     if not np.all(valid[:size - cross]):
