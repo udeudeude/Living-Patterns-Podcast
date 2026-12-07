@@ -1,0 +1,54 @@
+name: Render sound-design listening comparison
+
+on:
+  push:
+    paths:
+      - ".github/workflows/render-sound-treatments.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install audio production tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python3 -m pip install numpy
+      - name: Render, analyze and validate 3 full-length audition mixes
+        run: |
+          set -euo pipefail
+          python3 scripts/render_sound_treatments.py
+          test "$(find auditions/sound-treatments -maxdepth 1 -name '*.mp3' | wc -l)" -eq 3
+          test -s auditions/sound-treatments/index.html
+          test -s auditions/sound-treatments/manifest.json
+          for audio in auditions/sound-treatments/*.mp3; do
+            echo "Audio verification: $audio"
+            ffprobe -v error -show_entries format=duration,size,bit_rate -of default=noprint_wrappers=1 "$audio"
+            ffmpeg -v error -xerror -i "$audio" -f null -
+          done
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          x=json.loads(Path('auditions/sound-treatments/manifest.json').read_text())['results']
+          assert len(x)==3
+          assert x[0]['seconds']+5 < x[1]['seconds'], x
+          assert all(z['edited_pauses'] >= 5 for z in x)
+          assert all(z['size_bytes']>650000 for z in x)
+          print('All audio duration, change and decode checks passed.')
+          PY
+      - name: Commit samples and retire one-off generation workflow
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/render-sound-treatments.yml
+          git add auditions/sound-treatments
+          git commit -m "Add three verified sound-design listening variants"
+          git push
