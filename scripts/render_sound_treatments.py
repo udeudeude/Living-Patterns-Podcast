@@ -87,15 +87,23 @@ def energy_and_speech(y):
         if prev - first >= 9:
             groups.append((first * HOP, (prev + 1) * HOP))
 
-    eligible = []
+    all_gaps = []
     for (_, end), (start, _) in zip(groups[:-1], groups[1:]):
         gap = (start - end) / FS
-        if 0.73 <= gap <= 8.0 and start < len(y) - 4 * FS:
-            eligible.append((end, start, gap))
-    print(f"Detected speech regions={len(groups)}, eligible intentional pauses={len(eligible)}, "
-          f"rms threshold={threshold:.4f}, pause examples={[round(p[2], 2) for p in eligible[:10]]}", flush=True)
+        if start < len(y) - 4 * FS:
+            all_gaps.append((end, start, gap))
+    # The legacy take contains relatively short clause rests rather than
+    # the provisional 1.35s / 4.5s editorial pause targets. Choose only
+    # its longest unvoiced intervals, never cut spoken material or breaths.
+    eligible = [p for p in all_gaps if p[2] >= .38 and p[0] > 3 * FS]
+    eligible = sorted(sorted(eligible, key=lambda p:p[2], reverse=True)[:14],
+                      key=lambda p:p[0])
+    print(f"Detected speech regions={len(groups)}, selected pauses={len(eligible)}, "
+          f"rms threshold={threshold:.4f}, largest available gaps="
+          f"{[round(p[2], 2) for p in sorted(all_gaps, key=lambda p:p[2], reverse=True)[:16]]}",
+          flush=True)
     if len(eligible) < 5:
-        raise RuntimeError("Too few eligible pauses; do not make inaudible/unsafe edits")
+        raise RuntimeError("Too few measured pauses to compare treatments safely")
     return eligible, threshold
 
 
@@ -107,9 +115,9 @@ def adjust_pauses(y, gaps, style):
 
     for index, (gap_start, gap_end, duration) in enumerate(gaps):
         if style == "close":
-            adjustment = -min(1.25, max(0.0, duration * 0.42))
+            adjustment = -min(1.25, max(0.0, duration * 0.60))
         elif style == "spacious":
-            adjustment = min(0.95, 0.25 + duration * 0.21)
+            adjustment = min(0.95, 0.45 + duration * 0.27)
         elif style == "rain":
             # Rhythm is distinct from both the compressed and expanded variants.
             adjustment = max(-0.12, min(0.28, (duration - 1.3) * 0.14))
@@ -118,7 +126,7 @@ def adjust_pauses(y, gaps, style):
 
         gap_s = gap_end - gap_start
         if adjustment < 0:
-            removal = min(int(-adjustment * FS), gap_s - int(.38 * FS))
+            removal = min(int(-adjustment * FS), gap_s - int(.32 * FS))
             if removal < int(.06 * FS):
                 continue
             # Only alter the low-energy centre of each pause, away from words.
