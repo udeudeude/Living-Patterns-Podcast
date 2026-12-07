@@ -1,0 +1,35 @@
+{
+  "source": "2026-08-21-give-the-pause-a-shape-title-first.mp3",
+  "field_recording": "https://commons.wikimedia.org/wiki/File:Rain.ogg",
+  "license": "public domain",
+  "artist": "\u30b8\u30c0\u30cd",
+  "results": [
+    {
+      "filename": "01-intimate.mp3",
+      "label": "Intimate",
+      "description": "A closer, less hesitant reading. Shorter rests and no added atmosphere.",
+      "seconds": 114.42,
+      "edited_pauses": 12,
+      "total_pause_change_seconds": -3.42,
+      "size_bytes": 1373980
+    },
+    {
+      "filename": "02-spacious.mp3",
+      "label": "Spacious",
+      "description": "Room to think. Longer intentional rests; no decorative environmental recording.",
+      "seconds": 125.35,
+      "edited_pauses": 12,
+      "total_pause_change_seconds": 7.51,
+      "size_bytes": 1505010
+    },
+    {
+      "filename": "03-rain-at-the-window.mp3",
+      "label": "Rain at the window",
+      "description": "More variable breathing spaces, with real rain emerging in pauses and receding beneath the voice.",
+      "seconds": 119.88,
+      "edited_pauses": 12,
+      "total_pause_change_seconds": -0.36,
+      "size_bytes": 1439495
+    }
+  ]
+}
