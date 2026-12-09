@@ -16,8 +16,8 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "2026-08-21-give-the-pause-a-shape-title-first.mp3"
-OUT = ROOT / "auditions" / "sound-treatments"
+SOURCE = ROOT / "2026-08-18-begin-with-the-place-that-already-works-remastered-title-first.mp3"
+OUT = ROOT / "auditions" / "sound-treatments-remastered"
 RAIN_URL = "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rain.ogg"
 RAIN_PAGE = "https://commons.wikimedia.org/wiki/File:Rain.ogg"
 FS = 24000
@@ -92,7 +92,7 @@ def energy_and_speech(y):
         gap = (start - end) / FS
         if start < len(y) - 4 * FS:
             all_gaps.append((end, start, gap))
-    # The legacy take contains relatively short clause rests rather than
+    # The approved remastered take may contain relatively short clause rests rather than
     # the provisional 1.35s / 4.5s editorial pause targets. Choose only
     # its longest unvoiced intervals, never cut spoken material or breaths.
     eligible = [p for p in all_gaps if p[2] >= .38 and p[0] > 3 * FS]
@@ -243,15 +243,15 @@ def main():
     if not SOURCE.exists():
         raise RuntimeError(f"Published source missing: {SOURCE}")
     base = decode(SOURCE)
-    if not 115 < len(base)/FS < 123:
+    if not 120 < len(base)/FS < 132:
         raise RuntimeError(f"Episode source duration changed: {len(base)/FS:.2f}s")
     gaps, threshold = energy_and_speech(base)
     results = []
     choices = [
-        ("01-intimate", "close", "Intimate", "A closer, less hesitant reading. Shorter rests and no added atmosphere."),
-        ("02-spacious", "spacious", "Spacious", "Room to think. Longer intentional rests; no decorative environmental recording."),
+        ("01-intimate", "close", "Intimate", "Tighter pauses, using the already-approved remastered voice and its original subtle garden atmosphere."),
+        ("02-spacious", "spacious", "Spacious", "Longer intentional rests, retaining the same remastered voice and existing garden ambience."),
         ("03-rain-at-the-window", "rain", "Rain at the window",
-         "More variable breathing spaces, with real rain emerging in pauses and receding beneath the voice."),
+         "Measured rests and quiet real rainfall over the original gentle garden ambience, dynamically lowered beneath the approved narration."),
     ]
     with tempfile.TemporaryDirectory() as temp:
         field = get_rain(temp)
@@ -309,11 +309,11 @@ a{color:inherit}
 </style></head><body><main>
 <p class="eyebrow">Unlisted listening room · Sound-design test</p>
 <h1>Three ways to hear the same reflection</h1>
-<p><strong>Give the pause a shape</strong>, episode 3. The same approved narrator and
+<p><strong>Begin with the place that already works</strong>, episode 1. The exact approved remastered narration and
 the same complete spoken words in all three recordings. These are full-length
 sound treatments, not new episodes.</p>
 <p>Compare the space between ideas, the degree of intimacy, and whether the
-environment feels meaningful or intrudes on your attention. Headphones may
+environment feels meaningful or intrudes on your attention. The original garden ambience is embedded in the remastered episode and remains in every mix. Headphones may
 make the differences clearer. The podcast itself is unchanged.</p>
 """ + cards + """
 <footer>
@@ -326,7 +326,10 @@ thirty seconds of each. The same mastering loudness target was used.</p>
 </footer></main></body></html>"""
     (OUT / "index.html").write_text(page, encoding="utf-8")
     (OUT / "manifest.json").write_text(json.dumps({
-        "source":SOURCE.name,"field_recording":RAIN_PAGE,
+        "source":SOURCE.name,
+        "source_sha256":hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
+        "voice_provenance":"Episode 1 published remastered title-first master; no speech resynthesis",
+        "field_recording":RAIN_PAGE,
         "license":"public domain","artist":"ジダネ",
         "results":results}, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(results, indent=2), flush=True)
