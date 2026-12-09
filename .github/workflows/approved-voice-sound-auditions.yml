@@ -1,0 +1,58 @@
+name: Rebuild sound auditions from approved narrator
+
+on:
+  push:
+    paths:
+      - .github/workflows/approved-voice-sound-auditions.yml
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install mixing tools
+        run: |
+          if ! command -v ffmpeg; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+          python3 -m pip install numpy
+      - name: Render sound comparison with approved source audio
+        run: |
+          set -euo pipefail
+          python3 scripts/render_sound_treatments.py
+          test "$(find auditions/sound-treatments-remastered -maxdepth 1 -name '*.mp3' | wc -l)" -eq 3
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          p=Path("auditions/sound-treatments-remastered/manifest.json")
+          m=json.loads(p.read_text())
+          source=Path("2026-08-18-begin-with-the-place-that-already-works-remastered-title-first.mp3")
+          assert m["source"] == source.name
+          assert m["source_sha256"] == hashlib.sha256(source.read_bytes()).hexdigest()
+          assert len(m["results"]) == 3
+          assert m["results"][1]["seconds"]-m["results"][0]["seconds"] > 5
+          assert all(item["edited_pauses"] >= 5 for item in m["results"])
+          for item in m["results"]:
+            assert (p.parent/item["filename"]).stat().st_size > 650000
+          print("Approved remastered voice, source integrity and mix differences verified.")
+          PY
+          for audio in auditions/sound-treatments-remastered/*.mp3; do
+            ffprobe -v error -show_entries format=duration,bit_rate -of default=noprint_wrappers=1 "$audio"
+            ffmpeg -v error -xerror -i "$audio" -f null -
+          done
+      - name: Save three mixes and remove one-time workflow
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/approved-voice-sound-auditions.yml
+          git add auditions/sound-treatments-remastered/
+          git commit -m "Add corrected sound comparison using remastered approved narrator"
+          git push
