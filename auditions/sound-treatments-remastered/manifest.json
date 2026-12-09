@@ -1,0 +1,37 @@
+{
+  "source": "2026-08-18-begin-with-the-place-that-already-works-remastered-title-first.mp3",
+  "source_sha256": "24e80d22c726d0e3681a8fac177cd409a7e4c8b817d5e20a2a1536590a309fa9",
+  "voice_provenance": "Episode 1 published remastered title-first master; no speech resynthesis",
+  "field_recording": "https://commons.wikimedia.org/wiki/File:Rain.ogg",
+  "license": "public domain",
+  "artist": "\u30b8\u30c0\u30cd",
+  "results": [
+    {
+      "filename": "01-intimate.mp3",
+      "label": "Intimate",
+      "description": "Tighter pauses, using the already-approved remastered voice and its original subtle garden atmosphere.",
+      "seconds": 113.98,
+      "edited_pauses": 14,
+      "total_pause_change_seconds": -9.74,
+      "size_bytes": 1368651
+    },
+    {
+      "filename": "02-spacious.mp3",
+      "label": "Spacious",
+      "description": "Longer intentional rests, retaining the same remastered voice and existing garden ambience.",
+      "seconds": 134.32,
+      "edited_pauses": 14,
+      "total_pause_change_seconds": 10.6,
+      "size_bytes": 1612530
+    },
+    {
+      "filename": "03-rain-at-the-window.mp3",
+      "label": "Rain at the window",
+      "description": "Measured rests and quiet real rainfall over the original gentle garden ambience, dynamically lowered beneath the approved narration.",
+      "seconds": 126.57,
+      "edited_pauses": 14,
+      "total_pause_change_seconds": 0.45,
+      "size_bytes": 1519743
+    }
+  ]
+}
