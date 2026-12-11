@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "recorded_at": "2026-12-11",
   "context": "Living Patterns podcast atmosphere choices. This records listener sound preferences; no replacement of published audio is authorized by this document.",
   "policy": {
@@ -8,7 +8,8 @@
     "future_goal": "Maintain multiple distinct bird recordings, an evolving library of peaceful human and urban spaces, and gentle environmental sound throughout silent intervals.",
     "mix_policy": "Aim for near-inaudible ambience beneath speech, subtly perceptible during pauses. Do not treat occasional louder preview volume as production mix. Avoid noise-like rainfall, intrusive transients and intelligible conversations. Retain aural continuity through pauses.",
     "narration_reference": "Spacious treatment approved for pacing; adapt pause durations to meaning rather than applying fixed times.",
-    "use_gate": "KEEP means user liked the source. Production mastering, suitable segments, seamless looping and voice-ducked listening tests must still be completed."
+    "use_gate": "KEEP means user liked the source. Production mastering, suitable segments, seamless looping and voice-ducked listening tests must still be completed.",
+    "candidate_handling": "KEEP means the source was liked, not that a final audio mix is accepted. MAYBE sources require specific further approval before use. REJECT sources must not be included."
   },
   "kept_sources": [
     {
@@ -106,6 +107,84 @@
       "source_url": "https://freesound.org/people/amholma/sounds/376802/",
       "license": "CC0",
       "review": "KEEP"
+    },
+    {
+      "key": "nashville-park-birds",
+      "label": "Morning birds in a Nashville city park",
+      "category": "birdsong_park",
+      "creator": "BenHarmSound",
+      "source_url": "https://freesound.org/people/BenHarmSound/sounds/805671/",
+      "sound_id": 805671,
+      "duration": "2:05",
+      "license": "CC0",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11",
+      "production_note": "Source approved by listener, not yet approved as a narration-level mix. Select appropriate segments and maintain a quiet continuous atmosphere."
+    },
+    {
+      "key": "french-park-birds",
+      "label": "Birdsong in a French park",
+      "category": "birdsong_park",
+      "creator": "ValentinPetiteau",
+      "source_url": "https://freesound.org/people/ValentinPetiteau/sounds/563547/",
+      "sound_id": 563547,
+      "duration": "1:34",
+      "license": "CC0",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11",
+      "production_note": "Source approved by listener, not yet approved as a narration-level mix. Select appropriate segments and maintain a quiet continuous atmosphere."
+    },
+    {
+      "key": "leipzig-park-woodpeckers",
+      "label": "Woodpeckers in a Leipzig park",
+      "category": "birdsong_park",
+      "creator": "Garuda1982",
+      "source_url": "https://freesound.org/people/Garuda1982/sounds/631584/",
+      "sound_id": 631584,
+      "duration": "14:07",
+      "license": "CC0",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11",
+      "production_note": "Source approved by listener, not yet approved as a narration-level mix. Select appropriate segments and maintain a quiet continuous atmosphere."
+    },
+    {
+      "key": "distant-playground",
+      "label": "Children playing quietly in the distance",
+      "category": "human_outdoor",
+      "creator": "CheatinSloth",
+      "source_url": "https://freesound.org/people/CheatinSloth/sounds/738778/",
+      "sound_id": 738778,
+      "duration": "1:21",
+      "license": "CC0",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11",
+      "production_note": "Source approved by listener, not yet approved as a narration-level mix. Select appropriate segments and maintain a quiet continuous atmosphere."
+    },
+    {
+      "key": "central-park-playground",
+      "label": "New York's Central Park near a playground",
+      "category": "human_outdoor",
+      "creator": "janislylove",
+      "source_url": "https://freesound.org/people/janislylove/sounds/427873/",
+      "sound_id": 427873,
+      "duration": "2:21",
+      "license": "CC0",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11",
+      "production_note": "Source approved by listener, not yet approved as a narration-level mix. Select appropriate segments and maintain a quiet continuous atmosphere."
+    },
+    {
+      "key": "light-rain-robin-children",
+      "label": "Robin, light spring rain, distant children",
+      "category": "human_outdoor",
+      "creator": "kvgarlic",
+      "source_url": "https://freesound.org/people/kvgarlic/sounds/807419/",
+      "sound_id": 807419,
+      "duration": "3:10",
+      "license": "CC0",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11",
+      "production_note": "Source approved by listener, not yet approved as a narration-level mix. Select appropriate segments and maintain a quiet continuous atmosphere."
     }
   ],
   "rejected": [
@@ -127,7 +206,9 @@
       "source_url": "https://freesound.org/people/BenHarmSound/sounds/805671/",
       "license": "CC0",
       "description": "Morning birdsong recorded with a stereo pair of microphones in a Nashville city park.",
-      "caution": "Watch for gusts or repeated piercing calls; does it feel distinct from the original garden?"
+      "caution": "Watch for gusts or repeated piercing calls; does it feel distinct from the original garden?",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11"
     },
     {
       "id": 563547,
@@ -138,7 +219,9 @@
       "source_url": "https://freesound.org/people/ValentinPetiteau/sounds/563547/",
       "license": "CC0",
       "description": "French city park early in the morning, several European birds and a light breeze.",
-      "caution": "Listen for intrusive wind and louder crows."
+      "caution": "Listen for intrusive wind and louder crows.",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11"
     },
     {
       "id": 631584,
@@ -149,7 +232,9 @@
       "source_url": "https://freesound.org/people/Garuda1982/sounds/631584/",
       "license": "CC0",
       "description": "Extended field recording of spring birds, including woodpeckers, in a Leipzig park.",
-      "caution": "Woodpecker tapping may be too rhythmic or assertive for a quiet reflection."
+      "caution": "Woodpecker tapping may be too rhythmic or assertive for a quiet reflection.",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11"
     },
     {
       "id": 738778,
@@ -160,7 +245,9 @@
       "source_url": "https://freesound.org/people/CheatinSloth/sounds/738778/",
       "license": "CC0",
       "description": "A distant daycare playground with soft outdoor activity and gentle wind; the recordist notes no intrusive cars.",
-      "caution": "Check for shrill calls or intelligible children's voices."
+      "caution": "Check for shrill calls or intelligible children's voices.",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11"
     },
     {
       "id": 427873,
@@ -171,7 +258,9 @@
       "source_url": "https://freesound.org/people/janislylove/sounds/427873/",
       "license": "CC0",
       "description": "A spring afternoon in Central Park: nearby path, distant children at play, passersby.",
-      "caution": "Recorder is closer to the play area; laughter and shrieks may dominate."
+      "caution": "Recorder is closer to the play area; laughter and shrieks may dominate.",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11"
     },
     {
       "id": 807419,
@@ -182,7 +271,9 @@
       "source_url": "https://freesound.org/people/kvgarlic/sounds/807419/",
       "license": "CC0",
       "description": "A light unexpected shower in small-town Illinois, with a robin singing and children occasionally heard in a nearby park.",
-      "caution": "Potentially ideal blended atmosphere, but check rain's texture and occasional loud calls."
+      "caution": "Potentially ideal blended atmosphere, but check rain's texture and occasional loud calls.",
+      "review": "KEEP",
+      "reviewed_at": "2026-12-11"
     },
     {
       "id": 849952,
@@ -193,7 +284,33 @@
       "source_url": "https://freesound.org/people/kayaker25/sounds/849952/",
       "license": "CC0",
       "description": "Soft crowd murmur, indistinct voices, gentle footsteps near shops and cafés.",
-      "caution": "The voices should remain indistinct, and the street should feel peaceful rather than congested."
+      "caution": "The voices should remain indistinct, and the street should feel peaceful rather than congested.",
+      "review": "MAYBE",
+      "reviewed_at": "2026-12-11",
+      "usable_window_for_further_review_seconds": {
+        "start": 0,
+        "end": 130
+      },
+      "review_note": "Listener found microphone wind noise too loud and distracting after approximately 2:10. Do not use audio after 130 seconds. The 0–2:10 segment remains MAYBE, not approved."
     }
-  ]
+  ],
+  "round_two_review": {
+    "reviewed_at": "2026-12-11",
+    "kept_sound_ids": [
+      805671,
+      563547,
+      631584,
+      738778,
+      427873,
+      807419
+    ],
+    "maybe_sound_ids": [
+      849952
+    ],
+    "rejected_sound_ids": [],
+    "not_selected_sound_ids": [],
+    "comments": {
+      "849952": "MAYBE, usable only for further audition before approximately 2:10 (130 seconds). After that, objectionable wind noise on microphone. Do not use beyond 130 seconds."
+    }
+  }
 }
