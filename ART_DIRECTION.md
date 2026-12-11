@@ -1,0 +1,59 @@
+# Living Patterns: provisional cover art direction
+
+Status: art direction chosen, **rendering pending**. Do not change the published
+cover metadata until the proposed artwork is physically available, inspected
+at full size and thumbnail size, and approved.
+
+## Reference: Alexander's book-design grammar
+
+Visual sources:
+- *A Pattern Language* (1977), original cover and title page:
+  https://christopher-alexander-ces-archive.org/book/a-pattern-language/
+- *A Pattern Language* original cover emblem study:
+  https://christopher-alexander-ces-archive.org/drawing/a-pattern-language-book-logo-option/
+- *The Timeless Way of Building* (1979), typography, red roundel and broad margins.
+- *The Nature of Order* (2002–2005), framed, ceremonially ordered covers:
+  https://christopher-alexander-ces-archive.org/book/the-nature-of-order-an-essay-on-the-art-of-building-and-the-nature-of-the-universe-book-one-the-phenomenon-of-life/
+
+The design should interpret Alexander's restrained bookmaking rather than
+duplicate any jacket, title typography or compositional proportions verbatim.
+
+## Required central image
+
+Use the actual 422×422 user-supplied pale-paper/red-ink illustration of a
+village beside water, framed by two red concentric circles. It is the
+central symbol and should remain faithfully reproduced, without recoloring,
+overpainting, cropping its ring, flattening the worn print texture, or
+replacing the human structures. **The user supplied this image on
+11 December 2026**. The original asset must be retained as a source.
+
+## Layout for 3000×3000 artwork
+
+- A warm ivory field, matching the image's paper rather than surrounding it
+  with a high-contrast white square.
+- At the top, exceptionally legible **LIVING PATTERNS** set in an old-style
+  book serif, modest tracking, not a modern sans-serif logo.
+- The supplied **circular engraving in the central field**, large enough to
+  read as the organizing emblem while allowing breathing room for the title.
+- One thin vermilion outline or pair of understated fine rules at the edge;
+  avoid ornamental additions that compete with the image's existing double
+  ring.
+- Generous asymmetry is acceptable only if it visibly improves balance; the
+  initial proposal should be sober, centered, and calm.
+- At the foot, a small line of readable supplementary text, if useful,
+  but no invented publisher, estate endorsement, or faux Alexander imprint.
+- Printed-ink red, near-black book typography, paper cream. No gradients,
+  photographic effects, glossy bevels, fake embossing, or unrelated symbols.
+- The title must be recognizable at 80×80 pixels and retain a trace of
+  the engraving at 150×150. Keep the central image unclipped.
+
+## Acceptance
+
+Inspect the cover at 3000px and at 150px and 80px. Confirm that the
+center image is the actual supplied image, the double ring is intact,
+letters are spelled correctly, and this remains an independent
+podcast influenced by Alexander, not an edition of his books.
+
+Publishing this design requires the final actual JPG/PNG asset and an
+explicit source provenance/rights check. The existing published cover
+remains in place until these conditions are satisfied.

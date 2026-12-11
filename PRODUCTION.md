@@ -58,6 +58,58 @@ subsections of 0:10–7:50 for different reflections, rather than using one fixe
 clip. Source approval is not final mix approval; audition any edited atmosphere
 with narration before production.
 
+## Six-episode master standard: Spacious, voice-correct, complete sentences
+
+The production source for future narration is **Kokoro 0.9.4** with British
+English pipeline `lang_code="b"`, the user-selected **`bm_george`** voice,
+and `speed=0.88`. Episodes 3–6 must be **revoiced from the canonical script**;
+their older robotic audio must not be reused as a source for future masters.
+Episodes 1–2 already have user-approved remastered narration; the new
+production renderer uses the same narrator for consistency across six episodes.
+
+To avoid the model's rising pitch on incomplete headings, every spoken block
+is an independent grammatical sentence. In the six released reflections,
+the isolated **“A small practice”** is replaced by **“Here's a small practice
+to try.”** The change is to the text fed to synthesis, not post-synthesis pitch.
+The title-first opening remains mandatory, with no spoken show title.
+
+**Timing:** the listener approved the **Spacious** comparison, not a fixed
+length for every pause. The new six-episode reference starts with a short
+0.6-second margin, approximately 2.15 seconds following the episode title,
+roughly 1.85–2.2 seconds between paragraphs, a more substantial approximately
+4.35-second transition into the closing invitation, 2.25 seconds after the
+complete closing label, and 4.5 seconds of fading environment at the end.
+Pauses may be customized where the meaning calls for it. Avoid dropping
+silence abruptly, especially when it would imply the episode has ended.
+
+**Mix:** the field-recording bed is genuinely present throughout each speech
+pause, ducked about 12 dB beneath the voice. Its approximate background
+level during rests varies by source from -43.5 to -51 dBFS RMS, not the
+earlier overly loud noise-like rain. Mix target is -16 LUFS integrated and
+a -1.5 dB true-peak ceiling, encoded as 44.1 kHz stereo 128 kbps MP3.
+No music; no artificial pitch correction; no broadband synthetic weather.
+
+**Six distinct source assignments for production:**
+
+1. Original ezwa garden birds.
+2. Berlin café, from within 0:10–7:50, with a different source start than later uses.
+3. Rain softly striking a windowpane.
+4. Small indoor fireplace.
+5. New York Central Park near the distant children's playground.
+6. Original credited English garden by philipquintonsound.
+
+All six selected records are in `data/atmosphere-library.json`. Their source
+files and recording-window boundaries must be checked during generation, and
+source attribution must accompany the published metadata. Ambient level
+must be re-evaluated by listening with the narration; a source's approval
+is not blanket approval of an arbitrary mix.
+
+**Verification gate:** Before replacing a published recording, verify all
+six voice assignments, spoken text, full audio decoding, mastering, distinct
+environments, licensing, file checksums, and feed consistency. Then listen
+to representative episodes on a phone speaker, headphones, and a regular
+speaker. Do not equate acoustic checks with attentive listening.
+
 ## Ambience families
 
 Do not use garden birds as a universal wallpaper. Build a small, licensed library and choose from it sparingly:
