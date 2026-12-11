@@ -45,9 +45,14 @@ merely to make the library Creative Commons Zero. The listener also selected a
 third bird setting, Berlin dawn, and wants additional varied birdsong plus calm,
 inhabited urban or human spaces, including children playing in the distance.
 
-The listener has kept seven initial audition sources and rejected the Polish
-forest loop. See `data/atmosphere-library.json` for the exact decisions,
-recording URLs and terms, source windows, and new candidates being auditioned.
+The listener kept seven sources from the first audition and six more from the
+second, in addition to both original bird recordings: **15 retained sources**.
+The Polish forest loop was rejected. The round-two pedestrian street remains
+**MAYBE**, not approved: wind hitting the microphone becomes distracting after
+approximately **2:10**. Never use material after 130 seconds from that recording;
+even the earlier passage needs further listener approval. See
+`data/atmosphere-library.json` for the exact decisions, recording URLs, license
+terms, source windows, and provenance.
 **The Berlin café source must exclude 0:00–0:10 and 7:50–end**; choose different
 subsections of 0:10–7:50 for different reflections, rather than using one fixed
 clip. Source approval is not final mix approval; audition any edited atmosphere
