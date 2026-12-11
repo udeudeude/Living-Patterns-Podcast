@@ -1,0 +1,118 @@
+{
+  "purpose": "Audio-source screening for Living Patterns; raw Freesound previews, not mastered mixes. All items are provisional pending listener review.",
+  "reviewed_date": "2026-12-11",
+  "candidate_licenses": "Creative Commons Zero 1.0",
+  "candidates": [
+    {
+      "sound_id": 457616,
+      "category": "birds",
+      "title": "Early Summer Morning Ambience with Birds, Berlin",
+      "creator": "Pfannkuchn",
+      "source_url": "https://freesound.org/people/Pfannkuchn/sounds/457616/",
+      "duration_seconds": 218.971,
+      "license": "CC0 1.0",
+      "note": "Quiet urban dawn birds, distant city",
+      "risk": "urban drone"
+    },
+    {
+      "sound_id": 723913,
+      "category": "birds",
+      "title": "Forest birds - ambient seamless loop",
+      "creator": "Magnesus",
+      "source_url": "https://freesound.org/people/Magnesus/sounds/723913/",
+      "duration_seconds": 27.051,
+      "license": "CC0 1.0",
+      "note": "Looped Polish woodland birds",
+      "risk": "repetitiveness"
+    },
+    {
+      "sound_id": 849799,
+      "category": "rain",
+      "title": "Rain falling - Awning",
+      "creator": "prtsfr",
+      "source_url": "https://freesound.org/people/prtsfr/sounds/849799/",
+      "duration_seconds": 52.776,
+      "license": "CC0 1.0",
+      "note": "Light awning rain",
+      "risk": "harsh impacts"
+    },
+    {
+      "sound_id": 648529,
+      "category": "rain",
+      "title": "RAIN on glass window.wav",
+      "creator": "nicoproson",
+      "source_url": "https://freesound.org/people/nicoproson/sounds/648529/",
+      "duration_seconds": 173.931,
+      "license": "CC0 1.0",
+      "note": "Light indoor window rain",
+      "risk": "piercing glass pings"
+    },
+    {
+      "sound_id": 396678,
+      "category": "people",
+      "title": "Quiet Berlin Cafe 1.wav",
+      "creator": "dbspin",
+      "source_url": "https://freesound.org/people/dbspin/sounds/396678/",
+      "duration_seconds": 507.394,
+      "license": "CC0 1.0",
+      "note": "Quiet Berlin cafe",
+      "risk": "intelligible chatter"
+    },
+    {
+      "sound_id": 846213,
+      "category": "people",
+      "title": "Rail Station, Hall Chatter, Rain Splashing",
+      "creator": "one_moment",
+      "source_url": "https://freesound.org/people/one_moment/sounds/846213/",
+      "duration_seconds": 162.116,
+      "license": "CC0 1.0",
+      "note": "Station hall chatter in rain, NOT a cafe at station",
+      "risk": "voice/announcements"
+    },
+    {
+      "sound_id": 444920,
+      "category": "interior",
+      "title": "Fire crackling in fireplace",
+      "creator": "NomadApe",
+      "source_url": "https://freesound.org/people/NomadApe/sounds/444920/",
+      "duration_seconds": 71.238,
+      "license": "CC0 1.0",
+      "note": "Indoor small fireplace",
+      "risk": "sharp pops"
+    },
+    {
+      "sound_id": 376802,
+      "category": "water",
+      "title": "Waves Up Close",
+      "creator": "amholma",
+      "source_url": "https://freesound.org/people/amholma/sounds/376802/",
+      "duration_seconds": 64.107,
+      "license": "CC0 1.0",
+      "note": "Natural shore at Destin, Florida",
+      "risk": "broadband surge"
+    }
+  ],
+  "existing_sources": [
+    {
+      "episodes": [
+        1,
+        2
+      ],
+      "title": "Birds singing in garden",
+      "creator": "ezwa",
+      "origin": "PDSounds; available via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg",
+      "license": "Public domain"
+    },
+    {
+      "episodes": [
+        6
+      ],
+      "title": "English garden, early morning, spring, quiet, birds, dawn chorus",
+      "creator": "philipquintonsound",
+      "origin": "Freesound",
+      "url": "https://freesound.org/people/philipquintonsound/sounds/820343/",
+      "license": "CC BY 4.0"
+    }
+  ]
+}
