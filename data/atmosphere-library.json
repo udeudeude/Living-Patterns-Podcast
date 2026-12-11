@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "recorded_at": "2026-12-11",
+  "context": "Living Patterns podcast atmosphere choices. This records listener sound preferences; no replacement of published audio is authorized by this document.",
+  "policy": {
+    "keep_original_birds": true,
+    "license_policy": "Preserve excellent sounds under public domain, CC0 or CC BY (with required attribution); do not replace solely to make everything CC0.",
+    "future_goal": "Maintain multiple distinct bird recordings, an evolving library of peaceful human and urban spaces, and gentle environmental sound throughout silent intervals.",
+    "mix_policy": "Aim for near-inaudible ambience beneath speech, subtly perceptible during pauses. Do not treat occasional louder preview volume as production mix. Avoid noise-like rainfall, intrusive transients and intelligible conversations. Retain aural continuity through pauses.",
+    "narration_reference": "Spacious treatment approved for pacing; adapt pause durations to meaning rather than applying fixed times.",
+    "use_gate": "KEEP means user liked the source. Production mastering, suitable segments, seamless looping and voice-ducked listening tests must still be completed."
+  },
+  "kept_sources": [
+    {
+      "key": "garden-birds-ezwa",
+      "label": "Birds singing in garden",
+      "category": "birdsong",
+      "creator": "ezwa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg",
+      "license": "public domain",
+      "license_url": null,
+      "origin": "PDSounds, archived on Wikimedia Commons",
+      "already_used_in_episodes": [
+        1,
+        2
+      ],
+      "review": "retained original"
+    },
+    {
+      "key": "garden-dawn-philipquintonsound",
+      "label": "English garden, early morning, spring",
+      "category": "birdsong",
+      "creator": "philipquintonsound",
+      "source_url": "https://freesound.org/people/philipquintonsound/sounds/820343/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "already_used_in_episodes": [
+        6
+      ],
+      "review": "retained original; preserve credit"
+    },
+    {
+      "key": "berlin-dawn",
+      "label": "Before dawn in Berlin",
+      "category": "birdsong_urban",
+      "creator": "Pfannkuchn",
+      "source_url": "https://freesound.org/people/Pfannkuchn/sounds/457616/",
+      "license": "CC0",
+      "review": "KEEP"
+    },
+    {
+      "key": "awning-rain",
+      "label": "Light rain on an awning",
+      "category": "rain",
+      "creator": "prtsfr",
+      "source_url": "https://freesound.org/people/prtsfr/sounds/849799/",
+      "license": "CC0",
+      "review": "KEEP"
+    },
+    {
+      "key": "window-rain",
+      "label": "Rain on the windowpane",
+      "category": "rain",
+      "creator": "nicoproson",
+      "source_url": "https://freesound.org/people/nicoproson/sounds/648529/",
+      "license": "CC0",
+      "review": "KEEP"
+    },
+    {
+      "key": "berlin-cafe",
+      "label": "A quiet Berlin café",
+      "category": "human_interiors",
+      "creator": "dbspin",
+      "source_url": "https://freesound.org/people/dbspin/sounds/396678/",
+      "license": "CC0",
+      "review": "KEEP",
+      "approved_source_window_seconds": {
+        "start": 10,
+        "end": 470
+      },
+      "selection_note": "Exclude first 10 seconds and everything after 7:50; choose varied passages within that window across episodes rather than using one identical excerpt."
+    },
+    {
+      "key": "station-hall",
+      "label": "Railway hall in the rain",
+      "category": "human_urban",
+      "creator": "one_moment",
+      "source_url": "https://freesound.org/people/one_moment/sounds/846213/",
+      "license": "CC0",
+      "review": "KEEP"
+    },
+    {
+      "key": "fireplace",
+      "label": "A small indoor fire",
+      "category": "fire",
+      "creator": "NomadApe",
+      "source_url": "https://freesound.org/people/NomadApe/sounds/444920/",
+      "license": "CC0",
+      "review": "KEEP"
+    },
+    {
+      "key": "florida-waves",
+      "label": "Small waves on a Florida shore",
+      "category": "shoreline",
+      "creator": "amholma",
+      "source_url": "https://freesound.org/people/amholma/sounds/376802/",
+      "license": "CC0",
+      "review": "KEEP"
+    }
+  ],
+  "rejected": [
+    {
+      "label": "Birds in a Polish forest",
+      "sound_id": 723913,
+      "creator": "Magnesus",
+      "source_url": "https://freesound.org/people/Magnesus/sounds/723913/",
+      "decision": "REJECT"
+    }
+  ],
+  "additional_candidates": [
+    {
+      "id": 805671,
+      "label": "Morning birds in a Nashville city park",
+      "type": "More birdsong",
+      "creator": "BenHarmSound",
+      "duration": "2:05",
+      "source_url": "https://freesound.org/people/BenHarmSound/sounds/805671/",
+      "license": "CC0",
+      "description": "Morning birdsong recorded with a stereo pair of microphones in a Nashville city park.",
+      "caution": "Watch for gusts or repeated piercing calls; does it feel distinct from the original garden?"
+    },
+    {
+      "id": 563547,
+      "label": "Birdsong in a French park",
+      "type": "More birdsong",
+      "creator": "ValentinPetiteau",
+      "duration": "1:34",
+      "source_url": "https://freesound.org/people/ValentinPetiteau/sounds/563547/",
+      "license": "CC0",
+      "description": "French city park early in the morning, several European birds and a light breeze.",
+      "caution": "Listen for intrusive wind and louder crows."
+    },
+    {
+      "id": 631584,
+      "label": "Woodpeckers in a Leipzig park",
+      "type": "More birdsong",
+      "creator": "Garuda1982",
+      "duration": "14:07",
+      "source_url": "https://freesound.org/people/Garuda1982/sounds/631584/",
+      "license": "CC0",
+      "description": "Extended field recording of spring birds, including woodpeckers, in a Leipzig park.",
+      "caution": "Woodpecker tapping may be too rhythmic or assertive for a quiet reflection."
+    },
+    {
+      "id": 738778,
+      "label": "Children playing quietly in the distance",
+      "type": "Human settings",
+      "creator": "CheatinSloth",
+      "duration": "1:21",
+      "source_url": "https://freesound.org/people/CheatinSloth/sounds/738778/",
+      "license": "CC0",
+      "description": "A distant daycare playground with soft outdoor activity and gentle wind; the recordist notes no intrusive cars.",
+      "caution": "Check for shrill calls or intelligible children's voices."
+    },
+    {
+      "id": 427873,
+      "label": "New York's Central Park near a playground",
+      "type": "Human settings",
+      "creator": "janislylove",
+      "duration": "2:21",
+      "source_url": "https://freesound.org/people/janislylove/sounds/427873/",
+      "license": "CC0",
+      "description": "A spring afternoon in Central Park: nearby path, distant children at play, passersby.",
+      "caution": "Recorder is closer to the play area; laughter and shrieks may dominate."
+    },
+    {
+      "id": 807419,
+      "label": "Robin, light spring rain, distant children",
+      "type": "Human settings",
+      "creator": "kvgarlic",
+      "duration": "3:10",
+      "source_url": "https://freesound.org/people/kvgarlic/sounds/807419/",
+      "license": "CC0",
+      "description": "A light unexpected shower in small-town Illinois, with a robin singing and children occasionally heard in a nearby park.",
+      "caution": "Potentially ideal blended atmosphere, but check rain's texture and occasional loud calls."
+    },
+    {
+      "id": 849952,
+      "label": "A calm pedestrian street",
+      "type": "Human settings",
+      "creator": "kayaker25",
+      "duration": "4:38",
+      "source_url": "https://freesound.org/people/kayaker25/sounds/849952/",
+      "license": "CC0",
+      "description": "Soft crowd murmur, indistinct voices, gentle footsteps near shops and cafés.",
+      "caution": "The voices should remain indistinct, and the street should feel peaceful rather than congested."
+    }
+  ]
+}

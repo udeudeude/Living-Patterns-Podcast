@@ -23,6 +23,36 @@ The narrator is the approved Kokoro `bm_george` voice and is not open for voice 
 
 The ambience bed should be quiet enough to disappear beneath attentive speech and become perceptible mainly in the breathing spaces. Duck ambience beneath narration rather than competing with it.
 
+## Approved atmosphere direction (11 December 2026)
+
+The listener selected the **Spacious** treatment for pacing. Keep the established
+Kokoro `bm_george` narration; pace each paragraph and major transition according
+to its meaning rather than repeating a fixed measured interval.
+
+**Quiet ambience should continue through pauses** so that a rest in the speech
+sounds deliberate rather than as if the episode has ended. The recording should
+be a living environment, almost imperceptible beneath the narrator and gently
+perceptible in silence, not a loud loop, a burst of noise, or music. Avoid harsh
+rain resembling static, unnaturally repetitive bird calls, obtrusive fireplace
+pops, and intelligible competing voices. The sound-design audition's rain mix
+was rejected as too loud and too noise-like; this does not disqualify the two
+newly selected natural rain source recordings.
+
+Preserve **both original bird recordings**: ezwa's public-domain garden recording
+and philipquintonsound's English dawn garden recording under Creative Commons
+Attribution 4.0, with its required credit. Do not replace a good recording
+merely to make the library Creative Commons Zero. The listener also selected a
+third bird setting, Berlin dawn, and wants additional varied birdsong plus calm,
+inhabited urban or human spaces, including children playing in the distance.
+
+The listener has kept seven initial audition sources and rejected the Polish
+forest loop. See `data/atmosphere-library.json` for the exact decisions,
+recording URLs and terms, source windows, and new candidates being auditioned.
+**The Berlin café source must exclude 0:00–0:10 and 7:50–end**; choose different
+subsections of 0:10–7:50 for different reflections, rather than using one fixed
+clip. Source approval is not final mix approval; audition any edited atmosphere
+with narration before production.
+
 ## Ambience families
 
 Do not use garden birds as a universal wallpaper. Build a small, licensed library and choose from it sparingly:
