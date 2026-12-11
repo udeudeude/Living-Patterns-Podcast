@@ -36,9 +36,9 @@ jobs:
                 mime=f.headers.get("Content-Type")
               content=data.decode("utf-8","replace")
               print("status=200 mime="+str(mime)+" final="+final+" bytes="+str(len(data)), flush=True)
-              for rule in [r"https?[^'\\"\s<>]{1,250}?(?:\.mp3|\.ogg|\.wav)[^'\\"\s<>]{0,100}",r"[a-zA-Z0-9_./-]{2,120}?(?:-hq\.mp3|-lq\.mp3|-hq\.ogg)",r"preview.{0,200}",r"cdn\.freesound.{0,200}"]:
-                hits=re.findall(rule,content,re.I)
-                print(rule+": "+str([html.unescape(x)[:190] for x in hits[:3]]),flush=True)
+              for keyword in ('previews/', '-hq.mp3', '-lq.mp3', 'cdn.freesound'):
+                matches=[m.start() for m in re.finditer(re.escape(keyword),content,re.I)][:3]
+                print(keyword+": "+str([content[max(0,i-140):i+180] for i in matches]),flush=True)
             except Exception as exc:
               print("ERROR "+str(exc),flush=True)
           PY
