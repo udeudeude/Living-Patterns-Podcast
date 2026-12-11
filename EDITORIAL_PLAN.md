@@ -53,6 +53,16 @@ Target mix across the year:
 
 The canonical episode data stores `ending_label`, so the website and feed do not assume one fixed label.
 
+**Spoken-heading prosody rule (approved December 2026):** Do not send isolated
+heading fragments to the Kokoro narrator. The model often gives a rising,
+unfinished intonation to a fragment. Phrase each spoken transition as a
+self-contained declarative or imperative sentence, with terminal punctuation.
+For the first six episodes replace the spoken fragment `A small practice`
+with `Here's a small practice to try.` Other ending forms should likewise be
+complete thoughts, or omit the heading and pass directly into the ending when
+that is the more natural composition. Do not correct inflection by post-processing
+the voice or substitute a different narrator.
+
 ## Critical and counterexample episodes
 
 At least one episode in ten should include friction: a case where an Alexanderian principle conflicts with accessibility, cost, climate, maintenance, privacy, competing users, historical preservation, standardization, or another legitimate need.
