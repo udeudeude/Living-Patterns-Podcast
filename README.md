@@ -23,3 +23,12 @@ The check mode verifies that generated files match canonical data and catches du
 ## Editorial and audio specifications
 
 See `PRODUCTION.md` and `EDITORIAL_PLAN.md`.
+
+## Atmosphere listening rooms
+
+- [First-round atmosphere auditions](https://udeudeude.github.io/Living-Patterns-Podcast/auditions/atmospheres/)
+- [Second-round bird and inhabited-place auditions](https://udeudeude.github.io/Living-Patterns-Podcast/auditions/atmospheres/round-two/)
+
+The source pages and selections are stored in `auditions/atmospheres/` and
+`data/atmosphere-library.json`. The public listening rooms require a successful
+GitHub Pages deployment of the current `main` revision.
