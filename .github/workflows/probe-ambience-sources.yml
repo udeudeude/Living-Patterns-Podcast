@@ -1,0 +1,44 @@
+name: Probe approved ambience source availability
+
+on:
+  push:
+    paths:
+      - ".github/workflows/probe-ambience-sources.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe access to public source recordings
+        run: |
+          python3 - <<'PY'
+          import html, re, urllib.request, urllib.error
+          urls = {
+            "cafe": "https://freesound.org/people/dbspin/sounds/396678/",
+            "rain_window": "https://freesound.org/people/nicoproson/sounds/648529/",
+            "fireplace": "https://freesound.org/people/NomadApe/sounds/444920/",
+            "central_park": "https://freesound.org/people/janislylove/sounds/427873/",
+            "garden": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Birds_singing_in_garden.ogg",
+            "other_garden": "https://freesound.org/people/philipquintonsound/sounds/820343/"
+          }
+          for name, url in urls.items():
+            print("\n"+name+" "+url, flush=True)
+            try:
+              req=urllib.request.Request(url,headers={"User-Agent":"LivingPatternsPodcast/1.0 (audio-production source research; https://github.com/udeudeude/Living-Patterns-Podcast)"})
+              with urllib.request.urlopen(req,timeout=25) as f:
+                data=f.read(1500000)
+                final=f.url
+                mime=f.headers.get("Content-Type")
+              content=data.decode("utf-8","replace")
+              print("status=200 mime="+str(mime)+" final="+final+" bytes="+str(len(data)), flush=True)
+              for rule in [r"https?[^'\\"\s<>]{1,250}?(?:\.mp3|\.ogg|\.wav)[^'\\"\s<>]{0,100}",r"[a-zA-Z0-9_./-]{2,120}?(?:-hq\.mp3|-lq\.mp3|-hq\.ogg)",r"preview.{0,200}",r"cdn\.freesound.{0,200}"]:
+                hits=re.findall(rule,content,re.I)
+                print(rule+": "+str([html.unescape(x)[:190] for x in hits[:3]]),flush=True)
+            except Exception as exc:
+              print("ERROR "+str(exc),flush=True)
+          PY
