@@ -2,10 +2,10 @@
 """Revoice and remaster the six released reflections without disclosing new episodes.
 
 This is a controlled *rebuild*, not time-stretching the four older, robotic
-masters. Approved voice: Kokoro bm_george, British English, speed 0.88.
+masters. Approved voice: Kokoro bm_george, British English, speed 0.78.
 Approved pacing reference: Spacious. The spoken ending label is a COMPLETE
-sentence. Atmosphere continues across the speech rests and is dynamically
-lowered beneath words. No music, artificial pitch adjustment or synthetic
+sentence. Atmosphere stays at exactly the same very quiet level during
+speech and pauses. No music, artificial pitch adjustment or synthetic
 rain is used.
 
 By design, generation FAILS when an approved field recording cannot be
@@ -29,10 +29,10 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 EPISODES = ROOT / "data" / "episodes.json"
 LIBRARY = ROOT / "data" / "atmosphere-library.json"
-OUT = ROOT / "auditions" / "remaster-v2"
+OUT = ROOT / "auditions" / "remaster-v3"
 SAMPLE_RATE = 24000
 VOICE = "bm_george"
-SPEED = 0.88
+SPEED = 0.78
 SPOKEN_ENDING = "Here's a small practice to try."
 CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 USER_AGENT = "LivingPatternsPodcast/1.0 (field recording attribution in repository)"
@@ -167,7 +167,7 @@ def get_field_recording(record):
                   "seconds": round(len(wave) / SAMPLE_RATE, 3), "source_rms": power}
 
 
-def get_ambience(record, seconds, start):
+def get_ambience(record, sample_count, start):
     field, provenance = get_field_recording(record)
     source_start = int(float(start) * SAMPLE_RATE)
     approved = record.get("approved_source_window_seconds")
@@ -180,7 +180,7 @@ def get_ambience(record, seconds, start):
         if source_start >= len(field):
             raise RuntimeError("Source starts beyond recording")
         field = field[source_start:]
-    length = int(seconds * SAMPLE_RATE)
+    length = int(sample_count)
     if len(field) < SAMPLE_RATE * 8:
         raise RuntimeError("Too little usable field recording after approved trim")
     if len(field) >= length:
@@ -288,56 +288,84 @@ def synthesize_episode(pipe, ep):
     return mono, sections
 
 
-def mix(speech, ambient, rms_db):
+def mix(speech, ambient, source_rest_db):
+    """Fix the atmosphere at its former under-speech level, including pauses.
+
+    The prior version applied 12 dB of speech-triggered ducking and therefore
+    made the ambience rise audibly in every silence. No voice detection or
+    level automation occurs here. Only opening and closing fades remain.
+    """
     if len(ambient) != len(speech):
-        raise RuntimeError("Ambience and voice lengths differ")
-    frames_per= int(.06 * SAMPLE_RATE)
-    n_frames = math.ceil(len(speech)/frames_per)
-    padded = np.pad(speech, (0,n_frames*frames_per-len(speech)))
-    rms=np.sqrt(np.mean(padded.reshape(n_frames,frames_per)**2, axis=1)+1e-12)
-    ref=max(float(np.percentile(rms, 88))*.15, .008)
-    voiced=np.clip((rms-ref)/(ref*3.0),0,1)
-    # Smooth short syllabic changes for a stable, continuous bed.
-    envelope=np.convolve(voiced,np.ones(21,dtype=np.float32)/21,mode="same")
-    gain=np.repeat(10**((-12.0*envelope)/20),frames_per)[:len(speech)]
-    rms_bg=float(np.sqrt(np.mean(ambient.astype(np.float64)**2)))
-    target=10**(rms_db/20)
-    bg=ambient*(target/rms_bg)*gain[:,None]
-    ramp=min(int(1.6*SAMPLE_RATE),len(bg)//5)
-    bg[:ramp]*=np.linspace(0,1,ramp,dtype=np.float32)[:,None]
-    tail=min(int(3.8*SAMPLE_RATE),len(bg)//6)
-    bg[-tail:]*=np.linspace(1,0,tail,dtype=np.float32)[:,None]
-    # The narration is the central anchor, field recording retains subtle stereo.
-    stereo=np.stack((speech,speech),axis=1)+bg
+        raise RuntimeError(f"Ambience and voice lengths differ: ambience={len(ambient)}, voice={len(speech)}")
+    fixed_db = float(source_rest_db) - 12.0
+    rms_bg = float(np.sqrt(np.mean(ambient.astype(np.float64) ** 2)))
+    if rms_bg < .00001:
+        raise RuntimeError("Source ambience RMS is too small")
+    target = 10 ** (fixed_db / 20.0)
+    fixed_gain = target / rms_bg
+    bg = ambient * fixed_gain
+    ramp = min(int(1.6 * SAMPLE_RATE), len(bg) // 5)
+    bg[:ramp] *= np.linspace(0, 1, ramp, dtype=np.float32)[:, None]
+    tail = min(int(3.8 * SAMPLE_RATE), len(bg) // 6)
+    bg[-tail:] *= np.linspace(1, 0, tail, dtype=np.float32)[:, None]
+    stereo = np.stack((speech, speech), axis=1) + bg
     if float(np.max(np.abs(stereo))) > 1.3:
         raise RuntimeError("Unexpected extreme peak during mixing")
+    actual_bg = float(np.sqrt(np.mean(bg.astype(np.float64) ** 2)))
     return stereo.astype(np.float32), {
-        "target_ambience_rest_dbfs":rms_db,
-        "ducking_nominal_db":12,
-        "background_mixed_rms_dbfs":round(20*math.log10(float(np.sqrt(np.mean(bg.astype(np.float64)**2)))+1e-12),2),
-        "narration_peak":round(float(np.max(np.abs(speech))),3),
+        "fixed_ambience_dbfs_target": fixed_db,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": round(float(fixed_gain), 8),
+        "background_mixed_rms_dbfs": round(20 * math.log10(actual_bg + 1e-12), 2),
+        "narration_peak": round(float(np.max(np.abs(speech))), 3),
+        "start_end_fades_only": True,
     }
 
-
 def encode(path, signal):
+    """Use one measured, fixed mastering gain for the whole episode.
+
+    Single-pass loudnorm can use changing gain. Instead, read its integrated
+    loudness and true-peak measurements, then apply ONE linear gain to both
+    the narration and the environmental track.
+    """
     wave = np.clip(signal, -.99, .99).astype("<f4")
-    cmd=[
-        "ffmpeg","-hide_banner","-loglevel","error","-y",
-        "-f","f32le","-ar",str(SAMPLE_RATE),"-ac","2","-i","pipe:0",
-        "-af","highpass=f=55,loudnorm=I=-16:TP=-1.5:LRA=9",
-        "-ar","44100","-ac","2","-codec:a","libmp3lame",
-        "-b:a","128k",str(path)
-    ]
-    invoke(cmd,wave.tobytes())
+    raw = wave.tobytes()
+    input_args = ["ffmpeg", "-hide_banner", "-nostdin", "-loglevel", "info",
+                  "-f", "f32le", "-ar", str(SAMPLE_RATE), "-ac", "2",
+                  "-i", "pipe:0"]
+    scan = subprocess.run(
+        input_args + ["-af", "highpass=f=55,loudnorm=I=-16:TP=-1.5:LRA=9:print_format=json",
+                      "-f", "null", "-"],
+        input=raw, capture_output=True
+    )
+    if scan.returncode:
+        raise RuntimeError("Mastering scan failed: " + scan.stderr.decode("utf-8", "replace")[-1200:])
+    log = scan.stderr.decode("utf-8", "replace")
+    matches = re.findall(r'\{\s*"input_i"\s*:.+?\}', log, flags=re.DOTALL)
+    if not matches:
+        raise RuntimeError("No loudness measurements from ffmpeg: " + log[-1200:])
+    measurement = json.loads(matches[-1])
+    integrated = float(measurement["input_i"])
+    true_peak = float(measurement["input_tp"])
+    if not (-60 < integrated < -4 and -70 < true_peak < 20):
+        raise RuntimeError(f"Implausible loudness scan: {integrated}, {true_peak}")
+    gain_db = min(-16.0 - integrated, -1.5 - true_peak)
+    filters = f"highpass=f=55,volume={gain_db:.4f}dB"
+    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+           "-f", "f32le", "-ar", str(SAMPLE_RATE), "-ac", "2", "-i", "pipe:0",
+           "-af", filters, "-ar", "44100", "-ac", "2",
+           "-codec:a", "libmp3lame", "-b:a", "128k", str(path)]
+    invoke(cmd, raw)
     if path.stat().st_size < 700_000:
         raise RuntimeError("Master implausibly small: " + str(path))
-    info=json.loads(invoke(["ffprobe","-v","error","-show_format","-of","json",str(path)]))
-    dur=float(info["format"]["duration"])
-    if abs(dur-len(wave)/SAMPLE_RATE) > .16:
-        raise RuntimeError("Encoded duration differs from the approved mix")
-    invoke(["ffmpeg","-hide_banner","-loglevel","error","-xerror","-i",str(path),"-f","null","-"])
+    info = json.loads(invoke(["ffprobe", "-v", "error", "-show_format", "-of", "json", str(path)]))
+    dur = float(info["format"]["duration"])
+    if abs(dur - len(wave) / SAMPLE_RATE) > .16:
+        raise RuntimeError("Encoded duration differs from mix")
+    invoke(["ffmpeg", "-hide_banner", "-loglevel", "error", "-xerror",
+            "-i", str(path), "-f", "null", "-"])
+    print(f"Constant mastering gain {gain_db:+.2f} dB; input {integrated:.2f} LUFS, peak {true_peak:.2f} dBTP", flush=True)
     return dur
-
 
 def duration_text(sec):
     n=round(sec)
@@ -353,7 +381,7 @@ def main():
         raise RuntimeError("Published inventory changed; stop and re-review assignments")
     if len(sources)<15:
         raise RuntimeError("The approved atmosphere library is missing entries")
-    if any(e["ending_label"] != "A small practice" for e in episodes):
+    if any(e["ending_label"] != SPOKEN_ENDING for e in episodes):
         raise RuntimeError("Unexpected existing ending label; review narration change")
     OUT.mkdir(parents=True,exist_ok=True)
     pipe=KPipeline(lang_code="b")
@@ -370,12 +398,12 @@ def main():
         print(f"\\nSTART episode={number}: {ep['title']}; source={setting['key']}",flush=True)
         speech,sections=synthesize_episode(pipe,ep)
         duration=len(speech)/SAMPLE_RATE
-        background,source_info=get_ambience(source,duration,setting["start"])
+        background,source_info=get_ambience(source,len(speech),setting["start"])
         stereo,mix_info=mix(speech,background,setting["rms_db"])
         slug=Path(ep["audio"]).stem
-        slug=re.sub(r"-(?:remastered-)?title-first$","",slug)
+        slug=re.sub(r"-(?:remastered-)?title-first$|-spacious-v2$","",slug)
         # Use a distinct published filename to bust caching in podcast clients.
-        filename=f"{slug}-spacious-v2.mp3"
+        filename=f"{slug}-spacious-v3.mp3"
         target=ROOT/filename
         if target.exists():
             raise RuntimeError("Refuse to overwrite any previously released master: "+filename)
@@ -407,7 +435,7 @@ def main():
         raise RuntimeError("Exactly six distinct masters required")
     EPISODES.write_text(json.dumps(episodes,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     OUT.joinpath("manifest.json").write_text(
-        json.dumps({"created_utc":stamp,"production_version":"spacious-v2",
+        json.dumps({"created_utc":stamp,"production_version":"spacious-v3-flat-bed",
                     "originals_retained":True,"results":results},ensure_ascii=False,indent=2)+"\n",
         encoding="utf-8")
     cards="\n".join(
@@ -426,9 +454,9 @@ main{max-width:820px;padding:30px clamp(17px,5vw,52px) 80px;margin:auto}
 h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(2rem,5vw,3.4rem)}
 h2{font-size:1.6rem;margin:0}article{background:#fffdf6;border:1px solid #d0d0c3;margin:15px 0;padding:24px}
 audio{width:100%;margin-top:17px}p{line-height:1.6}
-</style></head><body><main><h1>The six spacious remasters</h1>
+</style></head><body><main><h1>The six slower Spacious remasters</h1>
 <p>All six reflections rebuilt using the established British narrator (bm_george),
-the approved spacious timing and distinct quiet environments. The isolated
+the approved spacious timing and a fixed, quiet background throughout speech and pauses. The isolated
 “A small practice” heading is now a complete spoken sentence.</p>
 ''' + cards + '''<p>Original masters remain archived in the repository. This listening
 room displays the updated full-length recordings, not short demonstrations.</p>

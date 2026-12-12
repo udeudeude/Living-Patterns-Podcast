@@ -1,0 +1,581 @@
+{
+  "created_utc": "2026-12-12T18:14:16Z",
+  "production_version": "spacious-v3-flat-bed",
+  "originals_retained": true,
+  "results": [
+    {
+      "episode": 1,
+      "title": "Begin with the place that already works",
+      "audio": "2026-08-18-begin-with-the-place-that-already-works-spacious-v3.mp3",
+      "duration_seconds": 151.15,
+      "audio_sha256": "bd8616c3f7b48b69f56c0bd365b7a6b88126d717d3b9ef502f0bd494d4be486a",
+      "size_bytes": 2419608,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 4.42,
+          "kokoro_chunks": 1,
+          "chars": 40,
+          "text_sha256": "8db888739075dd09acb0e6f8fdcc491f70d33e0e00d26525bb439004e57220a2",
+          "following_pause_seconds": 2.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 7.17,
+          "duration_seconds": 33.65,
+          "kokoro_chunks": 1,
+          "chars": 417,
+          "text_sha256": "3eab269bdc75831c434d05cdaa6f99df35322fb07f7a027d3c13c6ac16d06a6b",
+          "following_pause_seconds": 1.85
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 42.67,
+          "duration_seconds": 24.85,
+          "kokoro_chunks": 1,
+          "chars": 291,
+          "text_sha256": "2fcbb657b8596fcf4c5a6e5f51dd7128fa9161882d7988c5b15ad20ea45b171c",
+          "following_pause_seconds": 2.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 69.72,
+          "duration_seconds": 29.32,
+          "kokoro_chunks": 1,
+          "chars": 355,
+          "text_sha256": "c6ee2ae2b2a552a9c00988a05d9ef6b0dda8dd3efd55a48698b0a5f113cb05da",
+          "following_pause_seconds": 1.98
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 101.03,
+          "duration_seconds": 19.02,
+          "kokoro_chunks": 1,
+          "chars": 214,
+          "text_sha256": "2e70bfca747dd7005c047d4399790cad7a98fc52408ed5c7e14aaaf9dd37d9df",
+          "following_pause_seconds": 4.35
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 124.4,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 130.4,
+          "duration_seconds": 16.25,
+          "kokoro_chunks": 1,
+          "chars": 181,
+          "text_sha256": "acd25af9d0af4146658de5999501f367381765001bec5c3c004b463ecee1bb75",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "garden-birds-ezwa",
+      "ambience_source_url": "https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg",
+      "license": "public domain",
+      "source_details": {
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Birds_singing_in_garden.ogg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "sha256": "c3a9cbbecb313810e6ca9a0c38743a7548749a0c18fda5659f9d5dc7060bddd8",
+        "seconds": 49.476,
+        "source_rms": 0.003553975174466542,
+        "looped": true,
+        "source_start_seconds": 0
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -55.5,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.45255242,
+        "background_mixed_rms_dbfs": -55.51,
+        "narration_peak": 0.478,
+        "start_end_fades_only": true
+      }
+    },
+    {
+      "episode": 2,
+      "title": "Make room for the middle",
+      "audio": "2026-08-19-make-room-for-the-middle-spacious-v3.mp3",
+      "duration_seconds": 156.13,
+      "audio_sha256": "2014e35f4621df8b0ec952d57d3b198edef16f0238cf5ca9aa23554c5b294500",
+      "size_bytes": 2499021,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 3.0,
+          "kokoro_chunks": 1,
+          "chars": 25,
+          "text_sha256": "e0dbc43e522dc3fa26e29b04e1a965d1cc662ce4e7383281c10bde48fbb182a4",
+          "following_pause_seconds": 2.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 5.75,
+          "duration_seconds": 24.1,
+          "kokoro_chunks": 1,
+          "chars": 280,
+          "text_sha256": "f91baf1092b58dd9e1e92187f995ba838dc5ce97634775ec7cc599d2ab226189",
+          "following_pause_seconds": 1.85
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 31.7,
+          "duration_seconds": 31.1,
+          "kokoro_chunks": 1,
+          "chars": 368,
+          "text_sha256": "46170fa3396501c0e62d6f648dd5a044a13204c4d8203fb2cef88598332f6fdb",
+          "following_pause_seconds": 2.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 65.0,
+          "duration_seconds": 28.05,
+          "kokoro_chunks": 1,
+          "chars": 326,
+          "text_sha256": "9e0ea60501b5f3cf79f25ab042126d97fc448a1aaf2b1694f020c64704de1183",
+          "following_pause_seconds": 1.98
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 95.03,
+          "duration_seconds": 28.02,
+          "kokoro_chunks": 1,
+          "chars": 318,
+          "text_sha256": "dab33eff597701703abe6924f4db6933657b5a7458ecd8d88118b138c2c65971",
+          "following_pause_seconds": 4.35
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 127.4,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 133.4,
+          "duration_seconds": 18.23,
+          "kokoro_chunks": 1,
+          "chars": 202,
+          "text_sha256": "466d235710fc1d10461df8ef439de20f2d0e368c3fb61bcf28115fb079670a77",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "berlin-cafe",
+      "ambience_source_url": "https://freesound.org/people/dbspin/sounds/396678/",
+      "license": "CC0",
+      "source_details": {
+        "download_url": "https://cdn.freesound.org/previews/396/396678_255403-hq.mp3",
+        "sha256": "82432b72b49cd24cd32b3f1bca1b6fb41b56e8d0fdacd53502f97842f249206b",
+        "seconds": 507.395,
+        "source_rms": 0.018109857025443533,
+        "looped": false,
+        "source_start_seconds": 65,
+        "approved_window_seconds": {
+          "start": 10,
+          "end": 470
+        }
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -59.5,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.05795042,
+        "background_mixed_rms_dbfs": -59.58,
+        "narration_peak": 0.412,
+        "start_end_fades_only": true
+      }
+    },
+    {
+      "episode": 3,
+      "title": "Give the pause a shape",
+      "audio": "2026-08-21-give-the-pause-a-shape-spacious-v3.mp3",
+      "duration_seconds": 154.78,
+      "audio_sha256": "578a8c69ce34972d13d0c291c4fb8c8dcbc10307b69648f5eb41a065f2d3ba03",
+      "size_bytes": 2477705,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 3.02,
+          "kokoro_chunks": 1,
+          "chars": 23,
+          "text_sha256": "81135f1b200d255a085cb0cfcdb4f5af20957338fcdbd7be273d57a1b4348b57",
+          "following_pause_seconds": 2.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 5.78,
+          "duration_seconds": 31.57,
+          "kokoro_chunks": 1,
+          "chars": 371,
+          "text_sha256": "318a03c892a3219fde9c15bc0abf656d77b3c80c5d318f7e5b8b42078859640b",
+          "following_pause_seconds": 1.85
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 39.2,
+          "duration_seconds": 27.85,
+          "kokoro_chunks": 1,
+          "chars": 319,
+          "text_sha256": "627ec4ede8a9ac0b5a5f7adf673a019eab88c89f9f8d535a8f89e4709a70f696",
+          "following_pause_seconds": 2.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 69.25,
+          "duration_seconds": 26.07,
+          "kokoro_chunks": 1,
+          "chars": 304,
+          "text_sha256": "ff338807de18596b23503eddf5cc589f526c28402f8d0f48ee50993c93ee3a8a",
+          "following_pause_seconds": 1.98
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 97.31,
+          "duration_seconds": 23.5,
+          "kokoro_chunks": 1,
+          "chars": 260,
+          "text_sha256": "9fd6cfef56e1129a95e3e5d9e6c33808010f956d467a03d02696cea35ae62eed",
+          "following_pause_seconds": 4.35
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 125.15,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 131.15,
+          "duration_seconds": 19.12,
+          "kokoro_chunks": 1,
+          "chars": 208,
+          "text_sha256": "2876cbbdf0675980ff5040af5a5a3c3090fafa01161c3c5adea4dc60be4ed940",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "window-rain",
+      "ambience_source_url": "https://freesound.org/people/nicoproson/sounds/648529/",
+      "license": "CC0",
+      "source_details": {
+        "download_url": "https://cdn.freesound.org/previews/648/648529_457982-hq.mp3",
+        "sha256": "536a435b4d96608aeeff56786652114fe66748184807d87c2303d7087eb309a0",
+        "seconds": 173.931,
+        "source_rms": 0.0065878236480604166,
+        "looped": false,
+        "source_start_seconds": 8
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -63.0,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.10252932,
+        "background_mixed_rms_dbfs": -63.02,
+        "narration_peak": 0.427,
+        "start_end_fades_only": true
+      }
+    },
+    {
+      "episode": 4,
+      "title": "Let the repair remain legible",
+      "audio": "2026-08-22-let-the-repair-remain-legible-spacious-v3.mp3",
+      "duration_seconds": 149.6,
+      "audio_sha256": "87487b323e782be75a28bacd2e4a8e6dde41d48e9808147a2eea5805c86a2d16",
+      "size_bytes": 2394949,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 3.85,
+          "kokoro_chunks": 1,
+          "chars": 30,
+          "text_sha256": "823639e761128cce834ca10c54c78d969f616825fdf6ae929b42717cc1bd396b",
+          "following_pause_seconds": 2.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 6.6,
+          "duration_seconds": 24.07,
+          "kokoro_chunks": 1,
+          "chars": 282,
+          "text_sha256": "a644cad002b92ca689c4f7123aa29a8e3a5adfc383f00f31c282a3602c3c1148",
+          "following_pause_seconds": 1.85
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 32.52,
+          "duration_seconds": 28.9,
+          "kokoro_chunks": 1,
+          "chars": 352,
+          "text_sha256": "6f6cfd4fd121fbcdf217b550fd51e1734ae06255052298ee3592700d21f51b1f",
+          "following_pause_seconds": 2.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 63.62,
+          "duration_seconds": 27.88,
+          "kokoro_chunks": 1,
+          "chars": 322,
+          "text_sha256": "0ef48a3d17663d5de109da2aa00d16430540380109f6fffcd4763bd58ce8de71",
+          "following_pause_seconds": 1.98
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 93.48,
+          "duration_seconds": 25.77,
+          "kokoro_chunks": 1,
+          "chars": 293,
+          "text_sha256": "04ab91a5930824837a81e6f5a1e9a1c80de9678f049630bf512e26ae1a1ea62c",
+          "following_pause_seconds": 4.35
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 123.6,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 129.6,
+          "duration_seconds": 15.5,
+          "kokoro_chunks": 1,
+          "chars": 178,
+          "text_sha256": "5b60e7472f4a53aa9ef1852b98b74255ebbfb24aacded26561f5d46b1c3b57bc",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "fireplace",
+      "ambience_source_url": "https://freesound.org/people/NomadApe/sounds/444920/",
+      "license": "CC0",
+      "source_details": {
+        "download_url": "https://cdn.freesound.org/previews/444/444920_8439257-hq.mp3",
+        "sha256": "75c29c436bb6ae70ca324602e7747a7cbcebf18b6a088ed93c331ce890c1c28b",
+        "seconds": 71.239,
+        "source_rms": 0.00820003169610667,
+        "looped": true,
+        "source_start_seconds": 0
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -57.5,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.16091347,
+        "background_mixed_rms_dbfs": -57.63,
+        "narration_peak": 0.46,
+        "start_end_fades_only": true
+      }
+    },
+    {
+      "episode": 5,
+      "title": "Let the boundary become inhabited",
+      "audio": "2026-09-09-let-the-boundary-become-inhabited-spacious-v3.mp3",
+      "duration_seconds": 159.9,
+      "audio_sha256": "7290da5bb6bb8dff440fe28c094d6f61342b5fd24e3614416f582bf8571f1561",
+      "size_bytes": 2559625,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 4.17,
+          "kokoro_chunks": 1,
+          "chars": 34,
+          "text_sha256": "0f087a8783859e580edf3127355856e8b94ba61600c2f7e293705d21b07080ac",
+          "following_pause_seconds": 2.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 6.92,
+          "duration_seconds": 34.6,
+          "kokoro_chunks": 1,
+          "chars": 427,
+          "text_sha256": "9a41a20a69b815cd8bf0ded9ef5d6ae34c8fc275dab153930ab5d0d66f7cd535",
+          "following_pause_seconds": 1.85
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 43.38,
+          "duration_seconds": 32.33,
+          "kokoro_chunks": 1,
+          "chars": 409,
+          "text_sha256": "f427a8535cda7dbcc5a879f96cc0c35963bc9ebff5ec38903eb77e37646970b8",
+          "following_pause_seconds": 2.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 77.9,
+          "duration_seconds": 28.8,
+          "kokoro_chunks": 1,
+          "chars": 335,
+          "text_sha256": "c507557c65b0d0dbc9cfd87188edc6096460085b74488910f7aed2a454486f69",
+          "following_pause_seconds": 1.98
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 108.68,
+          "duration_seconds": 20.85,
+          "kokoro_chunks": 1,
+          "chars": 238,
+          "text_sha256": "273a32eb664e6baa644d986292b6afc612b015e9fb173c89f0e3805a7c1fbfeb",
+          "following_pause_seconds": 4.35
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 133.88,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 139.88,
+          "duration_seconds": 15.53,
+          "kokoro_chunks": 1,
+          "chars": 169,
+          "text_sha256": "3d376e4a36b8bcd601c9ad16619a224d9988a8f899a9b40007d0ad46504ca648",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "central-park-playground",
+      "ambience_source_url": "https://freesound.org/people/janislylove/sounds/427873/",
+      "license": "CC0",
+      "source_details": {
+        "download_url": "https://cdn.freesound.org/previews/427/427873_3127755-hq.mp3",
+        "sha256": "37c91f0ac1951bfa35c93156d97374f57569d6de9a8abf2c221fead3216593b9",
+        "seconds": 140.866,
+        "source_rms": 0.03367530607032236,
+        "looped": true,
+        "source_start_seconds": 7
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -61.0,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.02388774,
+        "background_mixed_rms_dbfs": -61.3,
+        "narration_peak": 0.428,
+        "start_end_fades_only": true
+      }
+    },
+    {
+      "episode": 6,
+      "title": "Allow the useful irregularity",
+      "audio": "2026-09-10-allow-the-useful-irregularity-spacious-v3.mp3",
+      "duration_seconds": 163.43,
+      "audio_sha256": "f78fb696af2d30aed7ca4a549c84fe8c45dba61902bdcc6a61a46ce205420c54",
+      "size_bytes": 2616049,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 4.17,
+          "kokoro_chunks": 1,
+          "chars": 30,
+          "text_sha256": "84b15cacc840e07fcbdfad850da4e52cbe2a68e404385653f901bc223ce4ee20",
+          "following_pause_seconds": 2.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 6.92,
+          "duration_seconds": 35.88,
+          "kokoro_chunks": 1,
+          "chars": 451,
+          "text_sha256": "75d75236f7fff5f5fe74e35258f1b8ed192c481634d8552304cac7f93e87857f",
+          "following_pause_seconds": 1.85
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 44.65,
+          "duration_seconds": 31.57,
+          "kokoro_chunks": 1,
+          "chars": 381,
+          "text_sha256": "088dda174f3e695b91d86d7e4b188851d3637b5c3c31faadfb6f5f0e8a83a1bc",
+          "following_pause_seconds": 2.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 78.42,
+          "duration_seconds": 27.9,
+          "kokoro_chunks": 1,
+          "chars": 337,
+          "text_sha256": "e1297fc14694563cc45ce8f97b08ec749ca191ed20a13faa53e4db92fd3375ef",
+          "following_pause_seconds": 1.98
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 108.31,
+          "duration_seconds": 19.38,
+          "kokoro_chunks": 1,
+          "chars": 208,
+          "text_sha256": "08fb1d99f330cd09a7649e1c4be554fd89345e8eb78ed38e7913694800724350",
+          "following_pause_seconds": 4.35
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 132.03,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 138.03,
+          "duration_seconds": 20.9,
+          "kokoro_chunks": 1,
+          "chars": 230,
+          "text_sha256": "e0ce7c472d807bf1470e97b151070924ab19fc257dd64c647e8f65964246445f",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "garden-dawn-philipquintonsound",
+      "ambience_source_url": "https://freesound.org/people/philipquintonsound/sounds/820343/",
+      "license": "CC BY 4.0",
+      "source_details": {
+        "download_url": "https://cdn.freesound.org/previews/820/820343_5738779-hq.mp3",
+        "sha256": "7f51c59932e23282184906c08907ac095be398e58e223bf772e29f827cfec83c",
+        "seconds": 93.776,
+        "source_rms": 0.011987313916161271,
+        "looped": true,
+        "source_start_seconds": 0
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -57.5,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.13815972,
+        "background_mixed_rms_dbfs": -57.58,
+        "narration_peak": 0.426,
+        "start_end_fades_only": true
+      }
+    }
+  ]
+}
