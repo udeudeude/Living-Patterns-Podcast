@@ -332,22 +332,61 @@ def mix(speech, ambient, rms_db):
 
 
 def encode(path, signal):
-    wave = np.clip(signal, -.99, .99).astype("<f4")
+    """Measure integrated loudness, then apply ONE unchanging gain throughout.
+
+    FFmpeg's default loudnorm filter performs dynamic normalization. That is
+    undesirable for this podcast: it can make quiet sounds swell during
+    silence even when our source bed itself has a fixed gain. Use the
+    loudnorm filter ONLY for input measurement, then scale the samples
+    linearly before encoding. Protect against true-peak clipping with margin.
+    """
+    wave = signal.astype("<f4")
+    if not np.isfinite(wave).all():
+        raise RuntimeError("Non-finite master audio")
+    measured = subprocess.run([
+        "ffmpeg", "-hide_banner", "-nostats", "-loglevel", "info",
+        "-f", "f32le", "-ar", str(SAMPLE_RATE), "-ac", "2",
+        "-i", "pipe:0",
+        "-af", "loudnorm=I=-16:TP=-1.5:LRA=9:print_format=json",
+        "-f", "null", "-",
+    ], input=wave.tobytes(), capture_output=True)
+    if measured.returncode:
+        raise RuntimeError("Loudness measurement failed: " +
+                           measured.stderr.decode("utf-8", "replace")[-1200:])
+    report = measured.stderr.decode("utf-8", "replace")
+    found = re.search(r'\{[^{}]*"input_i"\s*:[^{}]*\}', report, re.S)
+    if not found:
+        raise RuntimeError("Could not parse loudness measurements: " + report[-1500:])
+    stats = json.loads(found.group(0))
+    integrated, true_peak = float(stats["input_i"]), float(stats["input_tp"])
+    if not np.isfinite([integrated, true_peak]).all() or integrated < -55:
+        raise RuntimeError("Invalid measured loudness: " + str(stats))
+    loudness_gain_db = -16.0 - integrated
+    peak_safe_gain_db = -2.0 - true_peak
+    fixed_gain_db = min(loudness_gain_db, peak_safe_gain_db)
+    rendered = wave * np.float32(10 ** (fixed_gain_db / 20.0))
+    if float(np.max(np.abs(rendered))) >= 0.98:
+        raise RuntimeError("Fixed level would clip the waveform")
     cmd=[
-        "ffmpeg","-hide_banner","-loglevel","error","-y",
-        "-f","f32le","-ar",str(SAMPLE_RATE),"-ac","2","-i","pipe:0",
-        "-af","highpass=f=55,loudnorm=I=-16:TP=-1.5:LRA=9",
-        "-ar","44100","-ac","2","-codec:a","libmp3lame",
-        "-b:a","128k",str(path)
+        "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+        "-f", "f32le", "-ar", str(SAMPLE_RATE), "-ac", "2", "-i", "pipe:0",
+        "-ar", "44100", "-ac", "2", "-codec:a", "libmp3lame",
+        "-b:a", "128k", str(path),
     ]
-    invoke(cmd,wave.tobytes())
+    invoke(cmd, rendered.tobytes())
     if path.stat().st_size < 700_000:
         raise RuntimeError("Master implausibly small: " + str(path))
-    info=json.loads(invoke(["ffprobe","-v","error","-show_format","-of","json",str(path)]))
+    info=json.loads(invoke([
+        "ffprobe", "-v", "error", "-show_format", "-of", "json", str(path)
+    ]))
     dur=float(info["format"]["duration"])
     if abs(dur-len(wave)/SAMPLE_RATE) > .16:
         raise RuntimeError("Encoded duration differs from the approved mix")
-    invoke(["ffmpeg","-hide_banner","-loglevel","error","-xerror","-i",str(path),"-f","null","-"])
+    invoke(["ffmpeg","-hide_banner","-loglevel","error","-xerror",
+            "-i",str(path),"-f","null","-"])
+    print("Mastering linear gain {:.2f} dB; source integrated {:.2f} LUFS, "
+          "input true peak {:.2f} dBTP".format(
+              fixed_gain_db, integrated, true_peak), flush=True)
     return dur
 
 
