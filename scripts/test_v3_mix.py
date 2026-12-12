@@ -35,3 +35,13 @@ assert np.allclose(bed[2*fs:16*fs], background[2*fs:16*fs] *
 assert rms(bed[0:fs//10]) < rms(bed[2*fs:3*fs])
 assert rms(bed[-fs//5:]) < rms(bed[-3*fs:-2*fs])
 print(f"PASS: fixed-level background, speech/pause difference {difference_db:.4f} dB")
+
+# Regression: odd-length narration must not lose one sample when ambience is selected.
+_original = mod.get_field_recording
+mod.get_field_recording = lambda record: (background, {"source": "test"})
+try:
+    selected, details = mod.get_ambience({"key": "test"}, n - 1, 0)
+    assert len(selected) == n - 1, len(selected)
+finally:
+    mod.get_field_recording = _original
+print("PASS: exact sample-count ambience selection, including odd frame lengths")
