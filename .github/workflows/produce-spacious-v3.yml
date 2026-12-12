@@ -1,4 +1,5 @@
 name: Produce six slower flat-ambience remasters
+# Second render: use exact integer sample counts for ambient alignment.
 
 on:
   push:
