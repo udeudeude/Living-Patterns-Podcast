@@ -1,4 +1,5 @@
-name: Render slower voice and constant-level atmospheres
+name: Render slower voice and strictly constant-level atmospheres
+# Use fixed global mastering gain; no dynamic audio gain at any stage.
 
 on:
   push:
@@ -56,6 +57,10 @@ jobs:
           assert delta < 2e-7, f"Environment fluctuates with speech: {delta}"
           assert metrics_a["ducking_nominal_db"] == metrics_b["ducking_nominal_db"] == 0
           assert metrics_a["gain_behavior"] == "fixed; independent of narration"
+          from pathlib import Path
+          code = Path("scripts/remaster_six.py").read_text()
+          assert "fixed_gain_db = min(loudness_gain, peak_safe_gain)" in code
+          assert '"-af", f"highpass=f=55,volume={fixed_gain_db:.4f}dB"' in code
           print("PASS: changing narration amplitude produces no change to the environment",delta)
           PY
       - name: Revoice six complete episodes at speed 0.78
