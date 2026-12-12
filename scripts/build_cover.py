@@ -29,6 +29,17 @@ def main():
     original = Image.open(args.source).convert("RGB")
     if original.width != original.height:
         parser.error("The source must be square and contain its original double ring.")
+    # The source transferred to this publishing workspace is a compressed
+    # derivative of the supplied engraving. Reconstruct its historical two-ink
+    # separation from luminance so JPEG color blocks cannot appear as yellow/
+    # green stains in the finished cover. This is a *provisional* treatment.
+    raster = np.asarray(original, dtype=np.float32)
+    shade = (raster[:, :, 0] * .21 + raster[:, :, 1] * .72 +
+             raster[:, :, 2] * .07) < 180
+    two_ink = np.empty(raster.shape, dtype=np.uint8)
+    two_ink[:] = (249, 239, 215)
+    two_ink[shade] = (209, 114, 94)
+    original = Image.fromarray(two_ink, "RGB")
     width = SIZE
     pixels = np.asarray(original, dtype=np.float32)
     c = np.concatenate([
