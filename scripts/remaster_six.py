@@ -29,10 +29,10 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 EPISODES = ROOT / "data" / "episodes.json"
 LIBRARY = ROOT / "data" / "atmosphere-library.json"
-OUT = ROOT / "auditions" / "remaster-v2"
+OUT = ROOT / "auditions" / "remaster-v3"
 SAMPLE_RATE = 24000
 VOICE = "bm_george"
-SPEED = 0.88
+SPEED = 0.78
 SPOKEN_ENDING = "Here's a small practice to try."
 CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 USER_AGENT = "LivingPatternsPodcast/1.0 (field recording attribution in repository)"
@@ -288,36 +288,38 @@ def synthesize_episode(pipe, ep):
     return mono, sections
 
 
-def mix(speech, ambient, rms_db):
+def mix(speech, ambient, source_rest_db):
+    """Fix the atmosphere at its former under-speech level, including pauses.
+
+    The prior version applied 12 dB of speech-triggered ducking and therefore
+    made the ambience rise audibly in every silence. No voice detection or
+    level automation occurs here. Only opening and closing fades remain.
+    """
     if len(ambient) != len(speech):
         raise RuntimeError("Ambience and voice lengths differ")
-    frames_per= int(.06 * SAMPLE_RATE)
-    n_frames = math.ceil(len(speech)/frames_per)
-    padded = np.pad(speech, (0,n_frames*frames_per-len(speech)))
-    rms=np.sqrt(np.mean(padded.reshape(n_frames,frames_per)**2, axis=1)+1e-12)
-    ref=max(float(np.percentile(rms, 88))*.15, .008)
-    voiced=np.clip((rms-ref)/(ref*3.0),0,1)
-    # Smooth short syllabic changes for a stable, continuous bed.
-    envelope=np.convolve(voiced,np.ones(21,dtype=np.float32)/21,mode="same")
-    gain=np.repeat(10**((-12.0*envelope)/20),frames_per)[:len(speech)]
-    rms_bg=float(np.sqrt(np.mean(ambient.astype(np.float64)**2)))
-    target=10**(rms_db/20)
-    bg=ambient*(target/rms_bg)*gain[:,None]
-    ramp=min(int(1.6*SAMPLE_RATE),len(bg)//5)
-    bg[:ramp]*=np.linspace(0,1,ramp,dtype=np.float32)[:,None]
-    tail=min(int(3.8*SAMPLE_RATE),len(bg)//6)
-    bg[-tail:]*=np.linspace(1,0,tail,dtype=np.float32)[:,None]
-    # The narration is the central anchor, field recording retains subtle stereo.
-    stereo=np.stack((speech,speech),axis=1)+bg
+    fixed_db = float(source_rest_db) - 12.0
+    rms_bg = float(np.sqrt(np.mean(ambient.astype(np.float64) ** 2)))
+    if rms_bg < .00001:
+        raise RuntimeError("Source ambience RMS is too small")
+    target = 10 ** (fixed_db / 20.0)
+    fixed_gain = target / rms_bg
+    bg = ambient * fixed_gain
+    ramp = min(int(1.6 * SAMPLE_RATE), len(bg) // 5)
+    bg[:ramp] *= np.linspace(0, 1, ramp, dtype=np.float32)[:, None]
+    tail = min(int(3.8 * SAMPLE_RATE), len(bg) // 6)
+    bg[-tail:] *= np.linspace(1, 0, tail, dtype=np.float32)[:, None]
+    stereo = np.stack((speech, speech), axis=1) + bg
     if float(np.max(np.abs(stereo))) > 1.3:
         raise RuntimeError("Unexpected extreme peak during mixing")
+    actual_bg = float(np.sqrt(np.mean(bg.astype(np.float64) ** 2)))
     return stereo.astype(np.float32), {
-        "target_ambience_rest_dbfs":rms_db,
-        "ducking_nominal_db":12,
-        "background_mixed_rms_dbfs":round(20*math.log10(float(np.sqrt(np.mean(bg.astype(np.float64)**2)))+1e-12),2),
-        "narration_peak":round(float(np.max(np.abs(speech))),3),
+        "fixed_ambience_dbfs_target": fixed_db,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": round(float(fixed_gain), 8),
+        "background_mixed_rms_dbfs": round(20 * math.log10(actual_bg + 1e-12), 2),
+        "narration_peak": round(float(np.max(np.abs(speech))), 3),
+        "start_end_fades_only": True,
     }
-
 
 def encode(path, signal):
     wave = np.clip(signal, -.99, .99).astype("<f4")
@@ -353,7 +355,7 @@ def main():
         raise RuntimeError("Published inventory changed; stop and re-review assignments")
     if len(sources)<15:
         raise RuntimeError("The approved atmosphere library is missing entries")
-    if any(e["ending_label"] != "A small practice" for e in episodes):
+    if any(e["ending_label"] != SPOKEN_ENDING for e in episodes):
         raise RuntimeError("Unexpected existing ending label; review narration change")
     OUT.mkdir(parents=True,exist_ok=True)
     pipe=KPipeline(lang_code="b")
@@ -373,9 +375,9 @@ def main():
         background,source_info=get_ambience(source,duration,setting["start"])
         stereo,mix_info=mix(speech,background,setting["rms_db"])
         slug=Path(ep["audio"]).stem
-        slug=re.sub(r"-(?:remastered-)?title-first$","",slug)
+        slug=re.sub(r"-(?:remastered-)?title-first$|-spacious-v2$","",slug)
         # Use a distinct published filename to bust caching in podcast clients.
-        filename=f"{slug}-spacious-v2.mp3"
+        filename=f"{slug}-spacious-v3.mp3"
         target=ROOT/filename
         if target.exists():
             raise RuntimeError("Refuse to overwrite any previously released master: "+filename)
@@ -407,7 +409,7 @@ def main():
         raise RuntimeError("Exactly six distinct masters required")
     EPISODES.write_text(json.dumps(episodes,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     OUT.joinpath("manifest.json").write_text(
-        json.dumps({"created_utc":stamp,"production_version":"spacious-v2",
+        json.dumps({"created_utc":stamp,"production_version":"spacious-v3-flat-bed",
                     "originals_retained":True,"results":results},ensure_ascii=False,indent=2)+"\n",
         encoding="utf-8")
     cards="\n".join(
@@ -426,7 +428,7 @@ main{max-width:820px;padding:30px clamp(17px,5vw,52px) 80px;margin:auto}
 h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(2rem,5vw,3.4rem)}
 h2{font-size:1.6rem;margin:0}article{background:#fffdf6;border:1px solid #d0d0c3;margin:15px 0;padding:24px}
 audio{width:100%;margin-top:17px}p{line-height:1.6}
-</style></head><body><main><h1>The six spacious remasters</h1>
+</style></head><body><main><h1>The six slower Spacious remasters</h1>
 <p>All six reflections rebuilt using the established British narrator (bm_george),
 the approved spacious timing and distinct quiet environments. The isolated
 “A small practice” heading is now a complete spoken sentence.</p>
