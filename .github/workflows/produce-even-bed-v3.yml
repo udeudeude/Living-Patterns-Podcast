@@ -1,4 +1,5 @@
 name: Render slower narration with even quiet ambience
+# Retry after exact per-sample background alignment correction.
 
 on:
   push:
