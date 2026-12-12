@@ -322,24 +322,50 @@ def mix(speech, ambient, source_rest_db):
     }
 
 def encode(path, signal):
+    """Use one measured, fixed mastering gain for the whole episode.
+
+    Single-pass loudnorm can use changing gain. Instead, read its integrated
+    loudness and true-peak measurements, then apply ONE linear gain to both
+    the narration and the environmental track.
+    """
     wave = np.clip(signal, -.99, .99).astype("<f4")
-    cmd=[
-        "ffmpeg","-hide_banner","-loglevel","error","-y",
-        "-f","f32le","-ar",str(SAMPLE_RATE),"-ac","2","-i","pipe:0",
-        "-af","highpass=f=55,loudnorm=I=-16:TP=-1.5:LRA=9",
-        "-ar","44100","-ac","2","-codec:a","libmp3lame",
-        "-b:a","128k",str(path)
-    ]
-    invoke(cmd,wave.tobytes())
+    raw = wave.tobytes()
+    input_args = ["ffmpeg", "-hide_banner", "-nostdin", "-loglevel", "info",
+                  "-f", "f32le", "-ar", str(SAMPLE_RATE), "-ac", "2",
+                  "-i", "pipe:0"]
+    scan = subprocess.run(
+        input_args + ["-af", "highpass=f=55,loudnorm=I=-16:TP=-1.5:LRA=9:print_format=json",
+                      "-f", "null", "-"],
+        input=raw, capture_output=True
+    )
+    if scan.returncode:
+        raise RuntimeError("Mastering scan failed: " + scan.stderr.decode("utf-8", "replace")[-1200:])
+    log = scan.stderr.decode("utf-8", "replace")
+    matches = re.findall(r'\{\s*"input_i"\s*:.+?\}', log, flags=re.DOTALL)
+    if not matches:
+        raise RuntimeError("No loudness measurements from ffmpeg: " + log[-1200:])
+    measurement = json.loads(matches[-1])
+    integrated = float(measurement["input_i"])
+    true_peak = float(measurement["input_tp"])
+    if not (-60 < integrated < -4 and -70 < true_peak < 20):
+        raise RuntimeError(f"Implausible loudness scan: {integrated}, {true_peak}")
+    gain_db = min(-16.0 - integrated, -1.5 - true_peak)
+    filters = f"highpass=f=55,volume={gain_db:.4f}dB"
+    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+           "-f", "f32le", "-ar", str(SAMPLE_RATE), "-ac", "2", "-i", "pipe:0",
+           "-af", filters, "-ar", "44100", "-ac", "2",
+           "-codec:a", "libmp3lame", "-b:a", "128k", str(path)]
+    invoke(cmd, raw)
     if path.stat().st_size < 700_000:
         raise RuntimeError("Master implausibly small: " + str(path))
-    info=json.loads(invoke(["ffprobe","-v","error","-show_format","-of","json",str(path)]))
-    dur=float(info["format"]["duration"])
-    if abs(dur-len(wave)/SAMPLE_RATE) > .16:
-        raise RuntimeError("Encoded duration differs from the approved mix")
-    invoke(["ffmpeg","-hide_banner","-loglevel","error","-xerror","-i",str(path),"-f","null","-"])
+    info = json.loads(invoke(["ffprobe", "-v", "error", "-show_format", "-of", "json", str(path)]))
+    dur = float(info["format"]["duration"])
+    if abs(dur - len(wave) / SAMPLE_RATE) > .16:
+        raise RuntimeError("Encoded duration differs from mix")
+    invoke(["ffmpeg", "-hide_banner", "-loglevel", "error", "-xerror",
+            "-i", str(path), "-f", "null", "-"])
+    print(f"Constant mastering gain {gain_db:+.2f} dB; input {integrated:.2f} LUFS, peak {true_peak:.2f} dBTP", flush=True)
     return dur
-
 
 def duration_text(sec):
     n=round(sec)
