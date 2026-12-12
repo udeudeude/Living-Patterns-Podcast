@@ -7,7 +7,7 @@ This document is the production lock for the podcast. Change it deliberately, no
 The narrator is the approved Kokoro `bm_george` voice and is not open for voice auditions. The title-first opening is approved by listening. Other sonic parameters remain provisional until the pilot episodes are reviewed.
 
 - Narrator: Kokoro `bm_george`
-- Kokoro speed: `0.88`
+- Kokoro speed: `0.78`
 - Opening ambience: a brief margin before the spoken episode title; the 3.0-second original preroll is not a requirement for a title-first opening
 - After episode title: 1.8 seconds
 - Ordinary paragraph pause: 1.35 seconds
@@ -21,7 +21,7 @@ The narrator is the approved Kokoro `bm_george` voice and is not open for voice 
 - MP3: 44.1 kHz, stereo, 96 kbps
 - Music: none by default
 
-The ambience bed should be quiet enough to disappear beneath attentive speech and become perceptible mainly in the breathing spaces. Duck ambience beneath narration rather than competing with it.
+The ambience bed must remain at the same fixed low gain during speech and during pauses. **Do not duck or otherwise key ambience to speech**: the listener heard the 12 dB release of the previous version as an objectionable surge between sentences. A natural field recording can vary organically, but its playback gain must not rise at the end of an utterance.
 
 ## Approved atmosphere direction (11 December 2026)
 
@@ -62,7 +62,7 @@ with narration before production.
 
 The production source for future narration is **Kokoro 0.9.4** with British
 English pipeline `lang_code="b"`, the user-selected **`bm_george`** voice,
-and `speed=0.88`. Episodes 3–6 must be **revoiced from the canonical script**;
+and `speed=0.78` (slowed in response to the December 12 listener report). Episodes 3–6 must be **revoiced from the canonical script**;
 their older robotic audio must not be reused as a source for future masters.
 Episodes 1–2 already have user-approved remastered narration; the new
 production renderer uses the same narrator for consistency across six episodes.
@@ -82,11 +82,15 @@ complete closing label, and 4.5 seconds of fading environment at the end.
 Pauses may be customized where the meaning calls for it. Avoid dropping
 silence abruptly, especially when it would imply the episode has ended.
 
-**Mix:** the field-recording bed is genuinely present throughout each speech
-pause, ducked about 12 dB beneath the voice. Its approximate background
-level during rests varies by source from -43.5 to -51 dBFS RMS, not the
-earlier overly loud noise-like rain. Mix target is -16 LUFS integrated and
-a -1.5 dB true-peak ceiling, encoded as 44.1 kHz stereo 128 kbps MP3.
+**Mix (corrected December 12):** the field-recording bed is genuinely present
+through every speech pause, **at exactly the same gain as beneath the
+narration**. No speech-triggered ducking, gain rise, or automatic room-tone
+swell. The fixed source-bed target is approximately **-60 dBFS RMS** across
+all six environments, significantly quieter than the first Spacious release;
+only opening and final fades are permitted. The listener explicitly
+identified the previous 12 dB ducking as a problem. Aim for -16 LUFS
+integrated and a -1.5 dB true-peak ceiling, encoded as 44.1 kHz stereo
+128 kbps MP3.
 No music; no artificial pitch correction; no broadband synthetic weather.
 
 **Six distinct source assignments for production:**
@@ -109,6 +113,23 @@ six voice assignments, spoken text, full audio decoding, mastering, distinct
 environments, licensing, file checksums, and feed consistency. Then listen
 to representative episodes on a phone speaker, headphones, and a regular
 speaker. Do not equate acoustic checks with attentive listening.
+
+## December 12 listener corrections to the released Spacious masters
+
+The listener heard the atmosphere grow louder when the narrator stopped
+speaking. Inspection of `scripts/remaster_six.py` confirmed that the previous
+mix **did** apply speech-dependent 12 dB ducking. This was not a mistaken
+impression. Never key environmental gain to voice activity again.
+
+The listener also found the speech itself too fast, despite approval of the
+Spacious *pause treatment*. Revoice the narration at Kokoro speed **0.78**
+instead of 0.88, preserving the approved `bm_george` voice and thoughtful
+structural pauses. Slowing the voice and adjusting silences are distinct
+decisions; do not simply insert more gaps while retaining hurried speech.
+
+Publish revised files under new `-spacious-v3.mp3` names to bypass cached
+podcast downloads, retain original masters, verify six new enclosures and
+original licenses, and confirm the existing cover does not change.
 
 ## Ambience families
 
