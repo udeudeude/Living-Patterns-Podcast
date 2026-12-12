@@ -167,7 +167,7 @@ def get_field_recording(record):
                   "seconds": round(len(wave) / SAMPLE_RATE, 3), "source_rms": power}
 
 
-def get_ambience(record, seconds, start):
+def get_ambience(record, sample_count, start):
     field, provenance = get_field_recording(record)
     source_start = int(float(start) * SAMPLE_RATE)
     approved = record.get("approved_source_window_seconds")
@@ -180,7 +180,7 @@ def get_ambience(record, seconds, start):
         if source_start >= len(field):
             raise RuntimeError("Source starts beyond recording")
         field = field[source_start:]
-    length = int(seconds * SAMPLE_RATE)
+    length = int(sample_count)
     if len(field) < SAMPLE_RATE * 8:
         raise RuntimeError("Too little usable field recording after approved trim")
     if len(field) >= length:
@@ -296,7 +296,7 @@ def mix(speech, ambient, source_rest_db):
     level automation occurs here. Only opening and closing fades remain.
     """
     if len(ambient) != len(speech):
-        raise RuntimeError("Ambience and voice lengths differ")
+        raise RuntimeError(f"Ambience and voice lengths differ: ambience={len(ambient)}, voice={len(speech)}")
     fixed_db = float(source_rest_db) - 12.0
     rms_bg = float(np.sqrt(np.mean(ambient.astype(np.float64) ** 2)))
     if rms_bg < .00001:
@@ -398,7 +398,7 @@ def main():
         print(f"\\nSTART episode={number}: {ep['title']}; source={setting['key']}",flush=True)
         speech,sections=synthesize_episode(pipe,ep)
         duration=len(speech)/SAMPLE_RATE
-        background,source_info=get_ambience(source,duration,setting["start"])
+        background,source_info=get_ambience(source,len(speech),setting["start"])
         stereo,mix_info=mix(speech,background,setting["rms_db"])
         slug=Path(ep["audio"]).stem
         slug=re.sub(r"-(?:remastered-)?title-first$|-spacious-v2$","",slug)
