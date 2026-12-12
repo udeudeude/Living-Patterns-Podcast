@@ -349,10 +349,13 @@ def encode(path, signal):
                            measure.stderr.decode(errors="replace")[-1500:])
     diagnostics = measure.stderr.decode("utf-8", "replace")
     # The final loudnorm JSON object reports the measured *input* program.
-    match = re.search(r'\\{[^{}]*"input_i"[^{}]*"input_tp"[^{}]*\\}', diagnostics, re.S)
-    if not match:
+    begin = diagnostics.rfind("{")
+    end = diagnostics.find("}", begin) if begin >= 0 else -1
+    if begin < 0 or end < begin:
         raise RuntimeError("Loudness measurement JSON absent from FFmpeg")
-    stats = json.loads(match.group(0))
+    stats = json.loads(diagnostics[begin:end+1])
+    if "input_i" not in stats or "input_tp" not in stats:
+        raise RuntimeError("Incomplete loudness statistics")
     measured_i = float(stats["input_i"])
     measured_tp = float(stats["input_tp"])
     if not np.isfinite(measured_i) or not np.isfinite(measured_tp):
