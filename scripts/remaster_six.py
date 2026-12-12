@@ -4,8 +4,8 @@
 This is a controlled *rebuild*, not time-stretching the four older, robotic
 masters. Approved voice: Kokoro bm_george, British English, speed 0.78.
 Approved pacing reference: Spacious. The spoken ending label is a COMPLETE
-sentence. Atmosphere continues across the speech rests and is dynamically
-lowered beneath words. No music, artificial pitch adjustment or synthetic
+sentence. Atmosphere stays at exactly the same very quiet level during
+speech and pauses. No music, artificial pitch adjustment or synthetic
 rain is used.
 
 By design, generation FAILS when an approved field recording cannot be
