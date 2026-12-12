@@ -1,4 +1,4 @@
-name: Publish the provisional Living Patterns cover
+name: Publish the corrected two-ink Living Patterns cover
 
 on:
   push:
@@ -7,6 +7,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: cover-v2-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   cover:
