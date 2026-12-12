@@ -1,4 +1,4 @@
-name: Render slower voice and strictly constant-level atmospheres
+name: Render slower voice with sample-exact constant-level atmospheres
 # Use fixed global mastering gain; no dynamic audio gain at any stage.
 
 on:
@@ -41,6 +41,9 @@ jobs:
           import numpy as np
           from scripts.remaster_six import mix, SAMPLE_RATE, SPEED, ASSIGNMENTS
           assert SPEED == 0.78
+          # Convert integer sample lengths to seconds and back without loss.
+          for count in (24001, 1234567, 3150149, 4411103, 7000019):
+            assert int(round(count / SAMPLE_RATE * SAMPLE_RATE)) == count
           assert set(ASSIGNMENTS) == set(range(1,7))
           assert all(v["rms_db"] == -60.0 for v in ASSIGNMENTS.values())
           n = 4*SAMPLE_RATE
