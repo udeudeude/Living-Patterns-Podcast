@@ -7,7 +7,7 @@ This document is the production lock for the podcast. Change it deliberately, no
 The narrator is the approved Kokoro `bm_george` voice and is not open for voice auditions. The title-first opening is approved by listening. Other sonic parameters remain provisional until the pilot episodes are reviewed.
 
 - Narrator: Kokoro `bm_george`
-- Kokoro speed: `0.88`
+- Kokoro speed: `0.78` (slowed after December 12, 2026 listener feedback)
 - Opening ambience: a brief margin before the spoken episode title; the 3.0-second original preroll is not a requirement for a title-first opening
 - After episode title: 1.8 seconds
 - Ordinary paragraph pause: 1.35 seconds
@@ -21,7 +21,18 @@ The narrator is the approved Kokoro `bm_george` voice and is not open for voice 
 - MP3: 44.1 kHz, stereo, 96 kbps
 - Music: none by default
 
-The ambience bed should be quiet enough to disappear beneath attentive speech and become perceptible mainly in the breathing spaces. Duck ambience beneath narration rather than competing with it.
+The ambience bed must stay at the SAME very quiet gain during speech and during pauses. Do not sidechain-compress, duck, raise, or restore it in response to narration. Only the atmosphere's natural fluctuations and a gentle whole-episode fade-in/out are permitted.
+
+## Listener correction to pacing and atmosphere (12 December 2026)
+
+The approved `Spacious` pause lengths remain. The **speech itself** was still
+too fast in the December 11 six-episode remasters, so the user requested a
+slower reading. Re-synthesize the same voice (`bm_george`) at `speed=0.78`,
+not 0.88. The atmosphere must NOT increase in volume when narration stops.
+Use a low, constant level through speech and pauses; do not introduce
+speech-triggered gain or dynamic loudness mastering. User listening feedback
+overrides earlier ducking guidance. Archive every prior master and use a new
+filename to prevent podcast client cache collisions.
 
 ## Approved atmosphere direction (11 December 2026)
 
@@ -62,7 +73,7 @@ with narration before production.
 
 The production source for future narration is **Kokoro 0.9.4** with British
 English pipeline `lang_code="b"`, the user-selected **`bm_george`** voice,
-and `speed=0.88`. Episodes 3–6 must be **revoiced from the canonical script**;
+and `speed=0.78` (previously 0.88). Episodes 3–6 must be **revoiced from the canonical script**;
 their older robotic audio must not be reused as a source for future masters.
 Episodes 1–2 already have user-approved remastered narration; the new
 production renderer uses the same narrator for consistency across six episodes.
@@ -82,12 +93,20 @@ complete closing label, and 4.5 seconds of fading environment at the end.
 Pauses may be customized where the meaning calls for it. Avoid dropping
 silence abruptly, especially when it would imply the episode has ended.
 
-**Mix:** the field-recording bed is genuinely present throughout each speech
-pause, ducked about 12 dB beneath the voice. Its approximate background
-level during rests varies by source from -43.5 to -51 dBFS RMS, not the
-earlier overly loud noise-like rain. Mix target is -16 LUFS integrated and
-a -1.5 dB true-peak ceiling, encoded as 44.1 kHz stereo 128 kbps MP3.
-No music; no artificial pitch correction; no broadband synthetic weather.
+**Mix (revised 12 December 2026):** Keep a genuinely constant atmospheric gain,
+regardless of whether there is speech. The previous release used speech-triggered
+ducking up to 12 dB, resulting in an audible swelling of birds, rain, café,
+or fire whenever the narrator paused. The listener rejected that behavior.
+The new masters start 12 dB below each previous episode's unducked source
+target (approximately -55.5 to -63 dBFS RMS before final mastering), without
+any speech-triggered gain changes. Preserve natural variations within the field
+recordings. Fade ambience only at the start and finish of the whole episode.
+Do NOT apply a dynamic loudness-normalization filter downstream, which could
+reintroduce the swelling. Measure integrated loudness, then apply one fixed
+gain to the entire stereo program, limited by a true-peak safety margin.
+Target -16 LUFS integrated where peak limits allow, and a ceiling about
+-2 dB true peak, encoded as 44.1 kHz stereo 128 kbps MP3.
+No music; no artificial pitch correction; no synthetic weather.
 
 **Six distinct source assignments for production:**
 
