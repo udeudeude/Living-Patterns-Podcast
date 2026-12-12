@@ -2,10 +2,9 @@
 """Revoice and remaster the six released reflections without disclosing new episodes.
 
 This is a controlled *rebuild*, not time-stretching the four older, robotic
-masters. Approved voice: Kokoro bm_george, British English, speed 0.88.
+masters. Approved voice: Kokoro bm_george, British English, speed 0.78.
 Approved pacing reference: Spacious. The spoken ending label is a COMPLETE
-sentence. Atmosphere continues across the speech rests and is dynamically
-lowered beneath words. No music, artificial pitch adjustment or synthetic
+sentence. Atmosphere continues across the speech rests and is held at the same low level during speech and pauses. No music, artificial pitch adjustment or synthetic
 rain is used.
 
 By design, generation FAILS when an approved field recording cannot be
@@ -29,10 +28,10 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 EPISODES = ROOT / "data" / "episodes.json"
 LIBRARY = ROOT / "data" / "atmosphere-library.json"
-OUT = ROOT / "auditions" / "remaster-v2"
+OUT = ROOT / "auditions" / "remaster-v3"
 SAMPLE_RATE = 24000
 VOICE = "bm_george"
-SPEED = 0.88
+SPEED = 0.78
 SPOKEN_ENDING = "Here's a small practice to try."
 CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
 USER_AGENT = "LivingPatternsPodcast/1.0 (field recording attribution in repository)"
@@ -41,12 +40,12 @@ USER_AGENT = "LivingPatternsPodcast/1.0 (field recording attribution in reposito
 # A sequence of distinct places helps prevent repeating one environmental bed
 # throughout the series. Bird recordings 1 and 6 preserve the original choices.
 ASSIGNMENTS = {
-    1: {"key": "garden-birds-ezwa", "start": 0, "rms_db": -43.5},
-    2: {"key": "berlin-cafe", "start": 65, "rms_db": -47.5},
-    3: {"key": "window-rain", "start": 8, "rms_db": -51.0},
-    4: {"key": "fireplace", "start": 0, "rms_db": -45.5},
-    5: {"key": "central-park-playground", "start": 7, "rms_db": -49.0},
-    6: {"key": "garden-dawn-philipquintonsound", "start": 0, "rms_db": -45.5},
+    1: {"key": "garden-birds-ezwa", "start": 0, "rms_db": -60.0},
+    2: {"key": "berlin-cafe", "start": 65, "rms_db": -60.0},
+    3: {"key": "window-rain", "start": 8, "rms_db": -60.0},
+    4: {"key": "fireplace", "start": 0, "rms_db": -60.0},
+    5: {"key": "central-park-playground", "start": 7, "rms_db": -60.0},
+    6: {"key": "garden-dawn-philipquintonsound", "start": 0, "rms_db": -60.0},
 }
 
 
@@ -289,35 +288,41 @@ def synthesize_episode(pipe, ep):
 
 
 def mix(speech, ambient, rms_db):
+    """Keep the environment constant throughout speech and silence.
+
+    Prior versions deliberately used a 12 dB speech-triggered duck, and that
+    created an audible 'surge' whenever the narrator paused. This is removed.
+    Room tone is held at a stable, *lower* fixed gain throughout. Only the
+    program's opening and closing boundaries use a fade.
+    """
     if len(ambient) != len(speech):
         raise RuntimeError("Ambience and voice lengths differ")
-    frames_per= int(.06 * SAMPLE_RATE)
-    n_frames = math.ceil(len(speech)/frames_per)
-    padded = np.pad(speech, (0,n_frames*frames_per-len(speech)))
-    rms=np.sqrt(np.mean(padded.reshape(n_frames,frames_per)**2, axis=1)+1e-12)
-    ref=max(float(np.percentile(rms, 88))*.15, .008)
-    voiced=np.clip((rms-ref)/(ref*3.0),0,1)
-    # Smooth short syllabic changes for a stable, continuous bed.
-    envelope=np.convolve(voiced,np.ones(21,dtype=np.float32)/21,mode="same")
-    gain=np.repeat(10**((-12.0*envelope)/20),frames_per)[:len(speech)]
-    rms_bg=float(np.sqrt(np.mean(ambient.astype(np.float64)**2)))
-    target=10**(rms_db/20)
-    bg=ambient*(target/rms_bg)*gain[:,None]
-    ramp=min(int(1.6*SAMPLE_RATE),len(bg)//5)
-    bg[:ramp]*=np.linspace(0,1,ramp,dtype=np.float32)[:,None]
-    tail=min(int(3.8*SAMPLE_RATE),len(bg)//6)
-    bg[-tail:]*=np.linspace(1,0,tail,dtype=np.float32)[:,None]
-    # The narration is the central anchor, field recording retains subtle stereo.
-    stereo=np.stack((speech,speech),axis=1)+bg
+    rms_bg = float(np.sqrt(np.mean(ambient.astype(np.float64)**2)))
+    if rms_bg < .0001:
+        raise RuntimeError("Field recording is too quiet to normalize")
+    target = 10 ** (rms_db / 20)
+    fixed_gain = target / rms_bg
+    bg = ambient * fixed_gain
+    ramp = min(int(1.6 * SAMPLE_RATE), len(bg)//5)
+    bg[:ramp] *= np.linspace(0, 1, ramp, dtype=np.float32)[:, None]
+    tail = min(int(3.8 * SAMPLE_RATE), len(bg)//6)
+    bg[-tail:] *= np.linspace(1, 0, tail, dtype=np.float32)[:, None]
+    # No voice-activity detector or envelope is permitted in the ambience
+    # gain path. The original field recording may fluctuate naturally, but it
+    # will never become louder *because* speech has stopped.
+    stereo = np.stack((speech, speech), axis=1) + bg
     if float(np.max(np.abs(stereo))) > 1.3:
         raise RuntimeError("Unexpected extreme peak during mixing")
     return stereo.astype(np.float32), {
-        "target_ambience_rest_dbfs":rms_db,
-        "ducking_nominal_db":12,
-        "background_mixed_rms_dbfs":round(20*math.log10(float(np.sqrt(np.mean(bg.astype(np.float64)**2)))+1e-12),2),
-        "narration_peak":round(float(np.max(np.abs(speech))),3),
+        "target_ambience_dbfs": rms_db,
+        "ducking_nominal_db": 0,
+        "gain_behavior": "fixed; independent of narration",
+        "fixed_ambient_gain_db": round(20 * math.log10(fixed_gain), 2),
+        "background_mixed_rms_dbfs": round(
+            20 * math.log10(float(np.sqrt(np.mean(bg.astype(np.float64)**2))) + 1e-12), 2
+        ),
+        "narration_peak": round(float(np.max(np.abs(speech))), 3),
     }
-
 
 def encode(path, signal):
     wave = np.clip(signal, -.99, .99).astype("<f4")
@@ -353,7 +358,7 @@ def main():
         raise RuntimeError("Published inventory changed; stop and re-review assignments")
     if len(sources)<15:
         raise RuntimeError("The approved atmosphere library is missing entries")
-    if any(e["ending_label"] != "A small practice" for e in episodes):
+    if any(e["ending_label"] != SPOKEN_ENDING for e in episodes):
         raise RuntimeError("Unexpected existing ending label; review narration change")
     OUT.mkdir(parents=True,exist_ok=True)
     pipe=KPipeline(lang_code="b")
@@ -373,9 +378,9 @@ def main():
         background,source_info=get_ambience(source,duration,setting["start"])
         stereo,mix_info=mix(speech,background,setting["rms_db"])
         slug=Path(ep["audio"]).stem
-        slug=re.sub(r"-(?:remastered-)?title-first$","",slug)
+        slug=re.sub(r"-(?:spacious-v[0-9]+|(?:remastered-)?title-first)$","",slug)
         # Use a distinct published filename to bust caching in podcast clients.
-        filename=f"{slug}-spacious-v2.mp3"
+        filename=f"{slug}-spacious-v3.mp3"
         target=ROOT/filename
         if target.exists():
             raise RuntimeError("Refuse to overwrite any previously released master: "+filename)
@@ -407,7 +412,7 @@ def main():
         raise RuntimeError("Exactly six distinct masters required")
     EPISODES.write_text(json.dumps(episodes,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     OUT.joinpath("manifest.json").write_text(
-        json.dumps({"created_utc":stamp,"production_version":"spacious-v2",
+        json.dumps({"created_utc":stamp,"production_version":"spacious-v3",
                     "originals_retained":True,"results":results},ensure_ascii=False,indent=2)+"\n",
         encoding="utf-8")
     cards="\n".join(
@@ -428,13 +433,13 @@ h2{font-size:1.6rem;margin:0}article{background:#fffdf6;border:1px solid #d0d0c3
 audio{width:100%;margin-top:17px}p{line-height:1.6}
 </style></head><body><main><h1>The six spacious remasters</h1>
 <p>All six reflections rebuilt using the established British narrator (bm_george),
-the approved spacious timing and distinct quiet environments. The isolated
+the slower, approved spacious timing and constant-level quiet environments. The isolated
 “A small practice” heading is now a complete spoken sentence.</p>
 ''' + cards + '''<p>Original masters remain archived in the repository. This listening
 room displays the updated full-length recordings, not short demonstrations.</p>
 </main></body></html>'''
     OUT.joinpath("index.html").write_text(page,encoding="utf-8")
-    print("Finished all six full-length remastered masters",flush=True)
+    print("Finished all six full-length slower, fixed-bed remastered masters",flush=True)
 
 
 if __name__=="__main__":
