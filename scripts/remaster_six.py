@@ -2,7 +2,7 @@
 """Revoice and remaster the six released reflections without disclosing new episodes.
 
 This is a controlled *rebuild*, not time-stretching the four older, robotic
-masters. Approved voice: Kokoro bm_george, British English, speed 0.88.
+masters. Approved voice: Kokoro bm_george, British English, speed 0.78.
 Approved pacing reference: Spacious. The spoken ending label is a COMPLETE
 sentence. Atmosphere continues across the speech rests and is dynamically
 lowered beneath words. No music, artificial pitch adjustment or synthetic
@@ -456,7 +456,7 @@ h2{font-size:1.6rem;margin:0}article{background:#fffdf6;border:1px solid #d0d0c3
 audio{width:100%;margin-top:17px}p{line-height:1.6}
 </style></head><body><main><h1>The six slower Spacious remasters</h1>
 <p>All six reflections rebuilt using the established British narrator (bm_george),
-the approved spacious timing and distinct quiet environments. The isolated
+the approved spacious timing and a fixed, quiet background throughout speech and pauses. The isolated
 “A small practice” heading is now a complete spoken sentence.</p>
 ''' + cards + '''<p>Original masters remain archived in the repository. This listening
 room displays the updated full-length recordings, not short demonstrations.</p>
