@@ -71,7 +71,12 @@ def main():
     center_text("PATTERNS", 565, title_font)
     draw.line((820, 952, 2180, 952), fill=(186, 72, 53), width=3)
 
-    emblem_size = 1715
+    # Listener-approved adjustment: reduce the circular village engraving
+    # to approximately HALF its previous 1715-pixel diameter, without moving
+    # the title, border or subtitle. Keep its original center (y=1855.5).
+    old_emblem_size = 1715
+    emblem_size = round(old_emblem_size / 2)
+    emblem_top = 998 + (old_emblem_size - emblem_size) // 2
     emblem = original.resize((emblem_size, emblem_size), Image.Resampling.LANCZOS)
     # Feather only the outer 12 pixels of the enlarged square, not the rings.
     yy, xx = np.ogrid[:emblem_size, :emblem_size]
@@ -79,7 +84,7 @@ def main():
         xx, yy, emblem_size - 1 - xx, emblem_size - 1 - yy))
     mask = Image.fromarray(
         np.uint8(np.clip(distance.astype(np.float32) / 12, 0, 1) * 255))
-    cover.paste(emblem, ((width - emblem_size) // 2, 998), mask)
+    cover.paste(emblem, ((width - emblem_size) // 2, emblem_top), mask)
     center_text("REFLECTIONS ON THE LIFE OF PLACES", 2772, caption_font, spacing=2.7)
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
