@@ -1,0 +1,78 @@
+name: Publish exactly centered village-circle cover
+
+on:
+  push:
+    paths:
+      - ".github/workflows/publish-centered-cover.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  render-and-verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install image tools
+        run: python -m pip install "Pillow>=10,<13" "numpy>=1.26,<3"
+      - name: Center published circle at 1500,1500 and build share image
+        run: |
+          set -euo pipefail
+          python scripts/center_published_cover.py \
+            --source living-patterns-cover-20261213-small-circle.jpg \
+            --output living-patterns-cover-20261213-centered.jpg
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          new=Path("living-patterns-cover-20261213-centered.jpg")
+          with Image.open(new) as img:
+              assert img.size == (3000,3000) and img.mode=="RGB"
+              small=img.resize((610,610), Image.Resampling.LANCZOS)
+          assert new.stat().st_size > 80000
+          with Image.open("living-patterns-cover-20261213-centered-160.png") as img:
+              assert img.size == (160,160)
+          og=Image.new("RGB",(1200,630),(249,239,215))
+          og.paste(small,((1200-610)//2,10))
+          og.save("og-20261213-centered.png",optimize=True)
+          show_path=Path("data/show.json")
+          show=json.loads(show_path.read_text(encoding="utf-8"))
+          show["cover"]=new.name
+          show["og_image"]="og-20261213-centered.png"
+          show_path.write_text(json.dumps(show,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+          PY
+      - name: Rebuild and validate feed and site without changing any episode
+        run: |
+          set -euo pipefail
+          python scripts/build.py
+          python scripts/build.py --check
+          python - <<'PY'
+          import subprocess
+          from xml.etree import ElementTree as ET
+          old=ET.fromstring(subprocess.check_output(["git","show","HEAD:feed.xml"]))
+          new=ET.parse("feed.xml").getroot()
+          old_items=[ET.tostring(x) for x in old.findall("./channel/item")]
+          new_items=[ET.tostring(x) for x in new.findall("./channel/item")]
+          assert len(old_items)==len(new_items)==6
+          assert old_items==new_items, "Must not change any published episode content/audio/identity."
+          url="https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-centered.jpg"
+          assert new.findtext("./channel/image/url")==url
+          itunes="{http://www.itunes.com/dtds/podcast-1.0.dtd}image"
+          assert new.find("./channel/"+itunes).get("href")==url
+          print("Success: podcast show and Apple Podcasts artwork updated, all six episodes unchanged.")
+          PY
+      - name: Commit image and feed, remove one-time workflow
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/publish-centered-cover.yml
+          git add living-patterns-cover-20261213-centered.jpg living-patterns-cover-20261213-centered-160.png og-20261213-centered.png data/show.json feed.xml preview-feed.xml index.html
+          git commit -m "Place village engraving at the exact center of full podcast cover"
+          git push origin HEAD:center-village-emblem-on-entire-cover-20261213
