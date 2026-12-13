@@ -50,6 +50,24 @@ replacing the human structures. **The user supplied this image on
 - The title must be recognizable at 80×80 pixels and retain a trace of
   the engraving at 150×150. Keep the central image unclipped.
 
+## Typography: preserve the originally approved cover
+
+The original 3000×3000 provisional cover approved in conversation used
+**EB Garamond 08 Regular at 306px** for the words **LIVING** and **PATTERNS**
+at respective top positions 272px and 565px. The subordinate caption,
+**REFLECTIONS ON THE LIFE OF PLACES**, used **EB Garamond 12 Regular at
+69px**, positioned at 2772px with 2.7px letter spacing. Center all text on
+the full 3000px canvas.
+
+The first published cover inadvertently replaced this typeface with
+different lettering. The subsequent circle edits preserved the unintended
+substitution. The original Garamond was restored on 13 December 2026
+using these exact font faces and measured positions, while retaining the
+smaller illustration at (1500,1500). **Do not substitute another font,
+reposition the lettering, or re-render it with a system fallback**. Pin
+the approved fonts from an identifiable open-source source in build
+automation and verify typeface metrics, not merely that the image opens.
+
 ## Acceptance
 
 Inspect the cover at 3000px and at 150px and 80px. Confirm that the
