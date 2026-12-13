@@ -19,24 +19,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Install book typography and image dependencies
+      - name: Install image processing dependency
         run: |
           set -euo pipefail
-          sudo apt-get update -qq
-          sudo apt-get install -y fonts-ebgaramond
-          python -m pip install "Pillow>=10,<13" "numpy>=1.26,<3"
+          python -m pip install "Pillow>=10,<13"
       - name: Render approved square cover with half-size original emblem
         run: |
           set -euo pipefail
-          TITLE_FONT="$(find /usr/share/fonts -type f -iname 'EBGaramond08-Regular.ttf' | head -n 1)"
-          CAPTION_FONT="$(find /usr/share/fonts -type f -iname 'EBGaramond12-Regular.ttf' | head -n 1)"
-          test -n "$TITLE_FONT" && test -f "$TITLE_FONT"
-          test -n "$CAPTION_FONT" && test -f "$CAPTION_FONT"
-          python scripts/build_cover.py \
-            --source artwork/source-village-provisional.jpg \
-            --output living-patterns-cover-20261213-small-circle.jpg \
-            --font "$TITLE_FONT" \
-            --caption-font "$CAPTION_FONT"
+          python scripts/shrink_published_cover.py \
+            --source living-patterns-cover-20261211.jpg \
+            --output living-patterns-cover-20261213-small-circle.jpg
           python - <<'PY'
           import json
           from pathlib import Path
