@@ -1,8 +1,8 @@
 # Living Patterns: provisional cover art direction
 
-Status: art direction chosen, **rendering pending**. Do not change the published
-cover metadata until the proposed artwork is physically available, inspected
-at full size and thumbnail size, and approved.
+Status: the user approved publishing the provisional artwork on 13 December
+2026, with the central village circle reduced to **half its previous diameter**.
+The book-inspired design remains provisional until the user finalizes it.
 
 ## Reference: Alexander's book-design grammar
 
@@ -33,8 +33,9 @@ replacing the human structures. **The user supplied this image on
   with a high-contrast white square.
 - At the top, exceptionally legible **LIVING PATTERNS** set in an old-style
   book serif, modest tracking, not a modern sans-serif logo.
-- The supplied **circular engraving in the central field**, large enough to
-  read as the organizing emblem while allowing breathing room for the title.
+- The supplied **circular engraving in the central field**, at approximately
+  858 pixels in diameter on a 3000-pixel cover (half the previous 1715 pixels).
+  Preserve the original circle center and the ample new negative space.
 - One thin vermilion outline or pair of understated fine rules at the edge;
   avoid ornamental additions that compete with the image's existing double
   ring.
@@ -54,6 +55,8 @@ center image is the actual supplied image, the double ring is intact,
 letters are spelled correctly, and this remains an independent
 podcast influenced by Alexander, not an edition of his books.
 
-Publishing this design requires the final actual JPG/PNG asset and an
-explicit source provenance/rights check. The existing published cover
-remains in place until these conditions are satisfied.
+The user has authorized publication of this smaller-emblem **provisional**
+cover now. Keep the prior artwork for rollback. Publish under a new filename
+so podcast applications do not retain the previous image indefinitely.
+Do not change the spoken audio, episode identity, or release dates as part
+of this cover update.
