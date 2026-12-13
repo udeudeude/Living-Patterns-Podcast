@@ -1,0 +1,93 @@
+name: Publish half-size village-circle cover
+
+on:
+  push:
+    paths:
+      - ".github/workflows/publish-cover-half-circle.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install book typography and image dependencies
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-ebgaramond
+          python -m pip install "Pillow>=10,<13" "numpy>=1.26,<3"
+      - name: Render approved square cover with half-size original emblem
+        run: |
+          set -euo pipefail
+          TITLE_FONT="$(find /usr/share/fonts -type f -iname 'EBGaramond08-Regular.ttf' | head -n 1)"
+          CAPTION_FONT="$(find /usr/share/fonts -type f -iname 'EBGaramond12-Regular.ttf' | head -n 1)"
+          test -n "$TITLE_FONT" && test -f "$TITLE_FONT"
+          test -n "$CAPTION_FONT" && test -f "$CAPTION_FONT"
+          python scripts/build_cover.py \
+            --source artwork/source-village-provisional.jpg \
+            --output living-patterns-cover-20261213-small-circle.jpg \
+            --font "$TITLE_FONT" \
+            --caption-font "$CAPTION_FONT"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          img=Path("living-patterns-cover-20261213-small-circle.jpg")
+          with Image.open(img) as im:
+              assert im.size == (3000,3000), im.size
+              assert im.mode == "RGB", im.mode
+          assert img.stat().st_size > 80000, img.stat().st_size
+          thumbnail=Path("living-patterns-cover-20261213-small-circle-160.png")
+          with Image.open(thumbnail) as im:
+              assert im.size == (160,160)
+          # Use this exact composition for the sharing thumbnail as well.
+          with Image.open(img) as im:
+              square=im.convert("RGB").resize((610,610),Image.Resampling.LANCZOS)
+          canvas=Image.new("RGB",(1200,630),(249,239,215))
+          canvas.paste(square,((1200-610)//2,10))
+          canvas.save("og-20261213-small-circle.png",optimize=True)
+          show_path=Path("data/show.json")
+          show=json.loads(show_path.read_text())
+          show["cover"]=img.name
+          show["og_image"]="og-20261213-small-circle.png"
+          show_path.write_text(json.dumps(show,indent=2,ensure_ascii=False)+"\n")
+          print("Approved cover asset prepared:",img.name,"bytes:",img.stat().st_size)
+          PY
+      - name: Regenerate feeds and verify no episodes or audio URLs change
+        run: |
+          set -euo pipefail
+          python scripts/build.py
+          python scripts/build.py --check
+          python - <<'PY'
+          import subprocess
+          from xml.etree import ElementTree as ET
+          old=ET.fromstring(subprocess.check_output(["git","show","HEAD:feed.xml"]))
+          new=ET.parse("feed.xml").getroot()
+          old_entries=[(n.findtext("guid"),n.find("enclosure").get("url"),n.findtext("pubDate")) for n in old.findall("./channel/item")]
+          new_entries=[(n.findtext("guid"),n.find("enclosure").get("url"),n.findtext("pubDate")) for n in new.findall("./channel/item")]
+          assert len(old_entries)==len(new_entries)==6
+          assert old_entries==new_entries, "Cover-only release must not change audio enclosures, GUIDs or publication dates."
+          source=new.find("./channel/image/url").text
+          image=new.find("./channel/{http://www.itunes.com/dtds/podcast-1.0.dtd}image").get("href")
+          expected="https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-small-circle.jpg"
+          assert source==image==expected,(source,image)
+          print("Verified cover URLs in both podcast image tags; six episode identities and audio references unchanged.")
+          PY
+      - name: Commit verified cover, metadata and feed without retaining one-shot workflow
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/publish-cover-half-circle.yml
+          git add living-patterns-cover-20261213-small-circle.jpg living-patterns-cover-20261213-small-circle-160.png og-20261213-small-circle.png data/show.json feed.xml preview-feed.xml index.html
+          git commit -m "Publish approved half-diameter village circle cover in podcast feed"
+          git push origin HEAD:publish-smaller-cover-20261213
