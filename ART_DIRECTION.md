@@ -35,7 +35,9 @@ replacing the human structures. **The user supplied this image on
   book serif, modest tracking, not a modern sans-serif logo.
 - The supplied **circular engraving in the central field**, at approximately
   858 pixels in diameter on a 3000-pixel cover (half the previous 1715 pixels).
-  Preserve the original circle center and the ample new negative space.
+  Place the circle's geometric center at exactly **(1500, 1500)** on the
+  complete 3000 × 3000 square, not halfway between the title and subtitle.
+  Preserve the ample negative space and original ring.
 - One thin vermilion outline or pair of understated fine rules at the edge;
   avoid ornamental additions that compete with the image's existing double
   ring.

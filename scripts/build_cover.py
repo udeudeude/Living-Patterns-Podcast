@@ -76,7 +76,8 @@ def main():
     # the title, border or subtitle. Keep its original center (y=1855.5).
     old_emblem_size = 1715
     emblem_size = round(old_emblem_size / 2)
-    emblem_top = 998 + (old_emblem_size - emblem_size) // 2
+    # Center on the whole square (1500,1500), not between title and subtitle.
+    emblem_top = (width - emblem_size) // 2
     emblem = original.resize((emblem_size, emblem_size), Image.Resampling.LANCZOS)
     # Feather only the outer 12 pixels of the enlarged square, not the rings.
     yy, xx = np.ogrid[:emblem_size, :emblem_size]
