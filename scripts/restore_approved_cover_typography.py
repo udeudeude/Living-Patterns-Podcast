@@ -22,7 +22,7 @@ SIZE = 3000
 PAPER = (249,239,215)
 INK = (30,26,22)
 # Strictly disjoint from the red horizontal rule, frame, and engraved circle.
-TITLE_RECT = (650,240,2350,820)
+TITLE_RECT = (400,200,2600,860)
 CAPTION_RECT = (650,2740,2350,2850)
 
 EXPECTED = {
@@ -94,6 +94,14 @@ def main():
     center("LIVING",272,title)
     center("PATTERNS",565,title)
     center("REFLECTIONS ON THE LIFE OF PLACES",2772,caption,2.7)
+
+    # Ensure no detached fragments of the old, wider font survived in
+    # the left or right margins of the title block. The new title begins
+    # no further left than x=789 and ends no further right than x=2208.
+    for x0,x1 in [(260,740),(2260,2740)]:
+        region=np.asarray(output.crop((x0,250,x1,815)))
+        if np.any(np.all(region < 125,axis=2)):
+            raise RuntimeError(f"Stray old lettering remains in title margin {x0}:{x1}")
 
     for name,box in [
         ("LIVING",(700,260,2300,505)),
