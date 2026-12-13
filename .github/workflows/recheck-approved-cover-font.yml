@@ -3,7 +3,7 @@ name: Recheck and restore original approved cover lettering
 on:
   push:
     paths:
-      - .github/workflows/restore-approved-cover-font.yml
+      - .github/workflows/recheck-approved-cover-font.yml
 
 permissions:
   contents: write
