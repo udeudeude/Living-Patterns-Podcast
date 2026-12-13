@@ -1,0 +1,102 @@
+name: Restore the originally approved cover typography
+
+on:
+  push:
+    paths:
+      - .github/workflows/restore-approved-cover-font.yml
+
+permissions:
+  contents: write
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install image processing packages
+        run: python -m pip install "Pillow>=10,<13" "numpy>=1.26,<3"
+      - name: Obtain original open-source Garamond faces for this build only
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/original-typography"
+          curl -fLsS --retry 3 --retry-delay 2 \
+            'https://raw.githubusercontent.com/suchow/Dissertate/master/assets/fonts/EB%20Garamond/EBGaramond08-Regular.otf' \
+            -o "$RUNNER_TEMP/original-typography/EBGaramond08-Regular.otf"
+          curl -fLsS --retry 3 --retry-delay 2 \
+            'https://raw.githubusercontent.com/suchow/Dissertate/master/assets/fonts/EB%20Garamond/EBGaramond12-Regular.otf' \
+            -o "$RUNNER_TEMP/original-typography/EBGaramond12-Regular.otf"
+          python - <<'PY'
+          from PIL import ImageFont
+          from pathlib import Path
+          import os
+          root=Path(os.environ["RUNNER_TEMP"])/"original-typography"
+          for filename in ["EBGaramond08-Regular.otf","EBGaramond12-Regular.otf"]:
+              p=root/filename
+              assert p.stat().st_size > 150000, filename
+              f=ImageFont.truetype(str(p),69)
+              assert "Garamond" in f.getname()[0]
+              print(f.getname(), filename, p.stat().st_size)
+          PY
+      - name: Restore original title and caption and preserve circle pixels
+        run: |
+          set -euo pipefail
+          python scripts/restore_approved_cover_typography.py \
+            --source living-patterns-cover-20261213-centered.jpg \
+            --output living-patterns-cover-20261213-original-type.jpg \
+            --title-font "$RUNNER_TEMP/original-typography/EBGaramond08-Regular.otf" \
+            --caption-font "$RUNNER_TEMP/original-typography/EBGaramond12-Regular.otf"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          path=Path("living-patterns-cover-20261213-original-type.jpg")
+          with Image.open(path) as im:
+              assert im.size==(3000,3000)
+              assert im.mode=="RGB"
+              square=im.resize((610,610),Image.Resampling.LANCZOS)
+          assert path.stat().st_size>80000
+          og=Image.new("RGB",(1200,630),(249,239,215))
+          og.paste(square,((1200-610)//2,10))
+          og.save("og-20261213-original-type.png",optimize=True)
+          show_path=Path("data/show.json")
+          data=json.loads(show_path.read_text(encoding="utf-8"))
+          data["cover"]=path.name
+          data["og_image"]="og-20261213-original-type.png"
+          show_path.write_text(json.dumps(data,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+          PY
+      - name: Rebuild feeds and preserve every podcast episode
+        run: |
+          set -euo pipefail
+          python scripts/build.py
+          python scripts/build.py --check
+          python - <<'PY'
+          import subprocess
+          from xml.etree import ElementTree as ET
+          old=ET.fromstring(subprocess.check_output(["git","show","HEAD:feed.xml"]))
+          new=ET.parse("feed.xml").getroot()
+          prev=[ET.tostring(e) for e in old.findall("./channel/item")]
+          current=[ET.tostring(e) for e in new.findall("./channel/item")]
+          assert len(prev)==len(current)==6
+          assert prev==current, "A cover-only correction must not alter episodes."
+          expected="https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-original-type.jpg"
+          assert new.findtext("./channel/image/url")==expected
+          assert new.find("./channel/{http://www.itunes.com/dtds/podcast-1.0.dtd}image").get("href")==expected
+          print("Original font restored, feed references updated, all six episodes untouched.")
+          PY
+      - name: Commit verified cover and feed without committing font files
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/restore-approved-cover-font.yml
+          git add living-patterns-cover-20261213-original-type.jpg \
+            living-patterns-cover-20261213-original-type-160.png \
+            og-20261213-original-type.png data/show.json feed.xml preview-feed.xml index.html
+          git commit -m "Restore originally approved Garamond lettering to centered podcast cover"
+          git push origin HEAD:restore-original-approved-font-20261213
