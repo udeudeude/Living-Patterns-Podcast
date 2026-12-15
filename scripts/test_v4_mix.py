@@ -50,3 +50,16 @@ assert mod.ASSIGNMENTS[2]["rms_db"] == -44.5
 assert mod.ASSIGNMENTS[5]["rms_db"] == -46.0
 assert len(mod.THOUGHT_PAUSES) == 6
 print("PASS: v4 approved ambience targets and thought scores")
+
+# Exercise the actual sentence parser against all published reflections before
+# downloading speech models. This catches escaped-regex regressions.
+import json
+import re
+records = json.loads((mod.EPISODES).read_text())
+for episode in records:
+    for i, paragraph in enumerate(episode["reflection"]):
+        sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z])", paragraph.strip())
+        assert len(sentences) == len(mod.THOUGHT_PAUSES[episode["number"]][i]), (episode["number"], i)
+        assert " ".join(sentences) == paragraph.strip()
+        assert all(part.endswith((".", "!", "?")) for part in sentences)
+print("PASS: all six sentence scores match source texts")
