@@ -1,0 +1,1373 @@
+{
+  "created_utc": "2026-12-15T22:24:19Z",
+  "production_version": "spacious-v4-contemplative",
+  "originals_retained": true,
+  "results": [
+    {
+      "episode": 1,
+      "title": "Begin with the place that already works",
+      "audio": "2026-08-18-begin-with-the-place-that-already-works-spacious-v4.mp3",
+      "duration_seconds": 197.02,
+      "audio_sha256": "68c5f4dee26b210e66fdaccf143f20d8c7fca740c776108ab728be222f36eef0",
+      "size_bytes": 3153545,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 4.42,
+          "kokoro_chunks": 1,
+          "chars": 40,
+          "text_sha256": "8db888739075dd09acb0e6f8fdcc491f70d33e0e00d26525bb439004e57220a2",
+          "following_pause_seconds": 2.8
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 7.83,
+          "duration_seconds": 12.05,
+          "kokoro_chunks": 1,
+          "chars": 126,
+          "text_sha256": "8b9084b68feffd8a0753ce3cc005207acd37637d6ede1327551adcd0b3b3bf5e",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 21.02,
+          "duration_seconds": 7.9,
+          "kokoro_chunks": 1,
+          "chars": 73,
+          "text_sha256": "2c599a681be9d4582bd78b46bbbcb2e91cb3edbe3880b51deb8ada817f5b685c",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 30.22,
+          "duration_seconds": 6.67,
+          "kokoro_chunks": 1,
+          "chars": 66,
+          "text_sha256": "26b4877999aaee61bd7f60f8e6062f4d1beea821c8cccf0b4e433c07450906e9",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 37.8,
+          "duration_seconds": 5.28,
+          "kokoro_chunks": 1,
+          "chars": 49,
+          "text_sha256": "c711a0d2637f6ee4bf80037d08c7c742970dc45f9beb1c44b88c8d919f12c9f9",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 44.27,
+          "duration_seconds": 5.88,
+          "kokoro_chunks": 1,
+          "chars": 59,
+          "text_sha256": "fa643af9478b8fc142588cf66cb8c360fc0b1fe16fdc4ba6d389bb821a2e5f2b",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 51.15,
+          "duration_seconds": 4.4,
+          "kokoro_chunks": 1,
+          "chars": 39,
+          "text_sha256": "7b98afd99a625cbb2aebe643d65adf3f83a439eb7c276d5ab3aae9bfd706ff7c",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 59.25,
+          "duration_seconds": 4.85,
+          "kokoro_chunks": 1,
+          "chars": 45,
+          "text_sha256": "a6ed044982c7a560392c68285d4d921593551f0ddce5b71580f81ecb40a75f07",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 65.4,
+          "duration_seconds": 5.67,
+          "kokoro_chunks": 1,
+          "chars": 54,
+          "text_sha256": "652ee348c702a3828b385b2c656ddd2d68f170fa9ca760023cdf244ed4f0cb20",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 71.97,
+          "duration_seconds": 7.95,
+          "kokoro_chunks": 1,
+          "chars": 81,
+          "text_sha256": "3ddbb016c4adb0a5a404e905424f7f13df0d4f35de00cc14f5ea1cdf8475f7a1",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 81.12,
+          "duration_seconds": 4.4,
+          "kokoro_chunks": 1,
+          "chars": 37,
+          "text_sha256": "594f58193f47b36e2b7a7855e3ad34326e5e55f606845584c818b6fa551bd607",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 86.52,
+          "duration_seconds": 6.6,
+          "kokoro_chunks": 1,
+          "chars": 70,
+          "text_sha256": "3df564d5448c33f6c32c1f9328a263ebad64bee6758c9d14b249905615cf33e2",
+          "following_pause_seconds": 3.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 97.02,
+          "duration_seconds": 5.1,
+          "kokoro_chunks": 1,
+          "chars": 48,
+          "text_sha256": "7086f3ba42316d618b1dd614492c71ef16c908b376ebab9164ddcf8111098286",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 103.02,
+          "duration_seconds": 5.2,
+          "kokoro_chunks": 1,
+          "chars": 53,
+          "text_sha256": "0320a60cabb34b39ad812eddc2d7bd65a984dc7f581329a6c5b2728b0c180c7b",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 109.42,
+          "duration_seconds": 5.12,
+          "kokoro_chunks": 1,
+          "chars": 50,
+          "text_sha256": "28ef18216f264797bd3f4aa97d8316360c3e43add63ac945931dd3a16e0c294f",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 115.55,
+          "duration_seconds": 6.38,
+          "kokoro_chunks": 1,
+          "chars": 59,
+          "text_sha256": "09656d7874f67e89c54cf42caf49d603825a9920fc3dacf647a89ed091ec9f2d",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 123.07,
+          "duration_seconds": 12.82,
+          "kokoro_chunks": 1,
+          "chars": 141,
+          "text_sha256": "827922a774054a809cff051936c8fccd836f4b9da2d410877d132199e2f0f5cf",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 139.6,
+          "duration_seconds": 4.75,
+          "kokoro_chunks": 1,
+          "chars": 43,
+          "text_sha256": "0aa7952fceba5c4b96b8276224986738c636eadac4799e7a17256978d59febd7",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 145.55,
+          "duration_seconds": 5.58,
+          "kokoro_chunks": 1,
+          "chars": 57,
+          "text_sha256": "bd80591ea4bfb3d778c5a630a45b031b89324e5ca635a4d0b9280789683ed92f",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 152.12,
+          "duration_seconds": 4.7,
+          "kokoro_chunks": 1,
+          "chars": 41,
+          "text_sha256": "8577061c0dda3dcf170710c8d85182628e4c4e817e582227930093e6a2cbfb5b",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 157.97,
+          "duration_seconds": 6.8,
+          "kokoro_chunks": 1,
+          "chars": 70,
+          "text_sha256": "f45e05924ec8a07922ffba7ed7bd49aa06034b3fce1b1cf05d39205cd70a8e62",
+          "following_pause_seconds": 5.5
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 170.27,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 176.27,
+          "duration_seconds": 16.25,
+          "kokoro_chunks": 1,
+          "chars": 181,
+          "text_sha256": "acd25af9d0af4146658de5999501f367381765001bec5c3c004b463ecee1bb75",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "garden-birds-ezwa",
+      "ambience_source_url": "https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg",
+      "license": "public domain",
+      "source_details": {
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Birds_singing_in_garden.ogg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "sha256": "c3a9cbbecb313810e6ca9a0c38743a7548749a0c18fda5659f9d5dc7060bddd8",
+        "seconds": 49.476,
+        "source_rms": 0.003553975174466542,
+        "looped": true,
+        "source_start_seconds": 0
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -57.5,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.3604927,
+        "background_mixed_rms_dbfs": -57.54,
+        "narration_peak": 0.445,
+        "start_end_fades_only": true
+      }
+    },
+    {
+      "episode": 2,
+      "title": "Make room for the middle",
+      "audio": "2026-08-19-make-room-for-the-middle-spacious-v4.mp3",
+      "duration_seconds": 197.2,
+      "audio_sha256": "4b7152cf549e93395bda2d7113c9f1f8302b0c5391001242373bf8b62d6ad98d",
+      "size_bytes": 3156470,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 3.0,
+          "kokoro_chunks": 1,
+          "chars": 25,
+          "text_sha256": "e0dbc43e522dc3fa26e29b04e1a965d1cc662ce4e7383281c10bde48fbb182a4",
+          "following_pause_seconds": 2.8
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 6.4,
+          "duration_seconds": 9.25,
+          "kokoro_chunks": 1,
+          "chars": 101,
+          "text_sha256": "e90fa0f56ade289eab1c7cf74d7c2dd52665c4b3fd34e33fcc4427e6966f05b5",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 16.95,
+          "duration_seconds": 4.12,
+          "kokoro_chunks": 1,
+          "chars": 34,
+          "text_sha256": "a659bae868a0efb7c1b8a7553d751d61605b6b1b6c81b6982dc2350375f2bab2",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 21.98,
+          "duration_seconds": 6.33,
+          "kokoro_chunks": 1,
+          "chars": 58,
+          "text_sha256": "44030a9fb3a74fdb31c5c08d0a8c7fe6658155be5225bca85d67e447f13a1604",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 29.5,
+          "duration_seconds": 7.7,
+          "kokoro_chunks": 1,
+          "chars": 84,
+          "text_sha256": "089d0ab1a284766d8b808f0a2fc3fddd8e2c3c841b50f61fbcc5b87afc80bbf7",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 40.9,
+          "duration_seconds": 6.2,
+          "kokoro_chunks": 1,
+          "chars": 55,
+          "text_sha256": "afd2c48954b99ba9f23bd5410e488a2f854a8982ace6e4329603bd5e0351c51c",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 48.0,
+          "duration_seconds": 10.4,
+          "kokoro_chunks": 1,
+          "chars": 110,
+          "text_sha256": "26aa127f9c2bfe85c9d9c1fcaabfd80b930b66e9b16707bee27f8bdb79cc9b1d",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 59.6,
+          "duration_seconds": 8.6,
+          "kokoro_chunks": 1,
+          "chars": 87,
+          "text_sha256": "7141d1779a2c4a37a5800cc94fac5a18ef360f0ddf5a921c3a6e92a10cf04d70",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 69.2,
+          "duration_seconds": 4.55,
+          "kokoro_chunks": 1,
+          "chars": 38,
+          "text_sha256": "6ad78f5b3030c33b1123d29336981378b20ea61b648661335e2c69690673addd",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 74.9,
+          "duration_seconds": 7.6,
+          "kokoro_chunks": 1,
+          "chars": 74,
+          "text_sha256": "65b30ac94d5bfa75283547d243138f60ac2d48f86361fb835b7b07ededd1feb1",
+          "following_pause_seconds": 3.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 86.4,
+          "duration_seconds": 6.85,
+          "kokoro_chunks": 1,
+          "chars": 69,
+          "text_sha256": "cc87571d9186b267a2feccfdedfb9d15a6efd70f33985423d84eda12cdf5e008",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 94.45,
+          "duration_seconds": 4.35,
+          "kokoro_chunks": 1,
+          "chars": 44,
+          "text_sha256": "28d433544adc1e8d905cceaf453f5db99ebc8cc4190eb392351ceab520ea7ecd",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 99.8,
+          "duration_seconds": 4.53,
+          "kokoro_chunks": 1,
+          "chars": 37,
+          "text_sha256": "e94202235b97fbcf253738640c64de9c9ad381025d06661da1d06f045108cf4b",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 105.47,
+          "duration_seconds": 8.22,
+          "kokoro_chunks": 1,
+          "chars": 77,
+          "text_sha256": "962acd51956d36c44e9edbdb3500dd7721aca351e54d11c48cabd6ed2398caf4",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 115.0,
+          "duration_seconds": 8.95,
+          "kokoro_chunks": 1,
+          "chars": 95,
+          "text_sha256": "d6826a09be077a95498a571fbd3c15c330b14729aafdea22f546af7b9a4cff55",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 127.65,
+          "duration_seconds": 3.55,
+          "kokoro_chunks": 1,
+          "chars": 26,
+          "text_sha256": "2d92b1485e2f09aa070a9cf3c7b29db8a4978ad2e9090afd07cefd304369b522",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 132.2,
+          "duration_seconds": 9.82,
+          "kokoro_chunks": 1,
+          "chars": 100,
+          "text_sha256": "9401fd4a3523521140dd95e2f03f4b36596147f3aad50f68d3c6756da381b1a2",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 143.17,
+          "duration_seconds": 9.22,
+          "kokoro_chunks": 1,
+          "chars": 96,
+          "text_sha256": "50d416dc085609a2a71b2ea069a2b5e984ebd9d14c639f145e9b9b147b02f2d9",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 153.7,
+          "duration_seconds": 9.28,
+          "kokoro_chunks": 1,
+          "chars": 93,
+          "text_sha256": "a0a3e8ccacd39b868f41dde1a22ba1a412a9dae41065dabba3dc02db6ca5613e",
+          "following_pause_seconds": 5.5
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 168.47,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 174.47,
+          "duration_seconds": 18.23,
+          "kokoro_chunks": 1,
+          "chars": 202,
+          "text_sha256": "466d235710fc1d10461df8ef439de20f2d0e368c3fb61bcf28115fb079670a77",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "berlin-cafe",
+      "ambience_source_url": "https://freesound.org/people/dbspin/sounds/396678/",
+      "license": "CC0",
+      "source_details": {
+        "download_url": "https://cdn.freesound.org/previews/396/396678_255403-hq.mp3",
+        "sha256": "82432b72b49cd24cd32b3f1bca1b6fb41b56e8d0fdacd53502f97842f249206b",
+        "seconds": 507.395,
+        "source_rms": 0.018109857025443533,
+        "looped": false,
+        "source_start_seconds": 65,
+        "approved_window_seconds": {
+          "start": 10,
+          "end": 470
+        }
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -56.5,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.07769187,
+        "background_mixed_rms_dbfs": -56.55,
+        "narration_peak": 0.43,
+        "start_end_fades_only": true
+      }
+    },
+    {
+      "episode": 3,
+      "title": "Give the pause a shape",
+      "audio": "2026-08-21-give-the-pause-a-shape-spacious-v4.mp3",
+      "duration_seconds": 196.95,
+      "audio_sha256": "3923d960b1b45f8c085931edc6829d4d08a50299fafaf2f6a5a769fca5dd6ca4",
+      "size_bytes": 3152291,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 3.02,
+          "kokoro_chunks": 1,
+          "chars": 23,
+          "text_sha256": "81135f1b200d255a085cb0cfcdb4f5af20957338fcdbd7be273d57a1b4348b57",
+          "following_pause_seconds": 2.8
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 6.42,
+          "duration_seconds": 9.05,
+          "kokoro_chunks": 1,
+          "chars": 90,
+          "text_sha256": "1a17e4d9c7cdbbe265f383b6b249df2fe08977481fe9cb835e533b36da5795f5",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 16.38,
+          "duration_seconds": 6.78,
+          "kokoro_chunks": 1,
+          "chars": 62,
+          "text_sha256": "99d3403a32da7e224ccb9ffc723df749a9bc98d25e856402e5642c0e9732787d",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 24.35,
+          "duration_seconds": 5.4,
+          "kokoro_chunks": 1,
+          "chars": 48,
+          "text_sha256": "37fdfe63cf5c5fef28b937baae1238b44102191cb67308d32c285ed7ee953d03",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 30.75,
+          "duration_seconds": 5.15,
+          "kokoro_chunks": 1,
+          "chars": 48,
+          "text_sha256": "b6e5fde14d6c9071e2c0c986a49f36b04f52c17713d071615d650b5c6880e5c3",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 37.05,
+          "duration_seconds": 11.28,
+          "kokoro_chunks": 1,
+          "chars": 119,
+          "text_sha256": "98b0abb71d12f621c8ff6b7716e9b32954a931c02ccd6266dcf87b3c313b4add",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 52.02,
+          "duration_seconds": 3.38,
+          "kokoro_chunks": 1,
+          "chars": 25,
+          "text_sha256": "be0a5c45fda60267a3d4cca5869f2822a349a123b8971f9f56d1d10cca4d9dfb",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 56.6,
+          "duration_seconds": 8.43,
+          "kokoro_chunks": 1,
+          "chars": 84,
+          "text_sha256": "a2fa7b37236a7be2e11f02607dd30de23ffcbd0099d26f807c38376e14404b63",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 66.02,
+          "duration_seconds": 6.15,
+          "kokoro_chunks": 1,
+          "chars": 62,
+          "text_sha256": "0925a14e27f3ef99a90828ee89ba6270b901ab2f92689d4b86fffcda235135d2",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 73.32,
+          "duration_seconds": 13.78,
+          "kokoro_chunks": 1,
+          "chars": 145,
+          "text_sha256": "e0ae5b1129287e60e6fa5143698f9928c44a4db68dad2bd92be0b4aa3dc67120",
+          "following_pause_seconds": 3.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 91.0,
+          "duration_seconds": 4.33,
+          "kokoro_chunks": 1,
+          "chars": 41,
+          "text_sha256": "5987fbb1aacb4a4af863dcbbf019d26ef60ddab42f03f429222541ac6c9e5d2a",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 96.32,
+          "duration_seconds": 5.92,
+          "kokoro_chunks": 1,
+          "chars": 60,
+          "text_sha256": "d3468106c3797d25bba6afccf19b203c117f051b286bce4e8d999c650c9b1ddd",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 103.4,
+          "duration_seconds": 4.38,
+          "kokoro_chunks": 1,
+          "chars": 36,
+          "text_sha256": "dda12e04bf3e417e1e0c1bff743ac605ca960ced3e635fc8376a4eed55b97e3b",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 109.07,
+          "duration_seconds": 4.08,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "11cd49a1b7fb4770e5c1dce714b7573e6e459a339080b75de0690ddb0c54bcb2",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 114.05,
+          "duration_seconds": 5.3,
+          "kokoro_chunks": 1,
+          "chars": 46,
+          "text_sha256": "fadbc0d99e8db75cc552b287a0dff1c52c37e27cc83e37f86fca31249c81fc08",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 120.55,
+          "duration_seconds": 8.05,
+          "kokoro_chunks": 1,
+          "chars": 85,
+          "text_sha256": "7539b6998b677e80828b47041520cf9fff52ae741086cbe642ee7b377e3a2c02",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 132.3,
+          "duration_seconds": 4.35,
+          "kokoro_chunks": 1,
+          "chars": 44,
+          "text_sha256": "3f14de4356bf6b94e5d090fb6cfdf1fe7dea8c6cd6844a78c2962bb9394459c5",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 137.8,
+          "duration_seconds": 6.7,
+          "kokoro_chunks": 1,
+          "chars": 64,
+          "text_sha256": "6078daf0ff086d8f35ea9e899b8be5d050ea3c4a75d62fd795cf0cb13e48fec1",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 145.8,
+          "duration_seconds": 8.7,
+          "kokoro_chunks": 1,
+          "chars": 89,
+          "text_sha256": "508d6a3a3c541dbd2afd7c8e2592c349ab216afa82db1a88587b2fb5e4ddb6b3",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 155.4,
+          "duration_seconds": 6.42,
+          "kokoro_chunks": 1,
+          "chars": 60,
+          "text_sha256": "1b78c05fb68cbae7571f8bd838ca93d9c1d2f9843e1e555f24d2cc0486c65d2f",
+          "following_pause_seconds": 5.5
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 167.32,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 173.32,
+          "duration_seconds": 19.12,
+          "kokoro_chunks": 1,
+          "chars": 208,
+          "text_sha256": "2876cbbdf0675980ff5040af5a5a3c3090fafa01161c3c5adea4dc60be4ed940",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "window-rain",
+      "ambience_source_url": "https://freesound.org/people/nicoproson/sounds/648529/",
+      "license": "CC0",
+      "source_details": {
+        "download_url": "https://cdn.freesound.org/previews/648/648529_457982-hq.mp3",
+        "sha256": "536a435b4d96608aeeff56786652114fe66748184807d87c2303d7087eb309a0",
+        "seconds": 173.931,
+        "source_rms": 0.0065878236480604166,
+        "looped": true,
+        "source_start_seconds": 8
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -63.0,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.10626197,
+        "background_mixed_rms_dbfs": -63.08,
+        "narration_peak": 0.414,
+        "start_end_fades_only": true
+      }
+    },
+    {
+      "episode": 4,
+      "title": "Let the repair remain legible",
+      "audio": "2026-08-22-let-the-repair-remain-legible-spacious-v4.mp3",
+      "duration_seconds": 187.3,
+      "audio_sha256": "6b45c09ad82045f81478bca763c43ccc3458127172aec1a7d8626af19ed14698",
+      "size_bytes": 2998064,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 3.85,
+          "kokoro_chunks": 1,
+          "chars": 30,
+          "text_sha256": "823639e761128cce834ca10c54c78d969f616825fdf6ae929b42717cc1bd396b",
+          "following_pause_seconds": 2.8
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 7.25,
+          "duration_seconds": 6.05,
+          "kokoro_chunks": 1,
+          "chars": 57,
+          "text_sha256": "1fe922c5137e71cacc805f743db2edd6089fd8df2f20d6ad74eedbae4cc6daca",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 14.5,
+          "duration_seconds": 8.8,
+          "kokoro_chunks": 1,
+          "chars": 97,
+          "text_sha256": "347d10e0e93633cc0678acd45da932882dcc0da79337394aade6d539ca0749f2",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 24.3,
+          "duration_seconds": 7.22,
+          "kokoro_chunks": 1,
+          "chars": 74,
+          "text_sha256": "fd71806929f82bf7ee7709fb25916220670c5facfe6b65dafb3031634a5a429f",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 32.67,
+          "duration_seconds": 5.58,
+          "kokoro_chunks": 1,
+          "chars": 51,
+          "text_sha256": "5f570cc44e4942ff404b619c543f290c7b0a561d489945c08708efa8fbcdcc91",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 41.95,
+          "duration_seconds": 8.22,
+          "kokoro_chunks": 1,
+          "chars": 90,
+          "text_sha256": "a836861a6cab75aee29eaf747f6269d6e43e63fd212d19b9f59834e20a2a0dd2",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 51.17,
+          "duration_seconds": 6.97,
+          "kokoro_chunks": 1,
+          "chars": 71,
+          "text_sha256": "989673658a68af3b33be560476e77d314b50f29895d090ab622872dabc1f60a4",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 59.3,
+          "duration_seconds": 7.05,
+          "kokoro_chunks": 1,
+          "chars": 68,
+          "text_sha256": "7fe6d128c9c670bbc351abe64d74f14e155a3950ff82b7dc15b2ebc7f27d6772",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 67.65,
+          "duration_seconds": 10.85,
+          "kokoro_chunks": 1,
+          "chars": 120,
+          "text_sha256": "9d95f82ed13ada07a8f68ed4bc409498d4b3bace822356560838ba80ab3a9a4d",
+          "following_pause_seconds": 3.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 82.4,
+          "duration_seconds": 9.8,
+          "kokoro_chunks": 1,
+          "chars": 101,
+          "text_sha256": "057ea94b450d2ae97a58c28de017f8398b7e248507386c76b2ad8f0614c47a6b",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 93.35,
+          "duration_seconds": 4.3,
+          "kokoro_chunks": 1,
+          "chars": 38,
+          "text_sha256": "a9d6fd185f91880649858c964a21437e03510bfe8d8d986d9189fbff76e51516",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 98.95,
+          "duration_seconds": 3.62,
+          "kokoro_chunks": 1,
+          "chars": 27,
+          "text_sha256": "73943ad9abc03893d15ebcb046e371cd8ad57bcfc1d5d0f7fa28feacee1fe993",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 103.47,
+          "duration_seconds": 7.62,
+          "kokoro_chunks": 1,
+          "chars": 78,
+          "text_sha256": "77ac8f26ab58f83561e54fec1b32fc52355847b6307d239be7bbe4f972aef499",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 112.3,
+          "duration_seconds": 7.65,
+          "kokoro_chunks": 1,
+          "chars": 74,
+          "text_sha256": "c1918dd01b550e0a99f3683e197b280542467fc747a1828f8878f3e1a15283f1",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 123.65,
+          "duration_seconds": 5.3,
+          "kokoro_chunks": 1,
+          "chars": 52,
+          "text_sha256": "71b6855827588848c2ea99cdf0dac45236e35a801e28ce046b71e8c79a562255",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 130.25,
+          "duration_seconds": 9.38,
+          "kokoro_chunks": 1,
+          "chars": 99,
+          "text_sha256": "000e7b320df1fcca333307f0c0a8adf534ce0fad36bf87c8bfa8c96c4e4a66ce",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 140.52,
+          "duration_seconds": 4.97,
+          "kokoro_chunks": 1,
+          "chars": 44,
+          "text_sha256": "c6d56d827c3812d334740cdf888fa5fccdea9acac634ceee3efc52e4918b1249",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 146.7,
+          "duration_seconds": 9.1,
+          "kokoro_chunks": 1,
+          "chars": 95,
+          "text_sha256": "286e998036b941c93c0c9818766ab4ccc58fcdbad4fe6a6f945f10837af18f02",
+          "following_pause_seconds": 5.5
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 161.3,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 167.3,
+          "duration_seconds": 15.5,
+          "kokoro_chunks": 1,
+          "chars": 178,
+          "text_sha256": "5b60e7472f4a53aa9ef1852b98b74255ebbfb24aacded26561f5d46b1c3b57bc",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "fireplace",
+      "ambience_source_url": "https://freesound.org/people/NomadApe/sounds/444920/",
+      "license": "CC0",
+      "source_details": {
+        "download_url": "https://cdn.freesound.org/previews/444/444920_8439257-hq.mp3",
+        "sha256": "75c29c436bb6ae70ca324602e7747a7cbcebf18b6a088ed93c331ce890c1c28b",
+        "seconds": 71.239,
+        "source_rms": 0.00820003169610667,
+        "looped": true,
+        "source_start_seconds": 0
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -57.5,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.15967285,
+        "background_mixed_rms_dbfs": -57.58,
+        "narration_peak": 0.483,
+        "start_end_fades_only": true
+      }
+    },
+    {
+      "episode": 5,
+      "title": "Let the boundary become inhabited",
+      "audio": "2026-09-09-let-the-boundary-become-inhabited-spacious-v4.mp3",
+      "duration_seconds": 203.12,
+      "audio_sha256": "7da1ca0272ac1def1c9cbad429d53fbe18aa0988307a99e54dbf8ea55570874c",
+      "size_bytes": 3250929,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 4.17,
+          "kokoro_chunks": 1,
+          "chars": 34,
+          "text_sha256": "0f087a8783859e580edf3127355856e8b94ba61600c2f7e293705d21b07080ac",
+          "following_pause_seconds": 2.8
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 7.58,
+          "duration_seconds": 16.0,
+          "kokoro_chunks": 1,
+          "chars": 169,
+          "text_sha256": "e52fd9d1538cd90604784a173b05c9c3e9095063a6288f43db727bb72a53bd5d",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 24.57,
+          "duration_seconds": 6.7,
+          "kokoro_chunks": 1,
+          "chars": 63,
+          "text_sha256": "98fd4a06aed1d4be242a271a482d8d14e68713c6c6788fe71172f2725c5b94b6",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 32.42,
+          "duration_seconds": 5.35,
+          "kokoro_chunks": 1,
+          "chars": 52,
+          "text_sha256": "1e11c900f4d4d3bdaa727c49e8dc6a6c07b2e4fb3452a39fd0657f5358107ad0",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 39.07,
+          "duration_seconds": 5.55,
+          "kokoro_chunks": 1,
+          "chars": 54,
+          "text_sha256": "90e253a3a69f145a1a8720ddf788cad56594313d0753d558fb8a156fdbde12fa",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 45.52,
+          "duration_seconds": 7.9,
+          "kokoro_chunks": 1,
+          "chars": 85,
+          "text_sha256": "3acb4d70ccdb485a6e2b602ad535ebccac7f1def31a668627c35d8eac5da00e9",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 57.12,
+          "duration_seconds": 5.85,
+          "kokoro_chunks": 1,
+          "chars": 56,
+          "text_sha256": "3eaa5a38e1c65c962314d1fece311ae5291d363444d37192e6e4014af4d1eb8c",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 64.12,
+          "duration_seconds": 5.22,
+          "kokoro_chunks": 1,
+          "chars": 49,
+          "text_sha256": "06a2dc43c669852ce7724865a0a23df39bcec62bc7ca3e89c4955a0871a594e4",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 70.65,
+          "duration_seconds": 6.85,
+          "kokoro_chunks": 1,
+          "chars": 72,
+          "text_sha256": "566ce554cd6043bb46d7c0649432897349f0bd54bdcdd23bcc2da365bc64e18d",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 78.4,
+          "duration_seconds": 7.17,
+          "kokoro_chunks": 1,
+          "chars": 69,
+          "text_sha256": "2a3f5dc9171d86888b08cd38753e389bcaf2b2baaa7fbf2c1ebe409a7e38ced6",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 86.77,
+          "duration_seconds": 6.12,
+          "kokoro_chunks": 1,
+          "chars": 60,
+          "text_sha256": "38dd516681db312428eb40350da11389a42122e87bf930843bc0a63c4ad3f729",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 93.9,
+          "duration_seconds": 8.85,
+          "kokoro_chunks": 1,
+          "chars": 98,
+          "text_sha256": "35fdcf53d7f1b1277075e8917fb16ab7a9d0dd94476412bd399a80f5d1a65d94",
+          "following_pause_seconds": 3.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 106.65,
+          "duration_seconds": 4.83,
+          "kokoro_chunks": 1,
+          "chars": 40,
+          "text_sha256": "e04bcc2d8e1079157fa82a96f4e2f050a209cdb9ad07c413cdc3cab10cb366e2",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 112.77,
+          "duration_seconds": 9.8,
+          "kokoro_chunks": 1,
+          "chars": 102,
+          "text_sha256": "6802a63b5ebef573e42553752b71bdfc193c6a38d286c76adcb710706a4577e7",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 123.47,
+          "duration_seconds": 9.18,
+          "kokoro_chunks": 1,
+          "chars": 99,
+          "text_sha256": "06ef040323dbe269611db84f4775311f7a9c63bd362cf6319e104b25e809b5a3",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 133.85,
+          "duration_seconds": 4.55,
+          "kokoro_chunks": 1,
+          "chars": 35,
+          "text_sha256": "6e279ff968dcde9b6ab99123e5e2279db7e4390b5f33f014807fdb05f257e922",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 139.4,
+          "duration_seconds": 5.58,
+          "kokoro_chunks": 1,
+          "chars": 55,
+          "text_sha256": "a40dbf6c39fc0ff71037b0c8fa3a28d8295b3d18f6adb308a44a675192067f55",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 148.67,
+          "duration_seconds": 7.47,
+          "kokoro_chunks": 1,
+          "chars": 72,
+          "text_sha256": "f362c0fad4f1e8d2cf89ce59aed80d57542758af6c7fc1c78fb5a1aa1ba6dc6e",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 157.05,
+          "duration_seconds": 14.55,
+          "kokoro_chunks": 1,
+          "chars": 165,
+          "text_sha256": "5f18ab603a5b117da0f599a5aee47c62893e77f30813838094e354e57e292985",
+          "following_pause_seconds": 5.5
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 177.1,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 183.1,
+          "duration_seconds": 15.53,
+          "kokoro_chunks": 1,
+          "chars": 169,
+          "text_sha256": "3d376e4a36b8bcd601c9ad16619a224d9988a8f899a9b40007d0ad46504ca648",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "central-park-playground",
+      "ambience_source_url": "https://freesound.org/people/janislylove/sounds/427873/",
+      "license": "CC0",
+      "source_details": {
+        "download_url": "https://cdn.freesound.org/previews/427/427873_3127755-hq.mp3",
+        "sha256": "37c91f0ac1951bfa35c93156d97374f57569d6de9a8abf2c221fead3216593b9",
+        "seconds": 140.866,
+        "source_rms": 0.03367530607032236,
+        "looped": true,
+        "source_start_seconds": 7
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -58.0,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.03572992,
+        "background_mixed_rms_dbfs": -58.06,
+        "narration_peak": 0.413,
+        "start_end_fades_only": true
+      }
+    },
+    {
+      "episode": 6,
+      "title": "Allow the useful irregularity",
+      "audio": "2026-09-10-allow-the-useful-irregularity-spacious-v4.mp3",
+      "duration_seconds": 211.32,
+      "audio_sha256": "4e6361f1642083c14b1222e79f4c1d941a7c43a175212c4884c0fbb2e6ce0f56",
+      "size_bytes": 3382168,
+      "voice": "bm_george",
+      "kokoro_speed": 0.78,
+      "spoken_ending": "Here's a small practice to try.",
+      "sections": [
+        {
+          "kind": "title",
+          "start_seconds": 0.6,
+          "duration_seconds": 4.17,
+          "kokoro_chunks": 1,
+          "chars": 30,
+          "text_sha256": "84b15cacc840e07fcbdfad850da4e52cbe2a68e404385653f901bc223ce4ee20",
+          "following_pause_seconds": 2.8
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 7.58,
+          "duration_seconds": 4.15,
+          "kokoro_chunks": 1,
+          "chars": 29,
+          "text_sha256": "0979210e7d2f0972ba5ca91817f22f96bde59312cb50f53fc32d38f8913e5521",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 12.87,
+          "duration_seconds": 8.45,
+          "kokoro_chunks": 1,
+          "chars": 83,
+          "text_sha256": "15c45a64e51e540ff30787f08c31ec006f0e83012895efbb8c78668d6a6ab633",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 22.62,
+          "duration_seconds": 9.55,
+          "kokoro_chunks": 1,
+          "chars": 103,
+          "text_sha256": "93d919509e2dc7ab40524ab46249b07c6a9f3a1a5cc89dc3a2538e0bf2f047c8",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 33.07,
+          "duration_seconds": 5.38,
+          "kokoro_chunks": 1,
+          "chars": 44,
+          "text_sha256": "1d61257f3f438348840c3c9a50f64cb9a0704e398c25caeacbe7710147aceb92",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 39.65,
+          "duration_seconds": 4.12,
+          "kokoro_chunks": 1,
+          "chars": 41,
+          "text_sha256": "47df0fde2b4565c4ad8af2972e196269efc5da52908914f9b8cdc37a457e0830",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 44.77,
+          "duration_seconds": 4.95,
+          "kokoro_chunks": 1,
+          "chars": 42,
+          "text_sha256": "3c7b50975af1f2961a4149d5e487c8fbf2603f73d73fad6a02640ef4311500c2",
+          "following_pause_seconds": 1.15
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 50.87,
+          "duration_seconds": 4.88,
+          "kokoro_chunks": 1,
+          "chars": 43,
+          "text_sha256": "7d97a439f072fd6285c58e159d51e82412af8f379d97b3e18e11f50d2cee0744",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 57.05,
+          "duration_seconds": 5.85,
+          "kokoro_chunks": 1,
+          "chars": 59,
+          "text_sha256": "60282861182808c4e82d18666dff50ced0d710b5c783ab318f8e33e06422ab52",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 66.6,
+          "duration_seconds": 6.92,
+          "kokoro_chunks": 1,
+          "chars": 66,
+          "text_sha256": "bed84cea9ff20811801383d218fd468e4ab3199ae9a15c1695f7ffbf64703858",
+          "following_pause_seconds": 1.3
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 74.82,
+          "duration_seconds": 7.22,
+          "kokoro_chunks": 1,
+          "chars": 76,
+          "text_sha256": "fb58927595d707e89186c4faba0ad069a827737201e874db1359e2eaa3ea83b9",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 82.95,
+          "duration_seconds": 6.3,
+          "kokoro_chunks": 1,
+          "chars": 59,
+          "text_sha256": "c94428ac9640b880bd32b0adec7e83d65c8905af43c769dbab4df49377cfd82c",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 90.45,
+          "duration_seconds": 9.15,
+          "kokoro_chunks": 1,
+          "chars": 95,
+          "text_sha256": "33e2045b3c15622c81662e6e009bbdf717752c22a00d701ea1e3309a116f7c30",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 100.6,
+          "duration_seconds": 7.53,
+          "kokoro_chunks": 1,
+          "chars": 81,
+          "text_sha256": "ffa967a3b4acd1892ab64cdc366bf07a68b437670930c889d0e6e596d512f286",
+          "following_pause_seconds": 3.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 112.02,
+          "duration_seconds": 5.25,
+          "kokoro_chunks": 1,
+          "chars": 43,
+          "text_sha256": "207a3671ad47dd673da0ea9dc937ad755c0cd7abf35c66af260dbe674310887a",
+          "following_pause_seconds": 0.9
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 118.17,
+          "duration_seconds": 6.9,
+          "kokoro_chunks": 1,
+          "chars": 71,
+          "text_sha256": "e3bd4015d7228e09e8ca7a2bf79b686c6bcdea2173ebaf952b1c5d8bfa3bdab0",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 126.27,
+          "duration_seconds": 12.6,
+          "kokoro_chunks": 1,
+          "chars": 140,
+          "text_sha256": "1c2befc5c5b780d37e7b7ffe989c51ca40e6956c206d63642b8b87ebfa7812a4",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 139.87,
+          "duration_seconds": 7.3,
+          "kokoro_chunks": 1,
+          "chars": 80,
+          "text_sha256": "f7b05968193e55b6b93189e8aa8212a1b79a902629e4b5c878cf0eb055eaecc9",
+          "following_pause_seconds": 3.7
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 150.87,
+          "duration_seconds": 4.55,
+          "kokoro_chunks": 1,
+          "chars": 40,
+          "text_sha256": "686f284b8dce1cc86599262f33fdcc6aa75a1c1a3c4cc71585f57abafed4868a",
+          "following_pause_seconds": 1.2
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 156.62,
+          "duration_seconds": 6.78,
+          "kokoro_chunks": 1,
+          "chars": 59,
+          "text_sha256": "56062856626821e265e5b33219e6dec7ab7caea9e65fcad215967db169359afa",
+          "following_pause_seconds": 1.0
+        },
+        {
+          "kind": "reflection",
+          "start_seconds": 164.4,
+          "duration_seconds": 10.03,
+          "kokoro_chunks": 1,
+          "chars": 107,
+          "text_sha256": "c2cfbeb3fcd90abd2babdfb92021f5a044b4a1f691df817a22f3c39325dd0c22",
+          "following_pause_seconds": 5.5
+        },
+        {
+          "kind": "ending_sentence",
+          "start_seconds": 179.92,
+          "duration_seconds": 3.75,
+          "kokoro_chunks": 1,
+          "chars": 31,
+          "text_sha256": "be2445369eecafb638c30d8d6ff529e04619af2d05d1d9d98e9bceeb671963a5",
+          "following_pause_seconds": 2.25
+        },
+        {
+          "kind": "ending",
+          "start_seconds": 185.92,
+          "duration_seconds": 20.9,
+          "kokoro_chunks": 1,
+          "chars": 230,
+          "text_sha256": "e0ce7c472d807bf1470e97b151070924ab19fc257dd64c647e8f65964246445f",
+          "following_pause_seconds": 4.5
+        }
+      ],
+      "ambience_key": "garden-dawn-philipquintonsound",
+      "ambience_source_url": "https://freesound.org/people/philipquintonsound/sounds/820343/",
+      "license": "CC BY 4.0",
+      "source_details": {
+        "download_url": "https://cdn.freesound.org/previews/820/820343_5738779-hq.mp3",
+        "sha256": "7f51c59932e23282184906c08907ac095be398e58e223bf772e29f827cfec83c",
+        "seconds": 93.776,
+        "source_rms": 0.011987313916161271,
+        "looped": true,
+        "source_start_seconds": 0
+      },
+      "mix": {
+        "fixed_ambience_dbfs_target": -57.5,
+        "voice_triggered_ducking_db": 0,
+        "fixed_gain_linear": 0.1174295,
+        "background_mixed_rms_dbfs": -57.52,
+        "narration_peak": 0.407,
+        "start_end_fades_only": true
+      }
+    }
+  ]
+}

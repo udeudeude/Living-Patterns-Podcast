@@ -29,7 +29,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 EPISODES = ROOT / "data" / "episodes.json"
 LIBRARY = ROOT / "data" / "atmosphere-library.json"
-OUT = ROOT / "auditions" / "remaster-v3"
+OUT = ROOT / "auditions" / "remaster-v4"
 SAMPLE_RATE = 24000
 VOICE = "bm_george"
 SPEED = 0.78
@@ -41,14 +41,55 @@ USER_AGENT = "LivingPatternsPodcast/1.0 (field recording attribution in reposito
 # A sequence of distinct places helps prevent repeating one environmental bed
 # throughout the series. Bird recordings 1 and 6 preserve the original choices.
 ASSIGNMENTS = {
-    1: {"key": "garden-birds-ezwa", "start": 0, "rms_db": -43.5},
-    2: {"key": "berlin-cafe", "start": 65, "rms_db": -47.5},
+    1: {"key": "garden-birds-ezwa", "start": 0, "rms_db": -45.5},
+    2: {"key": "berlin-cafe", "start": 65, "rms_db": -44.5},
     3: {"key": "window-rain", "start": 8, "rms_db": -51.0},
     4: {"key": "fireplace", "start": 0, "rms_db": -45.5},
-    5: {"key": "central-park-playground", "start": 7, "rms_db": -49.0},
+    5: {"key": "central-park-playground", "start": 7, "rms_db": -46.0},
     6: {"key": "garden-dawn-philipquintonsound", "start": 0, "rms_db": -45.5},
 }
 
+# Pause score per sentence, with a distinct longer final rest after each
+# paragraph. These are editorial choices, not punctuation-derived durations.
+# Final paragraph rests leave time to absorb the essay before its invitation.
+THOUGHT_PAUSES = {
+    1: [
+        [1.15, 1.30, 0.90, 1.20, 1.00, 3.70],
+        [1.30, 0.90, 1.20, 1.00, 3.90],
+        [0.90, 1.20, 1.00, 1.15, 3.70],
+        [1.20, 1.00, 1.15, 5.50],
+    ],
+    2: [
+        [1.30, 0.90, 1.20, 3.70],
+        [0.90, 1.20, 1.00, 1.15, 3.90],
+        [1.20, 1.00, 1.15, 1.30, 3.70],
+        [1.00, 1.15, 1.30, 5.50],
+    ],
+    3: [
+        [0.90, 1.20, 1.00, 1.15, 3.70],
+        [1.20, 1.00, 1.15, 3.90],
+        [1.00, 1.15, 1.30, 0.90, 1.20, 3.70],
+        [1.15, 1.30, 0.90, 5.50],
+    ],
+    4: [
+        [1.20, 1.00, 1.15, 3.70],
+        [1.00, 1.15, 1.30, 3.90],
+        [1.15, 1.30, 0.90, 1.20, 3.70],
+        [1.30, 0.90, 1.20, 5.50],
+    ],
+    5: [
+        [1.00, 1.15, 1.30, 0.90, 3.70],
+        [1.15, 1.30, 0.90, 1.20, 1.00, 3.90],
+        [1.30, 0.90, 1.20, 1.00, 3.70],
+        [0.90, 5.50],
+    ],
+    6: [
+        [1.15, 1.30, 0.90, 1.20, 1.00, 1.15, 1.30, 3.70],
+        [1.30, 0.90, 1.20, 1.00, 3.90],
+        [0.90, 1.20, 1.00, 3.70],
+        [1.20, 1.00, 5.50],
+    ],
+}
 
 def sha256_bytes(b):
     return hashlib.sha256(b).hexdigest()
@@ -255,12 +296,22 @@ def synthesize_episode(pipe, ep):
     paragraphs = ep["reflection"]
     if not 3 <= len(paragraphs) <= 7:
         raise RuntimeError(f"Episode {ep['number']} has an unexpected reflection count")
-    beats = [(title_sentence, 2.15, "title")]
+    beats = [(title_sentence, 2.8, "title")]
+    # Explicitly scored contemplative delivery. Longer paragraph rests mark
+    # conceptual transitions; sentence rests distinguish related statements
+    # from changes in perspective. Avoid a uniform timer across the essay.
+    # The entries are seconds AFTER each sentence, by episode and paragraph.
     for i, paragraph in enumerate(paragraphs):
-        pause = (1.85, 2.20, 1.98, 2.10, 2.05, 2.17, 1.98)[i]
-        if i == len(paragraphs) - 1:
-            pause = 4.35
-        beats.append((paragraph.strip(), pause, "reflection"))
+        sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z])", paragraph.strip())
+        if not sentences or " ".join(sentences) != paragraph.strip():
+            raise RuntimeError("Sentence segmentation changed the approved script")
+        if not all(x.endswith((".", "!", "?")) for x in sentences):
+            raise RuntimeError(f"Unfinished sentence in episode {ep['number']} paragraph {i+1}")
+        scores = THOUGHT_PAUSES[ep["number"]][i]
+        if len(scores) != len(sentences):
+            raise RuntimeError(f"Pause score does not match episode {ep['number']} paragraph {i+1}")
+        for sentence, pause in zip(sentences, scores):
+            beats.append((sentence, pause, "reflection"))
     beats.append((SPOKEN_ENDING, 2.25, "ending_sentence"))
     beats.append((ep["ending"].strip(), 4.5, "ending"))
     output = [np.zeros(int(.60 * SAMPLE_RATE), dtype=np.float32)]
@@ -283,7 +334,7 @@ def synthesize_episode(pipe, ep):
         output.append(quiet)
         cursor += len(quiet)
     mono = np.concatenate(output)
-    if not 95 < len(mono)/SAMPLE_RATE < 240:
+    if not 95 < len(mono)/SAMPLE_RATE < 420:
         raise RuntimeError(f"Unexpected narration length for episode {ep['number']}: {len(mono)/SAMPLE_RATE:.1f}s")
     return mono, sections
 
@@ -401,9 +452,9 @@ def main():
         background,source_info=get_ambience(source,len(speech),setting["start"])
         stereo,mix_info=mix(speech,background,setting["rms_db"])
         slug=Path(ep["audio"]).stem
-        slug=re.sub(r"-(?:remastered-)?title-first$|-spacious-v2$","",slug)
+        slug=re.sub(r"-(?:remastered-)?title-first$|-spacious-v[234]$","",slug)
         # Use a distinct published filename to bust caching in podcast clients.
-        filename=f"{slug}-spacious-v3.mp3"
+        filename=f"{slug}-spacious-v4.mp3"
         target=ROOT/filename
         if target.exists():
             raise RuntimeError("Refuse to overwrite any previously released master: "+filename)
@@ -435,7 +486,7 @@ def main():
         raise RuntimeError("Exactly six distinct masters required")
     EPISODES.write_text(json.dumps(episodes,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     OUT.joinpath("manifest.json").write_text(
-        json.dumps({"created_utc":stamp,"production_version":"spacious-v3-flat-bed",
+        json.dumps({"created_utc":stamp,"production_version":"spacious-v4-contemplative",
                     "originals_retained":True,"results":results},ensure_ascii=False,indent=2)+"\n",
         encoding="utf-8")
     cards="\n".join(
@@ -454,7 +505,7 @@ main{max-width:820px;padding:30px clamp(17px,5vw,52px) 80px;margin:auto}
 h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(2rem,5vw,3.4rem)}
 h2{font-size:1.6rem;margin:0}article{background:#fffdf6;border:1px solid #d0d0c3;margin:15px 0;padding:24px}
 audio{width:100%;margin-top:17px}p{line-height:1.6}
-</style></head><body><main><h1>The six slower Spacious remasters</h1>
+</style></head><body><main><h1>The six contemplative Spacious remasters</h1>
 <p>All six reflections rebuilt using the established British narrator (bm_george),
 the approved spacious timing and a fixed, quiet background throughout speech and pauses. The isolated
 “A small practice” heading is now a complete spoken sentence.</p>
