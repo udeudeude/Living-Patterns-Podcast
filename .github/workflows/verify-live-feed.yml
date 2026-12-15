@@ -1,0 +1,52 @@
+name: Verify live podcast publication
+on:
+  push:
+    branches: [main]
+    paths: ["feed.xml", "data/episodes.json", ".github/workflows/verify-live-feed.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  published:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check public feed and all six MP3 files
+        run: |
+          python3 - <<'PY'
+          import time
+          import urllib.request
+          from xml.etree import ElementTree as ET
+
+          origin = "https://udeudeude.github.io/Living-Patterns-Podcast/"
+          expected = {
+              "2026-08-18-begin-with-the-place-that-already-works-spacious-v4.mp3",
+              "2026-08-19-make-room-for-the-middle-spacious-v4.mp3",
+              "2026-08-21-give-the-pause-a-shape-spacious-v4.mp3",
+              "2026-08-22-let-the-repair-remain-legible-spacious-v4.mp3",
+              "2026-09-09-let-the-boundary-become-inhabited-spacious-v4.mp3",
+              "2026-09-10-allow-the-useful-irregularity-spacious-v4.mp3",
+          }
+          for attempt in range(1,13):
+              try:
+                  req = urllib.request.Request(origin+"feed.xml", headers={"Cache-Control": "no-cache"})
+                  with urllib.request.urlopen(req, timeout=20) as response:
+                      assert response.status == 200
+                      rss = ET.fromstring(response.read())
+                  urls = [e.get("url") for e in rss.findall("./channel/item/enclosure")]
+                  assert len(urls) == 6 and set(urls) == {origin + n for n in expected}, urls
+                  for url in urls:
+                      req = urllib.request.Request(url, headers={"Range":"bytes=0-31","Cache-Control":"no-cache"})
+                      with urllib.request.urlopen(req,timeout=20) as response:
+                          assert response.status in (200,206)
+                          assert response.read(32)
+                          assert response.headers.get("Content-Type","").split(";")[0] in ("audio/mpeg", "audio/mp3", "application/octet-stream")
+                      print("ACCESSIBLE",url,flush=True)
+                  print("PASS: all six v4 episodes in public podcast feed and reachable as audio.",flush=True)
+                  break
+              except Exception as exc:
+                  if attempt == 12:
+                      raise
+                  print("Waiting for live site:",attempt,repr(exc),flush=True)
+                  time.sleep(30)
+          PY
