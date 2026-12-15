@@ -1,0 +1,61 @@
+name: Render Spacious v4 masters
+on:
+  push:
+    branches: [spacious-v4-contemplative-20261215]
+    paths:
+      - ".github/workflows/render-spacious-v4.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install speech and audio dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install --upgrade pip
+          python -m pip install "kokoro==0.9.4" numpy soundfile
+      - name: Check v4 mix and source score
+        run: python scripts/test_v4_mix.py
+      - name: Synthesize six full-length episodes
+        run: python -u scripts/remaster_six.py
+      - name: Regenerate feed and website
+        run: |
+          python scripts/build.py
+          python scripts/build.py --check
+      - name: Check audio integrity and manifest
+        run: |
+          python - <<'PY'
+          import json, hashlib, subprocess
+          from pathlib import Path
+          root = Path('.')
+          manifest = json.loads((root/'auditions/remaster-v4/manifest.json').read_text())
+          episodes = json.loads((root/'data/episodes.json').read_text())
+          assert len(manifest['results']) == len(episodes) == 6
+          for entry in manifest['results']:
+              path = root/entry['audio']
+              assert path.is_file()
+              assert hashlib.sha256(path.read_bytes()).hexdigest() == entry['audio_sha256']
+              subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(path),'-f','null','-'],check=True)
+          assert all(e['audio'].endswith('-spacious-v4.mp3') for e in episodes)
+          print('PASS: six verified v4 masters')
+          PY
+      - name: Commit completed masters to review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/episodes.json feed.xml preview-feed.xml index.html auditions/remaster-v4 '*.mp3'
+          git add -u
+          git commit -m "Render and stage six contemplative Spacious v4 podcast masters"
+          git push
