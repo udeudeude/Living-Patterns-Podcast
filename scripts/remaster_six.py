@@ -302,7 +302,7 @@ def synthesize_episode(pipe, ep):
     # from changes in perspective. Avoid a uniform timer across the essay.
     # The entries are seconds AFTER each sentence, by episode and paragraph.
     for i, paragraph in enumerate(paragraphs):
-        sentences = re.split(r"(?<=[.!?])\\s+(?=[A-Z])", paragraph.strip())
+        sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z])", paragraph.strip())
         if not sentences or " ".join(sentences) != paragraph.strip():
             raise RuntimeError("Sentence segmentation changed the approved script")
         if not all(x.endswith((".", "!", "?")) for x in sentences):
