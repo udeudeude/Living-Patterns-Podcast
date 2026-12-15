@@ -334,7 +334,7 @@ def synthesize_episode(pipe, ep):
         output.append(quiet)
         cursor += len(quiet)
     mono = np.concatenate(output)
-    if not 95 < len(mono)/SAMPLE_RATE < 240:
+    if not 95 < len(mono)/SAMPLE_RATE < 420:
         raise RuntimeError(f"Unexpected narration length for episode {ep['number']}: {len(mono)/SAMPLE_RATE:.1f}s")
     return mono, sections
 
@@ -452,7 +452,7 @@ def main():
         background,source_info=get_ambience(source,len(speech),setting["start"])
         stereo,mix_info=mix(speech,background,setting["rms_db"])
         slug=Path(ep["audio"]).stem
-        slug=re.sub(r"-(?:remastered-)?title-first$|-spacious-v2$","",slug)
+        slug=re.sub(r"-(?:remastered-)?title-first$|-spacious-v[234]$","",slug)
         # Use a distinct published filename to bust caching in podcast clients.
         filename=f"{slug}-spacious-v4.mp3"
         target=ROOT/filename
