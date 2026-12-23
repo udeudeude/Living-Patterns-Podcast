@@ -8,7 +8,7 @@ RULES = [{
     "episode": 1,
     "context": "a worn path across the grass records a better route",
     "word": "records",
-    "phonemes": "ɹɪkˈɔːdz",
+    "phonemes": "ɹɪˈkɔːdz",
     "status": "candidate",
     "reason": "Verb 'records': stress on the second syllable.",
 }]
