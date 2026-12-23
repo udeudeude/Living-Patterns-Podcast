@@ -1,38 +1,59 @@
-"""Context-scoped synthesis overrides, separate from the published transcript.
+"""Context-scoped phoneme overrides for Kokoro's British English pipeline.
 
-Every candidate requires a listening test before approval. Automatic speech
-recognition cannot establish the stress of English homographs.
+The written script is never altered. Candidates are not applied to published
+masters without a successful pronunciation audition and explicit approval.
 """
-RULES = [
-    {
-        "id": "ep01-records-verb",
-        "episode": 1,
-        "original": "a worn path across the grass records a better route",
-        "replacement": "a worn path across the grass reveals a better route",
-        "status": "candidate",
-        "reason": "Avoid the noun-stressed homograph in Kokoro's delivery.",
-    }
-]
+RULES = [{
+    "id": "ep01-records-verb",
+    "episode": 1,
+    "context": "a worn path across the grass records a better route",
+    "word": "records",
+    "phonemes": "ɹɪkˈɔːdz",
+    "status": "candidate",
+    "reason": "Verb 'records': stress on the second syllable.",
+}]
+
 
 def apply_overrides(episode_number, sentence, approved_ids=()):
-    """Return synthesis-only text and applied IDs; never edit canonical prose."""
-    output, applied = sentence, []
+    """Compatibility interface: leave all orthographic text unchanged."""
+    return sentence, []
+
+
+def prepare_phonemes(pipe, episode_number, sentence, approved_ids=()):
+    """Return Kokoro English MTokens and applied IDs; fail closed on ambiguity.
+
+    This feeds corrected token phonemes to generate_from_tokens(), rather
+    than changing words or inserting a phonetic spelling into narration.
+    """
+    _, tokens = pipe.g2p(sentence)
+    applied = []
     for rule in RULES:
         if rule["episode"] != episode_number or rule["id"] not in approved_ids:
             continue
         if rule["status"] != "approved":
             raise ValueError("Unauditioned pronunciation rule: " + rule["id"])
-        if output.count(rule["original"]) != 1:
+        if sentence.count(rule["context"]) != 1:
             raise ValueError("Missing or ambiguous context: " + rule["id"])
-        output = output.replace(rule["original"], rule["replacement"], 1)
+        matches = [t for t in tokens if t.text.lower() == rule["word"]]
+        if len(matches) != 1:
+            raise ValueError("Ambiguous token match: " + rule["id"])
+        phonemes = rule["phonemes"]
+        if not phonemes or "ˈ" not in phonemes:
+            raise ValueError("Invalid stressed phoneme sequence")
+        vocab = getattr(getattr(pipe, "model", None), "vocab", None)
+        if vocab is not None and any(c not in vocab for c in phonemes):
+            raise ValueError("Phoneme not supported by Kokoro model vocabulary")
+        matches[0].phonemes = phonemes
         applied.append(rule["id"])
-    return output, applied
+    return tokens, applied
+
 
 def audit_episode(episode):
     text = " ".join(episode["reflection"] + [episode["ending"]])
     return [
-        {"rule": rule["id"], "status": rule["status"],
-         "context": rule["original"], "candidate": rule["replacement"]}
-        for rule in RULES
-        if rule["episode"] == episode["number"] and rule["original"] in text
+        {"rule": r["id"], "status": r["status"],
+         "context": r["context"], "word": r["word"],
+         "phonemes": r["phonemes"]}
+        for r in RULES if r["episode"] == episode["number"]
+        and r["context"] in text
     ]
