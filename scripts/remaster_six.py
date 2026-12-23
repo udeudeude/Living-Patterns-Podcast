@@ -25,6 +25,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
+from pronunciation import apply_overrides
 
 ROOT = Path(__file__).resolve().parents[1]
 EPISODES = ROOT / "data" / "episodes.json"
@@ -288,7 +289,7 @@ def voice_segment(pipe, words):
     return audio, counts
 
 
-def synthesize_episode(pipe, ep):
+def synthesize_episode(pipe, ep, approved_pronunciation_ids=()):
     title = ep["title"].strip()
     # Every currently published title is a complete imperative sentence.
     # Keeping it as its own utterance avoids the upward, incomplete-phrase cue.
@@ -318,7 +319,8 @@ def synthesize_episode(pipe, ep):
     sections = []
     cursor = len(output[0])
     for text, pause, kind in beats:
-        speech, n = voice_segment(pipe, text)
+        synthesis_text, applied_ids = apply_overrides(ep['number'], text, approved_pronunciation_ids)
+        speech, n = voice_segment(pipe, synthesis_text)
         if len(speech) / SAMPLE_RATE < 1:
             raise RuntimeError(f"Abnormally short utterance: episode {ep['number']} {kind}")
         start = cursor
@@ -329,6 +331,7 @@ def synthesize_episode(pipe, ep):
             "duration_seconds":round(len(speech) / SAMPLE_RATE,2),
             "kokoro_chunks":n,"chars":len(text),"text_sha256":sha256_bytes(text.encode()),
             "following_pause_seconds":pause,
+            "pronunciation_overrides":applied_ids,
         })
         quiet = np.zeros(int(pause * SAMPLE_RATE), dtype=np.float32)
         output.append(quiet)
