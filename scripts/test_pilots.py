@@ -48,4 +48,21 @@ else:
     raise AssertionError("Candidate pronunciation replacement applied without approval")
 assert apply_overrides(2, sentence) == (sentence, [])
 assert all(r["status"] != "approved" for r in RULES)
+
+# Simulate explicit approval without altering the production rule registry.
+previous_status = RULES[0]["status"]
+try:
+    RULES[0]["status"] = "approved"
+    tokens, applied = prepare_phonemes(FakePipe(), 1, sentence, ("ep01-records-verb",))
+    assert applied == ["ep01-records-verb"]
+    assert [t.phonemes for t in tokens if t.text == "records"] == [RULES[0]["phonemes"]]
+    try:
+        prepare_phonemes(FakePipe(), 1, sentence.replace("a worn path", "a paved path"), ("ep01-records-verb",))
+    except ValueError as exc:
+        assert "context" in str(exc)
+    else:
+        raise AssertionError("Changed context accepted")
+finally:
+    RULES[0]["status"] = previous_status
+
 print("PASS: ten unpublished cross-book pilots, six untouched published episodes, gated phoneme-only correction")
