@@ -20,8 +20,7 @@
    sentence. George reportedly stressed it as the noun. The candidate in
    `scripts/pronunciation.py` changes only synthesis text to *reveals*;
    the canonical script remains intact. This is **not yet approved**.
-   Render at least two sentence-level auditions, including a contextual
-   rewrite and a phonetic candidate, then listen before selecting one.
+   Render at least two sentence-level auditions, including the baseline and the phoneme-corrected candidate, then listen before selecting one.
 3. **Audio:** build a sentence-level audition utility and a section-level
    provenance manifest; retain untouched approved sections when replacing
    a sentence. Verify joins, timing, and loudness after replacement.
