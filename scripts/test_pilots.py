@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""Offline editorial and pronunciation acceptance checks (no audio generation)."""
+import json
+from pathlib import Path
+from pronunciation import RULES, apply_overrides, audit_episode
+
+ROOT = Path(__file__).resolve().parents[1]
+pilots = json.loads((ROOT / "drafts/pilot-ten.json").read_text(encoding="utf-8"))
+published = json.loads((ROOT / "data/episodes.json").read_text(encoding="utf-8"))
+assert len(pilots) == 10
+assert [p["number"] for p in pilots] == list(range(7, 17))
+assert len({p["title"] for p in pilots}) == 10
+assert len({p["source_anchor"] for p in pilots}) >= 7
+assert any(p["ending_form"] == "open ending" for p in pilots)
+assert any(p["ambience_direction"] == "no ambience" for p in pilots)
+for p in pilots:
+    assert p["status"] == "draft" and p["audio_status"] == "not synthesized"
+    assert p["publication"].startswith("private")
+    assert len(p["reflection"]) == 4
+    assert sum(len(x.split()) for x in p["reflection"]) >= 130, p["title"]
+    assert p["source_verification"].endswith("pending")
+assert len(published) == 6
+assert all(p["status"] == "published" for p in published)
+assert all("-spacious-v4.mp3" in p["audio"] for p in published)
+
+ep1 = published[0]
+flags = audit_episode(ep1)
+assert len(flags) == 1 and flags[0]["rule"] == "ep01-records-verb"
+sentence = "Perhaps a worn path across the grass records a better route than the paving does."
+assert apply_overrides(1, sentence) == (sentence, [])
+try:
+    apply_overrides(1, sentence, ("ep01-records-verb",))
+except ValueError as exc:
+    assert "Unauditioned" in str(exc)
+else:
+    raise AssertionError("Candidate pronunciation replacement applied without approval")
+assert apply_overrides(2, sentence) == (sentence, [])
+assert all(r["status"] != "approved" for r in RULES)
+print("PASS: ten unpublished cross-book pilots, six untouched published episodes, gated pronunciation correction")
