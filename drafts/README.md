@@ -51,3 +51,23 @@ python3 scripts/test_v3_mix.py
 The v3-named regression file tests the fixed background algorithm used by v4.
 Passing mechanical checks does not verify the spoken pronunciation or the
 accuracy of interpretations of Alexander's books.
+
+## 23 December: first real George pronunciation audition
+
+GitHub Actions run [51273440140](https://github.com/udeudeude/Living-Patterns-Podcast/actions/runs/51273440140)
+successfully synthesized two WAV files using George at 0.78 speed.
+The run archived both files and their exact phoneme sequences.
+
+**Important finding:** Misaki's baseline token for *records* was already
+`ɹɪkˈɔːdz`, with stress before the second vowel. Thus the user's
+reported noun-like sound cannot be explained simply by a missing
+second-syllable stress marker. The experimental token `ɹɪˈkɔːdz`
+moves the stress marker to the start of the second syllable. Both
+are phonetic candidates for the same original word; neither has been
+listener-approved. The two rendered files are distinct, but a difference
+in samples is **not** proof of the correct audible emphasis.
+
+The generated artifact is named `george-records-verb-auditions` and
+contains `baseline.wav`, `verb-stress-candidate.wav`, and
+`manifest.json`. Preserve the published v4 master until the
+pronunciation is verified by ear.
