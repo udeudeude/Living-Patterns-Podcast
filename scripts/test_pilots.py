@@ -2,7 +2,7 @@
 """Offline editorial and pronunciation acceptance checks (no audio generation)."""
 import json
 from pathlib import Path
-from pronunciation import RULES, apply_overrides, audit_episode
+from pronunciation import RULES, apply_overrides, audit_episode, prepare_phonemes
 
 ROOT = Path(__file__).resolve().parents[1]
 pilots = json.loads((ROOT / "drafts/pilot-ten.json").read_text(encoding="utf-8"))
@@ -23,17 +23,29 @@ assert len(published) == 6
 assert all(p["status"] == "published" for p in published)
 assert all("-spacious-v4.mp3" in p["audio"] for p in published)
 
+class FakeToken:
+    def __init__(self, text, phonemes):
+        self.text, self.phonemes = text, phonemes
+
+class FakePipe:
+    def g2p(self, text):
+        return "", [FakeToken(word.strip(".,").lower(), "placeholder") for word in text.split()]
+
 ep1 = published[0]
 flags = audit_episode(ep1)
 assert len(flags) == 1 and flags[0]["rule"] == "ep01-records-verb"
 sentence = "Perhaps a worn path across the grass records a better route than the paving does."
 assert apply_overrides(1, sentence) == (sentence, [])
+assert "reveals" not in str(RULES)
+assert RULES[0]["word"] == "records" and "ˈ" in RULES[0]["phonemes"]
+raw, applied = prepare_phonemes(FakePipe(), 1, sentence)
+assert not applied and any(t.text == "records" for t in raw)
 try:
-    apply_overrides(1, sentence, ("ep01-records-verb",))
+    prepare_phonemes(FakePipe(), 1, sentence, ("ep01-records-verb",))
 except ValueError as exc:
     assert "Unauditioned" in str(exc)
 else:
     raise AssertionError("Candidate pronunciation replacement applied without approval")
 assert apply_overrides(2, sentence) == (sentence, [])
 assert all(r["status"] != "approved" for r in RULES)
-print("PASS: ten unpublished cross-book pilots, six untouched published episodes, gated pronunciation correction")
+print("PASS: ten unpublished cross-book pilots, six untouched published episodes, gated phoneme-only correction")
