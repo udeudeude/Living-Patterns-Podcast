@@ -11,9 +11,9 @@ import soundfile as sf
 from kokoro import KPipeline
 from pronunciation import RULES, prepare_phonemes
 
-TEXT = "Perhaps a worn path across the grass records a better route than the paving does."
+TEXT = "Its surfaces record weather, use, strain, and care."
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "auditions" / "pronunciation-records"
+OUT = ROOT / "auditions" / "pronunciation-episode4-record"
 VOICE = "bm_george"
 SPEED = 0.78
 
@@ -40,7 +40,7 @@ def main():
     # Candidate is deliberately not approved for production. Only this
     # isolated audition may select its phonemes before listener approval.
     _, tokens = pipe.g2p(TEXT)
-    candidates = [t for t in tokens if t.text.lower() == "records"]
+    candidates = [t for t in tokens if t.text.lower() == "record"]
     if len(candidates) != 1 or TEXT.count(RULES[0]["context"]) != 1:
         raise RuntimeError("Cannot uniquely identify verb in source sentence")
     original = candidates[0].phonemes
@@ -55,9 +55,9 @@ def main():
         pipe.generate_from_tokens(tokens, voice=VOICE, speed=SPEED))
     OUT.mkdir(parents=True, exist_ok=True)
     sf.write(OUT / "baseline.wav", baseline, 24000)
-    sf.write(OUT / "verb-stress-candidate.wav", corrected, 24000)
+    sf.write(OUT / "episode4-verb-candidate.wav", corrected, 24000)
     manifest = {"source_text": TEXT, "voice": VOICE, "speed": SPEED,
-                "word": "records", "baseline_token": original,
+                "word": "record", "baseline_token": original,
                 "candidate_token": candidate, "baseline_phonemes": baseline_phonemes,
                 "candidate_phonemes": corrected_phonemes,
                 "approval": "pending listening; not for publication"}
