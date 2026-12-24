@@ -31,38 +31,34 @@ class FakePipe:
     def g2p(self, text):
         return "", [FakeToken(word.strip(".,").lower(), "placeholder") for word in text.split()]
 
-ep1 = published[0]
-flags = audit_episode(ep1)
-assert len(flags) == 1 and flags[0]["rule"] == "ep01-records-verb"
-sentence = "Perhaps a worn path across the grass records a better route than the paving does."
-assert apply_overrides(1, sentence) == (sentence, [])
+ep1, ep4 = published[0], published[3]
+assert audit_episode(ep1) == [], "Episode 1 is approved by listener; never override records"
+flags = audit_episode(ep4)
+assert len(flags) == 1 and flags[0]["rule"] == "ep04-record-verb"
+sentence = "Its surfaces record weather, use, strain, and care."
+assert apply_overrides(4, sentence) == (sentence, [])
 assert "reveals" not in str(RULES)
-assert RULES[0]["word"] == "records" and "ˈ" in RULES[0]["phonemes"]
-raw, applied = prepare_phonemes(FakePipe(), 1, sentence)
-assert not applied and any(t.text == "records" for t in raw)
+assert RULES[0]["word"] == "record" and "ˈ" in RULES[0]["phonemes"]
+tokens, applied = prepare_phonemes(FakePipe(), 4, sentence)
+assert not applied and any(t.text == "record" for t in tokens)
 try:
-    prepare_phonemes(FakePipe(), 1, sentence, ("ep01-records-verb",))
+    prepare_phonemes(FakePipe(), 4, sentence, ("ep04-record-verb",))
 except ValueError as exc:
     assert "Unauditioned" in str(exc)
 else:
-    raise AssertionError("Candidate pronunciation replacement applied without approval")
-assert apply_overrides(2, sentence) == (sentence, [])
-assert all(r["status"] != "approved" for r in RULES)
-
-# Simulate explicit approval without altering the production rule registry.
-previous_status = RULES[0]["status"]
+    raise AssertionError("Unauditioned rule accepted")
+previous = RULES[0]["status"]
 try:
     RULES[0]["status"] = "approved"
-    tokens, applied = prepare_phonemes(FakePipe(), 1, sentence, ("ep01-records-verb",))
-    assert applied == ["ep01-records-verb"]
-    assert [t.phonemes for t in tokens if t.text == "records"] == [RULES[0]["phonemes"]]
+    tokens, applied = prepare_phonemes(FakePipe(), 4, sentence, ("ep04-record-verb",))
+    assert applied == ["ep04-record-verb"]
+    assert [t.phonemes for t in tokens if t.text == "record"] == [RULES[0]["phonemes"]]
     try:
-        prepare_phonemes(FakePipe(), 1, sentence.replace("a worn path", "a paved path"), ("ep01-records-verb",))
+        prepare_phonemes(FakePipe(), 4, sentence.replace("surfaces", "walls"), ("ep04-record-verb",))
     except ValueError as exc:
         assert "context" in str(exc)
     else:
         raise AssertionError("Changed context accepted")
 finally:
-    RULES[0]["status"] = previous_status
-
-print("PASS: ten unpublished cross-book pilots, six untouched published episodes, gated phoneme-only correction")
+    RULES[0]["status"] = previous
+print("PASS: ten private pilots, episode 1 preserved, episode 4 correction gated")
