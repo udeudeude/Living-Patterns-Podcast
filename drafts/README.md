@@ -16,7 +16,7 @@
 1. **Editorial:** primary-source verification, critical revision, full-duration
    pacing, and a second independent review. The current drafts are shorter than
    the released three-minute episodes; expand only where substance warrants it.
-2. **Pronunciation:** episode one contains the verb *records* in the worn-path
+2. **Pronunciation:** episode four contains the verb *record* in the surfaces/weather
    sentence. George reportedly stressed it as the noun. The candidate in
    `scripts/pronunciation.py` changes only the token phonemes for *records*;
    the canonical script remains intact. This is **not yet approved**.
@@ -71,3 +71,5 @@ The generated artifact is named `george-records-verb-auditions` and
 contains `baseline.wav`, `verb-stress-candidate.wav`, and
 `manifest.json`. Preserve the published v4 master until the
 pronunciation is verified by ear.
+
+**Listener verdict, 24 December:** Episode 1's untouched George audition is perfect. The experimental episode 1 phoneme override was rejected. The problematic verb is in episode 4: 'Its surfaces record weather, use, strain, and care.' Do not alter episode 1.
