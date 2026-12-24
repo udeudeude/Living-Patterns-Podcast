@@ -1,0 +1,47 @@
+name: Audition George pronunciation
+on:
+  pull_request:
+    paths:
+      - "scripts/pronunciation.py"
+      - "scripts/audition_record_pronunciation.py"
+      - ".github/workflows/audition-pronunciation.yml"
+permissions:
+  contents: read
+jobs:
+  audition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install phonemizer and audio dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y espeak-ng
+          python -m pip install "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install "kokoro==0.9.4" "misaki[en]" "transformers>=4.44,<5" soundfile numpy
+      - name: Generate original-word pronunciation comparison
+        run: python scripts/audition_record_pronunciation.py
+      - name: Validate audition output
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import soundfile as sf
+          p = Path("auditions/pronunciation-episode4-record")
+          m = json.loads((p/"manifest.json").read_text())
+          assert m["word"] == "record" and m["source_text"].count("record") == 1
+          assert m["candidate_token"] != m["baseline_token"]
+          for name in ("baseline.wav", "episode4-verb-candidate.wav"):
+              audio, rate = sf.read(p/name)
+              assert rate == 24000 and 1 < len(audio)/rate < 30
+          print("PASS: two distinct nonempty George auditions")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: george-episode4-record-verb-auditions
+          path: auditions/pronunciation-episode4-record/
+          if-no-files-found: warn
