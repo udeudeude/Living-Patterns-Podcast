@@ -4,13 +4,13 @@ The written script is never altered. Candidates are not applied to published
 masters without a successful pronunciation audition and explicit approval.
 """
 RULES = [{
-    "id": "ep01-records-verb",
-    "episode": 1,
-    "context": "a worn path across the grass records a better route",
-    "word": "records",
-    "phonemes": "ɹɪˈkɔːdz",
+    "id": "ep04-record-verb",
+    "episode": 4,
+    "context": "Its surfaces record weather, use, strain, and care.",
+    "word": "record",
+    "phonemes": "ɹɪˈkɔːd",
     "status": "candidate",
-    "reason": "Verb 'records': stress on the second syllable.",
+    "reason": "Episode 4 verb record, not the correctly spoken episode 1 records. Candidate only.",
 }]
 
 
