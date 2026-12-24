@@ -30,11 +30,11 @@ jobs:
           import json
           from pathlib import Path
           import soundfile as sf
-          p = Path("auditions/pronunciation-records")
+          p = Path("auditions/pronunciation-episode4-record")
           m = json.loads((p/"manifest.json").read_text())
-          assert m["word"] == "records" and m["source_text"].count("records") == 1
+          assert m["word"] == "record" and m["source_text"].count("record") == 1
           assert m["candidate_token"] != m["baseline_token"]
-          for name in ("baseline.wav", "verb-stress-candidate.wav"):
+          for name in ("baseline.wav", "episode4-verb-candidate.wav"):
               audio, rate = sf.read(p/name)
               assert rate == 24000 and 1 < len(audio)/rate < 30
           print("PASS: two distinct nonempty George auditions")
@@ -42,6 +42,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: george-records-verb-auditions
-          path: auditions/pronunciation-records/
+          name: george-episode4-record-verb-auditions
+          path: auditions/pronunciation-episode4-record/
           if-no-files-found: warn
