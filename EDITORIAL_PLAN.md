@@ -9,7 +9,7 @@ Across a rolling 30-episode window, aim for:
 - at least 60% materially grounded episodes: rooms, streets, gardens, buildings, objects, thresholds, repair, construction, public space, landscape;
 - no more than 20% primarily personal-habit or productivity material;
 - 10–20% social, institutional, ecological, or collective applications;
-- regular critical episodes that test, limit, complicate, or disagree with an Alexander-derived idea.
+- affirmative, source-grounded interpretations of Alexander's work, including difficulties and revisions Alexander himself discussed.
 
 Avoid translating every spatial idea into self-help. When an episode begins in material reality, let it stay there when that is where the idea is strongest.
 
@@ -63,11 +63,35 @@ complete thoughts, or omit the heading and pass directly into the ending when
 that is the more natural composition. Do not correct inflection by post-processing
 the voice or substitute a different narrator.
 
-## Critical and counterexample episodes
+## Editorial stance: Alexander as the subject, not the defendant
 
-At least one episode in ten should include friction: a case where an Alexanderian principle conflicts with accessibility, cost, climate, maintenance, privacy, competing users, historical preservation, standardization, or another legitimate need.
+Living Patterns presents Christopher Alexander's work affirmatively and with
+intellectual fidelity. The podcast helps listeners perceive the world through
+his way of seeing. It is not an adversarial review series, a generic
+self-improvement show, or a place for a language model to adjudicate his
+conclusions. Each episode should convey a specific insight, its material
+setting, and the relationships that make it intelligible.
 
-The project should investigate these ideas, not venerate them.
+Draw from Alexander's full body of work, including early design methodology,
+pattern language, participatory processes, urban design, the four volumes of
+*The Nature of Order*, and his accounts of actual construction. Trace his
+intellectual development without flattening different periods into one theory.
+
+Do not invent an objection or a verdict to appear balanced. Discuss practical
+tensions or unsuccessful experiments where Alexander himself addresses them,
+or where necessary to describe his actual project faithfully. Do not mistake
+the narrator's opinion, a model's synthesis, or internet consensus for
+Alexander's own position.
+
+Maintain a source ledger for every episode: work, chapter or passage when
+available, claim supported, and verification status. Never fabricate page
+numbers, quotations, or firsthand observations.
+
+**Listener experience:** New episodes are surprises. The listener is not a
+prepublication reviewer. Editorial and technical review are internal.
+
+**Episode 4:** Preserve the currently published master, including its
+imperfect pronunciation of *record*. No correction is authorized.
 
 ## Seasonal composition
 
@@ -95,9 +119,9 @@ Before generating the full year, produce 5–10 private/unlisted pilots spanning
 - one garden or landscape episode;
 - one public-space episode;
 - one repair/craft episode;
-- one critical or counterexample episode;
+- one episode tracing a genuine difficulty or revision discussed by Alexander;
 - at least three ambience families;
 - at least three ending forms;
 - one episode with no added ambience.
 
-Listen to these in the podcast app across several days. Only then freeze the sonic production lock and write the year.
+Complete internal editorial and audio review before publication. Release ten finished episodes at one per day, with a hard stop after episode 16. Seek listener feedback around the eighth release, not advance approval.
