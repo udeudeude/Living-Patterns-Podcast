@@ -5,6 +5,7 @@ This module does not publish anything. It verifies the staged reserve and
 produces the next canonical episode entry for a separate protected-branch PR.
 """
 import json
+import hashlib
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -13,6 +14,8 @@ FIRST, LAST = 7, 16
 
 def select_next(published, staged, now):
     numbers = {e["number"] for e in published if e.get("status") == "published"}
+    if len(numbers) != len(published) or any(n > LAST or n < 1 for n in numbers):
+        raise ValueError("Unexpected published episode inventory")
     if not set(range(1, 7)).issubset(numbers):
         raise ValueError("Original published episodes missing")
     released = sorted(n for n in numbers if FIRST <= n <= LAST)
@@ -33,8 +36,14 @@ def select_next(published, staged, now):
         raise ValueError("Source/ambience review missing")
     if episode.get("audio") is None or not (ROOT / episode["audio"]).is_file():
         raise ValueError("Audio asset missing")
-    if (ROOT / episode["audio"]).stat().st_size < 100000:
+    audio = ROOT / episode["audio"]
+    if audio.resolve().parent != ROOT or not audio.name.endswith("-spacious-v4.mp3"):
+        raise ValueError("Unrecognized audio asset path")
+    if audio.stat().st_size < 700000:
         raise ValueError("Audio asset implausibly small")
+    digest = hashlib.sha256(audio.read_bytes()).hexdigest()
+    if digest != episode.get("audio_sha256"):
+        raise ValueError("Audio checksum mismatch")
     required = ("title", "description", "reflection", "ending", "ending_label",
                 "guid", "duration", "tags", "concept_note", "audio")
     if any(not episode.get(key) for key in required):
@@ -45,11 +54,12 @@ def select_next(published, staged, now):
     for field in ("editorial_verified", "audio_verified", "pronunciation_verified",
                   "source_ledger", "ambience_reviewed"):
         episode.pop(field, None)
+    episode.pop("audio_sha256", None)
     return episode
 
 def main():
     control = json.loads((ROOT / "data/release-control.json").read_text())
-    if control != {"enabled": True, "first": FIRST, "last": LAST}:
+    if not (control.get("enabled") is True and control.get("first") == FIRST and control.get("last") == LAST):
         raise SystemExit("STOP: release gate disabled or changed")
     published = json.loads((ROOT / "data/episodes.json").read_text())
     staged = json.loads((ROOT / "data/release-ready.json").read_text())
