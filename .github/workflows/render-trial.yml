@@ -5,6 +5,7 @@ on:
       - production-pilots-pronunciation-20261222
     paths:
       - "scripts/render_trial.py"
+      - "scripts/test_release.py"
       - "drafts/pilot-ten.json"
       - "data/show.json"
       - "scripts/build.py"
@@ -85,4 +86,6 @@ jobs:
           name: living-patterns-trial-qa
           path: |
             data/trial-masters/
+            2026-12-*-spacious-v4.mp3
+            2027-01-*-spacious-v4.mp3
           if-no-files-found: ignore
