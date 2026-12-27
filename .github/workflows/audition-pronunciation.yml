@@ -1,10 +1,6 @@
 name: Audition George pronunciation
 on:
-  pull_request:
-    paths:
-      - "scripts/pronunciation.py"
-      - "scripts/audition_record_pronunciation.py"
-      - ".github/workflows/audition-pronunciation.yml"
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
