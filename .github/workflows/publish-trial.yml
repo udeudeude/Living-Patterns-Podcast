@@ -1,0 +1,33 @@
+name: Publish one verified Living Patterns episode
+on:
+  schedule:
+    # 09:13 Eastern Standard Time. UTC time remains fixed in summer.
+    - cron: '13 14 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: living-patterns-daily-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Enforce launch gate and publish no more than one episode
+        run: python3 scripts/publish_trial.py
+      - name: Commit canonical feed and site together
+        run: |
+          if git diff --quiet -- data/episodes.json feed.xml index.html preview-feed.xml; then
+            echo "No episode is due or a release gate prevented publication."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/episodes.json feed.xml index.html preview-feed.xml
+          git commit -m "Publish next verified Living Patterns trial episode"
+          git push origin HEAD:main
