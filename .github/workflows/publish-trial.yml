@@ -3,6 +3,8 @@ on:
   schedule:
     # 09:13 Eastern Standard Time. UTC time remains fixed in summer.
     - cron: '13 14 * * *'
+    # Retry missed publication or repair a stale Pages feed at 11:43 Eastern.
+    - cron: '43 16 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -38,8 +40,37 @@ jobs:
           git push origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
+      - name: Check whether the public Pages feed needs recovery
+        id: pages_state
+        run: |
+          python3 - <<'PY'
+          import json,os,urllib.request
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          root='https://udeudeude.github.io/Living-Patterns-Podcast/'
+          published=json.loads(Path('data/episodes.json').read_text())
+          expected={root+e['audio'] for e in published}
+          healthy=False
+          try:
+              req=urllib.request.Request(root+'feed.xml',headers={'Cache-Control':'no-cache'})
+              with urllib.request.urlopen(req,timeout=18) as response:
+                  assert response.status==200
+                  items=ET.fromstring(response.read()).findall('./channel/item')
+              urls={item.find('enclosure').get('url') for item in items}
+              assert len(items)==len(published) and urls==expected
+              latest=published[-1]
+              audio=root+latest['audio']
+              with urllib.request.urlopen(urllib.request.Request(audio,headers={'Range':'bytes=0-31'}),timeout=18) as response:
+                  assert response.status in (200,206) and response.read(32)
+              healthy=True
+          except Exception as exc:
+              print('Public feed needs repair:', repr(exc))
+          with open(os.environ['GITHUB_OUTPUT'],'a') as out:
+              out.write('repair=false\n' if healthy else 'repair=true\n')
+          PY
+
       - name: Explicitly request GitHub Pages rebuild
-        if: steps.commit.outputs.changed == 'true'
+        if: steps.commit.outputs.changed == 'true' || steps.pages_state.outputs.repair == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -50,8 +81,8 @@ jobs:
             -H "Authorization: Bearer $GH_TOKEN" \
             -H "X-GitHub-Api-Version: 2026-03-10" \
             "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages/builds"
-      - name: Confirm public RSS includes new reachable audio
-        if: steps.commit.outputs.changed == 'true'
+      - name: Confirm public RSS includes the latest reachable audio
+        if: steps.commit.outputs.changed == 'true' || steps.pages_state.outputs.repair == 'true'
         run: |
           python3 - <<'PY'
           import json,time,urllib.request
