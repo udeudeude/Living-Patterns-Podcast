@@ -197,7 +197,7 @@ def build_index(show, episodes):
     return f"""<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{text_escape(show['title'])} — Daily two-minute reflections</title>
+<title>{text_escape(show['title'])} — Daily reflections</title>
 <meta name="description" content="{x(show['summary'])}">
 <link rel="canonical" href="{x(show['link'])}"><link rel="alternate" type="application/rss+xml" title="{x(show['title'])}" href="{x(show['feed_url'])}">
 <meta property="og:title" content="{x(show['title'])}"><meta property="og:description" content="{x(show['summary'])}"><meta property="og:image" content="{BASE}/{x(show['og_image'])}">
@@ -207,7 +207,7 @@ def build_index(show, episodes):
 <header class="hero"><nav><a class="wordmark" href="{x(show['link'])}">{text_escape(show['title'])}</a><a class="feed" href="{x(show['feed_url'])}">RSS feed</a></nav><div class="grid"><div><p class="eyebrow">{text_escape(show['eyebrow'])}</p><h1>{text_escape(show['hero_title'])}</h1><p class="intro">{text_escape(show['hero_intro'])}</p><a class="listen" href="#latest">Listen to the latest</a></div><img class="cover" src="{BASE}/{x(show['cover'])}" alt="Living Patterns cover featuring a red, circular engraving of a village beside water" width="3000" height="3000"></div></header>
 <main>
 <section class="latest" id="latest" aria-label="Latest episode">{latest_card}</section>
-<section class="concepts" aria-labelledby="concept-heading"><div class="concepts-inner"><p class="eyebrow">Browse by idea</p><h2 id="concept-heading">Concepts recur, deepen, and argue with one another.</h2><div class="concept-buttons" aria-label="Filter episodes by concept">{concept_buttons}</div></div></section>
+<section class="concepts" aria-labelledby="concept-heading"><div class="concepts-inner"><p class="eyebrow">Browse by idea</p><h2 id="concept-heading">Concepts recur, deepen, and illuminate one another.</h2><div class="concept-buttons" aria-label="Filter episodes by concept">{concept_buttons}</div></div></section>
 <section class="archive" aria-labelledby="archive-heading"><div class="archive-heading"><p class="eyebrow">Previous episodes</p><h2 id="archive-heading">Earlier reflections</h2></div><div class="episode-list">{cards}</div></section>
 <section class="about" id="about"><div class="about-inner"><div><p class="eyebrow">Source lineage</p><h2>Inspired by Alexander, not a substitute for Alexander.</h2>{lineage}</div><div><p class="eyebrow">Useful starting points</p><ul class="reading-list">{reading}</ul></div></div></section>
 <section class="subscribe"><div><p class="eyebrow">Subscribe by URL</p><h2>A quiet practice, each day.</h2></div><div><p>In Apple Podcasts, choose <strong>Library</strong>, then <strong>Follow a Show by URL</strong>, and paste:</p><a class="address" href="{x(show['feed_url'])}">{text_escape(show['feed_url'])}</a></div></section>
