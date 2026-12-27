@@ -83,7 +83,15 @@ def transcribe_and_verify(path, expected):
     """Independent recognition to catch skipped, mangled, or missing sections."""
     from faster_whisper import WhisperModel
     model = WhisperModel("base.en", device="cpu", compute_type="int8")
-    segs, _ = model.transcribe(str(path), beam_size=5, language="en",
+    # Decode independently with system ffmpeg. The PyAV 19 file-path API
+    # removed metadata_errors, which breaks faster-whisper 1.2.1 as of 2026.
+    # A native 16-kHz float array bypasses that incompatible code path.
+    raw = invoke(["ffmpeg","-v","error","-i",str(path),"-ar","16000",
+                  "-ac","1","-f","f32le","pipe:1"])
+    decoded = np.frombuffer(raw, dtype="<f4")
+    if len(decoded) < 16000 * 100 or not np.all(np.isfinite(decoded)):
+        raise RuntimeError("Independent ASR decoder returned invalid audio")
+    segs, _ = model.transcribe(decoded, beam_size=5, language="en",
                               vad_filter=False, condition_on_previous_text=False)
     transcript = " ".join(s.text.strip() for s in segs)
     want, got = tokens(expected), tokens(transcript)
