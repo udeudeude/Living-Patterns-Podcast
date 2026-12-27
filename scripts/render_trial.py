@@ -25,6 +25,14 @@ LIBRARY = ROOT / "data/atmosphere-library.json"
 FILE_NAMES = {
     7: "2026-12-28-07-oregon-experiment-spacious-v4.mp3",
     8: "2026-12-29-08-window-place-spacious-v4.mp3",
+    9: "2026-12-30-09-roughness-spacious-v4.mp3",
+    10: "2026-12-31-10-living-centers-spacious-v4.mp3",
+    11: "2027-01-01-11-garden-unfolding-spacious-v4.mp3",
+    12: "2027-01-02-12-synthesis-form-spacious-v4.mp3",
+    13: "2027-01-03-13-street-spacious-v4.mp3",
+    14: "2027-01-04-14-houses-spacious-v4.mp3",
+    15: "2027-01-05-15-eishin-spacious-v4.mp3",
+    16: "2027-01-06-16-waiting-spacious-v4.mp3",
 }
 PAUSES = [1.05, 1.25, 1.0, 1.4, 1.15]
 
@@ -104,10 +112,15 @@ def main():
     library=json.loads(LIBRARY.read_text(encoding="utf-8"))["kept_sources"]
     approved={source["key"]:source for source in library}
     key=draft["ambience_key"]
-    if key not in approved:
-        raise ValueError("Ambience not in explicitly retained source library")
-    bed, provenance=get_ambience(approved[key],len(voice),draft["ambience_start"])
-    combined,mix_data=mix(voice,bed,draft["ambience_rms_db"])
+    if key == "no ambience":
+        combined=np.stack((voice,voice),axis=1).astype(np.float32)
+        provenance={"key":"no ambience","source":"intentional silence"}
+        mix_data={"voice_triggered_ducking_db":0,"no_added_ambience":True}
+    else:
+        if key not in approved:
+            raise ValueError("Ambience not in explicitly retained source library")
+        bed, provenance=get_ambience(approved[key],len(voice),draft["ambience_start"])
+        combined,mix_data=mix(voice,bed,draft["ambience_rms_db"])
     path=ROOT/FILE_NAMES[episode_number]
     duration=encode(path,combined)
     # Decode and probe independently from the in-memory waveform.
@@ -140,11 +153,11 @@ def main():
        "number":episode_number,"status":"ready",
        "title":draft["title"],"description":draft["description"],
        "reflection":draft["reflection"],"ending_label":draft["ending_label"],
-       "ending":draft["ending"],"guid":f"living-patterns-2026-12-{episode_number:02d}-{episode_number:02d}",
+       "ending":draft["ending"],"guid":f"living-patterns-2026-trial-{episode_number:02d}",
        "audio":path.name,"duration":duration_text(duration),"tags":draft["tags"],
-       "related":[n for n in (1,2,3,4,5,6) if n in (1,2)],
+       "related": {7:[1],8:[2],9:[6],10:[1,2],11:[4],12:[1],13:[5],14:[1],15:[4],16:[3]}.get(episode_number,[]),
        "concept_note":draft["concept_note"],
-       "ambience":{key:approved[draft["ambience_key"]][key] for key in ("label","creator","source_url","license","license_url") if key in approved[draft["ambience_key"]]},
+       "ambience":({k:approved[key][k] for k in ("label","creator","source_url","license","license_url") if k in approved[key]} if key!="no ambience" else None),
        "editorial_verified":True,"audio_verified":True,
        "pronunciation_verified":True,"ambience_reviewed":True,
        "source_ledger":draft["source_ledger"],"audio_sha256":byte_hash,
