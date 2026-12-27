@@ -54,10 +54,13 @@ accuracy of interpretations of Alexander's books.
 The listener has authorized ten daily surprises, with feedback around day eight.
 The first two fully checked masters must form a reserve before the initial
 release; remaining masters are produced in parallel, with a hard stop whenever
-the reserve is empty. `data/release-control.json` deliberately remains disabled and
-`data/release-ready.json` empty. `scripts/release_next.py` is a **selector**,
+the reserve is empty. `data/release-control.json` is enabled for private preparation beginning
+December 28. Two verified unpublished audio masters, episodes 7 and 8, are
+staged; additional episodes are replenished as verified. `scripts/release_next.py` is a **selector**,
 not a publisher. It will refuse missing or unapproved audio and stop after
-number 16. A GitHub Actions publication workflow and source-complete reserve are being
-verified before enabling the gate. Publication starts only after main-branch
-integration and verifiable public audio. Do not
+number 16. The protected default branch requires pull requests. Scheduled GitHub Actions
+prepare verified release and reserve branches; the scheduled ChatGPT GitHub
+connector creates and merges those pull requests into main. After merging,
+GitHub Pages must deploy the new RSS and accessible audio. The first public
+release is targeted for December 28, 2026, not guaranteed until verified. Do not
 claim daily releases are running until the full chain is verified.
