@@ -73,4 +73,16 @@ jobs:
           git commit -m "Replenish George-voiced trial episode reserve"
           git fetch origin main
           git rebase origin/main
-          git push origin HEAD:main
+          # main requires pull requests: stage on an unprotected queue branch.
+          git push --force origin HEAD:refs/heads/trial-reserve-queue
+          echo 'Staged verified reserve for automated PR merge'
+      - name: Keep machine-verified trial masters for recovery
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trial-reserve-recovery
+          path: |
+            data/trial-masters/
+            2026-12-*-spacious-v4.mp3
+            2027-01-*-spacious-v4.mp3
+          if-no-files-found: ignore
