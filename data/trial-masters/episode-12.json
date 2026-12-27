@@ -1,0 +1,221 @@
+{
+  "number": 12,
+  "audio_file": "2027-01-02-12-synthesis-form-spacious-v4.mp3",
+  "audio_sha256": "1e140989b253b1380ef7997bca29198e08f22d4cd36715796e1e329b61c10d9d",
+  "narration_sha256": "9cdd92fa79225b3fd9ab1b6c65125eebf2cf9861af43aef5b0c7b5a2641ef9af",
+  "duration_seconds": 211.85,
+  "voice": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "sections": [
+    {
+      "kind": "title",
+      "start_seconds": 0.6,
+      "duration_seconds": 4.325,
+      "following_pause_seconds": 2.8,
+      "chunks": 1,
+      "text_sha256": "5d99b6d826dc338c1d7999ae87cbf8e1a29c6e2596515e8784b46ed711099f84"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 7.725,
+      "duration_seconds": 6.85,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "40cbf98b170366d412370511740b2c94942ffc82dd5df3a4ac432883bfac41dc"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 15.625,
+      "duration_seconds": 10.0,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "43db8f317307f4d0f2551450ea53ba16c56960d684c6b741f9c88a46f63c8418"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 26.875,
+      "duration_seconds": 4.05,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "6c63f34fb53a93eca9394ad6c1b5369425d0cbd0407b23a5302572c8526faa6c"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 31.925,
+      "duration_seconds": 6.675,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "c85f92dad8b7cbed3ed2a9aee436a29aa9d1cdd5e2278a959bb9058121deb738"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 42.4,
+      "duration_seconds": 11.1,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "83604f72421684095d8c0e7e9fa7839858868d1d3f35351c28f8a07934da35bb"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 54.75,
+      "duration_seconds": 11.6,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "262e25c06e9b42280a9a1696e9264c61b00d97a2c9b336fe95b8ab52c1d57e03"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 67.35,
+      "duration_seconds": 17.325,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "184b096a53bb6a4e21c2d85d81aea327026bcce851b2396c56d45d4562238b6f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 88.475,
+      "duration_seconds": 6.125,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "2ba583a7b203ae51c2c00a1ec774c7f99f0d2eab1e88a499aff4ba2803ff5396"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 95.6,
+      "duration_seconds": 5.1,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "d69313b2b85ea792b97a199db0b164197598e3397b74a41d4b2a92bc6559c30e"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 102.1,
+      "duration_seconds": 5.575,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "613310447d01a89c5ae7ea98ba302e23e0a47ce00ecb77e9e329ce51b7322dc8"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 108.825,
+      "duration_seconds": 9.375,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "229d918e196943e2fcf870187ee2903ad7facc21bab60f5544dc5c4a2e97bfea"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 119.25,
+      "duration_seconds": 10.275,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "1d8c543b2b7846b1519f2a7c63703ce7fbd8df299e378b77cd9a9e99405e1b7a"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 130.775,
+      "duration_seconds": 10.05,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "dae6bef1e9a67125bba0b0e323e897c8119b321b4b4d946720cdc89df68c63f1"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 141.825,
+      "duration_seconds": 9.075,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "ed5ced40f8195b2578602f5d98861c6a802675521f04f8edfa6b6fdf7e4865ae"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 152.3,
+      "duration_seconds": 11.575,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "e5d15e5c7b716c43608cdfafcf083ec7abe615d4cfb00fef9aad1d27403ce9bc"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 167.675,
+      "duration_seconds": 7.125,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "80637afe4a8f4e0c07f510b0ebeb6d184c5ebdb99add4143f160b1ea565c2f91"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 176.2,
+      "duration_seconds": 7.775,
+      "following_pause_seconds": 5.1,
+      "chunks": 1,
+      "text_sha256": "dc3b80ee24d4f96f2422264750b65665219371067e8ed75d46960ced66c78bb1"
+    },
+    {
+      "kind": "transition",
+      "start_seconds": 189.075,
+      "duration_seconds": 3.625,
+      "following_pause_seconds": 2.25,
+      "chunks": 1,
+      "text_sha256": "913bcdb978688e1ea8467670c33792efdec89698cd21782e4e02984c22a45b49"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 194.95,
+      "duration_seconds": 4.075,
+      "following_pause_seconds": 1.1,
+      "chunks": 1,
+      "text_sha256": "9288f99dbaf26b7de9db2f656a8dc34cedbfe012957af68ea6a63cc1b53d9622"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 200.125,
+      "duration_seconds": 7.225,
+      "following_pause_seconds": 4.5,
+      "chunks": 1,
+      "text_sha256": "a91bd1f3262588db96e9bc7900a91af0abfaaa35dbae858febda4e9b24c37f5e"
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/396/396678_255403-hq.mp3",
+    "sha256": "82432b72b49cd24cd32b3f1bca1b6fb41b56e8d0fdacd53502f97842f249206b",
+    "seconds": 507.395,
+    "source_rms": 0.018109857025443533,
+    "looped": false,
+    "source_start_seconds": 24,
+    "approved_window_seconds": {
+      "start": 10,
+      "end": 470
+    }
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -57.5,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 0.07266273,
+    "background_mixed_rms_dbfs": -57.53,
+    "narration_peak": 0.432,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 282,
+    "script_word_count": 282,
+    "token_similarity": 0.9965,
+    "transcription_sha256": "2b20fe03b56710fbb4ca8ac839b50b128598bbda6faadbbb143266c77f601c04",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "source_ledger": [
+    {
+      "work": "Notes on the Synthesis of Form",
+      "chapters": "Fit between form and context; selfconscious and unselfconscious processes",
+      "urls": [
+        "https://christopher-alexander-ces-archive.org/book/notes-on-the-synthesis-of-form/"
+      ],
+      "verified_claims": [
+        "The major attributed idea is supported by the cited Alexander project/book record."
+      ]
+    }
+  ],
+  "status": "machine-verified; listening judgement not certified"
+}

@@ -1,0 +1,241 @@
+{
+  "number": 11,
+  "audio_file": "2027-01-01-11-garden-unfolding-spacious-v4.mp3",
+  "audio_sha256": "457d03328d661079cb0581e273640f4a1e6873893397c3b60668a4bc7c46094f",
+  "narration_sha256": "197ad9840f75616363aa853be7680e5814a5275418b9c8d94f4479b3f76152dd",
+  "duration_seconds": 208.65,
+  "voice": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "sections": [
+    {
+      "kind": "title",
+      "start_seconds": 0.6,
+      "duration_seconds": 3.825,
+      "following_pause_seconds": 2.8,
+      "chunks": 1,
+      "text_sha256": "2c258e95218ec97623497449f6a1cbc588bc7cd28660e00440fc4929eb1f2a89"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 7.225,
+      "duration_seconds": 6.65,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "6fd074cd967c95457c41663d6dd0c9d09e098928cf1d267d59f3c28e3fb4788f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 14.925,
+      "duration_seconds": 4.675,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "308e24185d0700e38714ef16d396455e6cfe0af7bb9394a6e842a388ab6ad19f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 20.85,
+      "duration_seconds": 5.125,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "50c8f3d5c695ee3fea2eaf730a45c5e8e94105be0cddff8a4dbfc43361998e96"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 26.975,
+      "duration_seconds": 5.35,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "e92bb1f9d394ec3ba4863cd77887d19116ccedb28d2c10fdc40c852677d9c2f5"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 33.725,
+      "duration_seconds": 10.275,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "a98f623c23e1ff88bb50d0b9e0407aeb566a73723ea8e26a8b033b08f0efcc32"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 47.8,
+      "duration_seconds": 14.775,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "ca3cf3b98049673d2dc5e5bf589dbb43d844e8270673c75304d591aa98b10c66"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 63.825,
+      "duration_seconds": 3.075,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "64219b956faf8796e9e2a5e5872e1acdc81e675f851d29d26a78e2270c7995ae"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 67.9,
+      "duration_seconds": 10.6,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "a589d36800475a8a7a4c7ce7705c3fd475163ac4610ba0ff34f381f5d614ef8e"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 79.9,
+      "duration_seconds": 5.7,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "ecdcffbb79a7bf919ef7ecae7c53790408cfadf14a3b84da92fdbb3c40c37f48"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 86.75,
+      "duration_seconds": 4.05,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "88c070a59bdf723d01b82a82e02455953c3a0e652ceaf2f914ccbaba8484078e"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 91.85,
+      "duration_seconds": 9.325,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "d6014cb512fe9c5d51b0bd03d4ba3ca9d3bbd15abe9b83cb776c26a194e53757"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 102.425,
+      "duration_seconds": 6.175,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "f23d0d974d331b03e4feca327cf1c91a393329475b7167fd115b81761c441310"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 109.6,
+      "duration_seconds": 7.625,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "d3e15cdc4b0ca74195e861d6f5dfbbe39b81ec014b24ddb097f755985212e3eb"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 118.625,
+      "duration_seconds": 8.35,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "5b2abba64706bed9604237ab2c16cc07c1cc19315a508a8c080fbe392b3f2dd1"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 130.775,
+      "duration_seconds": 6.825,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "a2682b2e0efd3e6caf66fdadd535c13699f2f961ce316f524a402492122d3c5f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 138.6,
+      "duration_seconds": 5.225,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "76239cb7f0aa0f8ba1c34762f9e75dcc8f1bf9d2941730f9534df1855aea97cb"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 145.225,
+      "duration_seconds": 4.35,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "afa33c221dc8eb1913ac7726a01166f1999374b8e4f6d4668f45572eecc117c1"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 150.725,
+      "duration_seconds": 12.3,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "2b04171950d1f06cc5392cb85d26efa36a1a20064e55f794a8b5b1a2e366ecfa"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 166.825,
+      "duration_seconds": 4.975,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "5b6ea81d2eb09643d1d5e1f8e2d9a286b100abcee0431ead2150b42bd2cb8159"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 173.2,
+      "duration_seconds": 7.0,
+      "following_pause_seconds": 5.1,
+      "chunks": 1,
+      "text_sha256": "983612ae8cee062beef4d2a6b79be0558a8bb69e2b8b7ee063e288a4a66e5d66"
+    },
+    {
+      "kind": "transition",
+      "start_seconds": 185.3,
+      "duration_seconds": 4.025,
+      "following_pause_seconds": 2.25,
+      "chunks": 1,
+      "text_sha256": "d71beac3023b8d4460ad6a15b3daf933039f87336ba1d7b4ef8f983266602653"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 191.575,
+      "duration_seconds": 5.8,
+      "following_pause_seconds": 1.1,
+      "chunks": 1,
+      "text_sha256": "fe1e8463f3305171f9f59c01a33a69aa11bba4c331b8f75a55d43f780d78130c"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 198.475,
+      "duration_seconds": 5.675,
+      "following_pause_seconds": 4.5,
+      "chunks": 1,
+      "text_sha256": "9b7e2f9f9ff50ce401063cd2f9313688285cb01b87bbc8584b5d9748adeddc12"
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/563/563547_10443988-hq.mp3",
+    "sha256": "96784c0c48b8f9607268a7cf83167edcb343c602dff2015b188aff8d8497055f",
+    "seconds": 93.598,
+    "source_rms": 0.0039041649224845244,
+    "looped": true,
+    "source_start_seconds": 0
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -57.5,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 0.34252793,
+    "background_mixed_rms_dbfs": -57.58,
+    "narration_peak": 0.399,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 270,
+    "script_word_count": 270,
+    "token_similarity": 0.9963,
+    "transcription_sha256": "8d570f8ebff2ec14f4b8ecbad9017256f84f27c74410afb0f473c671f980db62",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "source_ledger": [
+    {
+      "work": "The Nature of Order, Book Two: The Process of Creating Life",
+      "chapters": "Structure-preserving transformations; unfolding",
+      "urls": [
+        "https://christopher-alexander-ces-archive.org/book/the-nature-of-order-an-essay-on-the-art-of-building-and-the-nature-of-the-universe-book-two-the-process-of-creating-life/"
+      ],
+      "verified_claims": [
+        "The major attributed idea is supported by the cited Alexander project/book record."
+      ]
+    }
+  ],
+  "status": "machine-verified; listening judgement not certified"
+}
