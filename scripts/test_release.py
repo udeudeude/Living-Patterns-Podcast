@@ -47,3 +47,6 @@ assert "/repos/${GITHUB_REPOSITORY}/pages/builds" in workflow
 assert "\\" + "${" not in workflow, "Escaped interpolation breaks Pages rebuild"
 assert "pages: write" in workflow
 print("PASS: Pages rebuild has expandable token and repository")
+
+assert "cron: '43 16 * * *'" in workflow, "Missing retry slot for skipped scheduled publications"
+assert "steps.pages_state.outputs.repair == 'true'" in workflow, "Failed Pages builds cannot self-heal"
