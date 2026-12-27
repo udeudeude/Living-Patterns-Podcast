@@ -1,5 +1,6 @@
 {
   "enabled": false,
   "first": 7,
-  "last": 16
+  "last": 16,
+  "not_before": "2026-12-28T14:13:00Z"
 }
