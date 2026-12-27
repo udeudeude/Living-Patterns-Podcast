@@ -1,0 +1,269 @@
+{
+  "number": 7,
+  "audio_file": "2026-12-28-07-oregon-experiment-spacious-v4.mp3",
+  "audio_sha256": "b98bc38fc0bffb769083a42811e3ac56cc12c093d629cfbaad0b5e29cd74c38e",
+  "narration_sha256": "e08b5068de426f5306211f3652167806af4545954b0b0037446afc3558c284fb",
+  "duration_seconds": 248.05,
+  "voice": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "sections": [
+    {
+      "kind": "title",
+      "start_seconds": 0.6,
+      "duration_seconds": 3.675,
+      "following_pause_seconds": 2.8,
+      "chunks": 1,
+      "text_sha256": "f3ca3bf66cf8fa52d19a02c9b259fef0b3bbf22373ec3525450add9f76b3dc4e"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 7.075,
+      "duration_seconds": 6.775,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "8c8f472dfc69dbb5b1641c837b25637e27b959c92693fb27a06e360cb875c36f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 14.9,
+      "duration_seconds": 9.1,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "21d6d85537cfe1121e5424986b327e45cda4ca603408c06109f6cd1e468d45c3"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 25.25,
+      "duration_seconds": 5.225,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "4a76807236d1d8903b49cae593bab791959f507691d74b549cd9d67f9d43fd63"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 31.475,
+      "duration_seconds": 6.1,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "c6c15fc673c63217912e59ee8c83b5263180273756e947cd67fffca62ab38034"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 38.975,
+      "duration_seconds": 4.05,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "2bed01f48b16a773f620253e4551ff31d6f32bcfe7f388fc9645da46c071cb0e"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 44.175,
+      "duration_seconds": 5.7,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "49619e8b4e3a04f6214674941a4e94fc1a8c951a9003531e3b5440c9729fb790"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 50.925,
+      "duration_seconds": 6.325,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "95748e5d2633133220b7757a9032f143ecc56148e2d97bb93e629025b439ad0a"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 61.05,
+      "duration_seconds": 12.5,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "438f4158031087997116866014ef541a7676e023d49038e40dda2739d17770cb"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 74.8,
+      "duration_seconds": 9.65,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "fbbee841ab5c61b4650674cbd1c813d59fe8c547cf90db9d05d08b06d8a05aa9"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 85.45,
+      "duration_seconds": 6.15,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "1ec29527fac2b5a9758f76fcafa5826169087f42fb80a15a0de116ec8c476cc3"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 93.0,
+      "duration_seconds": 5.55,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "a87a7966bf003021a53508cf3ae9094204a77fc85ef1a10135147fb5301f4ccd"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 99.7,
+      "duration_seconds": 5.925,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "85dedec82da4bfa8c17a40f27b05c74af0b01b37dd68f951ce855405cb96e34f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 106.675,
+      "duration_seconds": 8.75,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "6befbe5588ba8db117dd13c211e18de98d7b6e73ec2a226b97085c9cb1dfdf72"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 119.225,
+      "duration_seconds": 5.525,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "9d49c133c97e99a7da75282e9cfd6a27ca58704af294cece6c12069603a952ec"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 125.75,
+      "duration_seconds": 7.15,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "53c88afa433385c33bedf6fc9c1f1c402bdfd65c77ed2dcff297f732719bd5a3"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 134.3,
+      "duration_seconds": 7.0,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "8654c1e9e7ec434531985a78c5d7a614ae6c58fc495602f2252d38f06f8efa84"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 142.45,
+      "duration_seconds": 5.05,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "940de735d65b59a0ee0cf485d5bf41fd03629ae8b5664e96d0fbebd698227993"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 148.55,
+      "duration_seconds": 7.35,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "5543e729eeaf114119f254022a06d2c4d6cb83cb77862da6dcd7fe4f88ed86f1"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 157.15,
+      "duration_seconds": 9.525,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "6cde0e9a5bc601dfd0bfa0e8f3f0aebbae35ab371958e234751ae00a4d6c73dd"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 167.675,
+      "duration_seconds": 6.175,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "e338f943b450a4aeaab75fd82e8426bc04b8bfd2b283059118d2d84b8b711411"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 177.65,
+      "duration_seconds": 6.825,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "5ba2b4907fe6d22c816aece8f6941b0476decbd95277824ea560826d2238bc3a"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 185.875,
+      "duration_seconds": 15.85,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "b6b8fd0cae1c911e3b49204e84b4d8c98afa92eac33c71cbfbdbb1d1d61968fd"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 202.875,
+      "duration_seconds": 4.35,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "096c884b69e4bef2133dc785ea8b211febb76b90d0b6f0dc6d731f027cfa1153"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 208.275,
+      "duration_seconds": 11.775,
+      "following_pause_seconds": 5.1,
+      "chunks": 1,
+      "text_sha256": "2bd61c24f5d1cce6903c49b1cd30254ebd15d8e233b49337d2ad1039f16341cd"
+    },
+    {
+      "kind": "transition",
+      "start_seconds": 225.15,
+      "duration_seconds": 4.2,
+      "following_pause_seconds": 2.25,
+      "chunks": 1,
+      "text_sha256": "77ddf6c65f0cda3a3ec291020c205af21182ab29f161bf7a3502bba2e794830d"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 231.6,
+      "duration_seconds": 11.95,
+      "following_pause_seconds": 4.5,
+      "chunks": 1,
+      "text_sha256": "61464059a7bbe857fa7a9ee75653da9445c7a39a7883255af15925f0c15b8872"
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/457/457616_627541-hq.mp3",
+    "sha256": "74e019914b88d74684bf0eb77f7b74e8d4d4848ea0e84e5421c73d547815aa74",
+    "seconds": 218.971,
+    "source_rms": 0.0011870712519265764,
+    "looped": true,
+    "source_start_seconds": 0
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -57.5,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 1.1110081,
+    "background_mixed_rms_dbfs": -57.55,
+    "narration_peak": 0.447,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 336,
+    "script_word_count": 339,
+    "token_similarity": 0.9867,
+    "transcription_sha256": "1372c726ae81a279099cbe531fb8b48faf536f5fcb4acaff1545ecc13fbbeba4",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "source_ledger": [
+    {
+      "work": "The Oregon Experiment",
+      "authors": "Christopher Alexander, Murray Silverstein, Shlomo Angel, Sara Ishikawa, and Denny Abrams",
+      "year": 1975,
+      "chapters": "Organic Order; Participation; Piecemeal Growth; Patterns; Diagnosis; Coordination",
+      "urls": [
+        "https://christopher-alexander-ces-archive.org/book-overview/the-oregon-experiment/",
+        "https://christopher-alexander-ces-archive.org/project/master-plan-for-the-university-of-oregon-2/"
+      ],
+      "verified_claims": [
+        "Replaced the fixed-image campus master plan with an ongoing participatory process",
+        "Six principles included participation, diagnosis, piecemeal growth and coordination"
+      ]
+    }
+  ],
+  "status": "machine-verified; listening judgement not certified"
+}
