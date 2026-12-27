@@ -38,3 +38,12 @@ else:
 published_end = baseline + [{"number": n, "status": "published"} for n in range(7, 17)]
 assert select_next(published_end, [], now) is None
 print("PASS: disabled release, no reserve, no drafts, hard stop after episode 16")
+
+# Regression: a backslash before a GitHub expression or shell variable
+# makes the Pages build request use an invalid token/URL after publication.
+workflow = (ROOT / ".github/workflows/publish-trial.yml").read_text()
+assert "GH_TOKEN: ${{ github.token }}" in workflow
+assert "/repos/${GITHUB_REPOSITORY}/pages/builds" in workflow
+assert "\\" + "${" not in workflow, "Escaped interpolation breaks Pages rebuild"
+assert "pages: write" in workflow
+print("PASS: Pages rebuild has expandable token and repository")
