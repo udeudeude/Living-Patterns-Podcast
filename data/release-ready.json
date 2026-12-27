@@ -104,5 +104,104 @@
       }
     ],
     "audio_sha256": "67b91bed7c6b67d6de916b83af493eb45ce3e929676b6c696bc6a33a63ab72a3"
+  },
+  {
+    "number": 9,
+    "status": "ready",
+    "title": "The crooked wall knows something.",
+    "description": "Why Christopher Alexander counted roughness among the properties of living structure.",
+    "reflection": [
+      "A wall built by hand may wander slightly. The bricks do not form a perfect mathematical grid, and the mortar joints vary. From a distance, the wall still reads as one thing. Up close, its irregularities may reveal adjustments to stones, soil, corners, and the person making it.",
+      "Alexander names roughness among the properties that can contribute to living structure. This is not permission for careless work. A badly fitted door is not improved by calling it organic. Roughness becomes valuable when a form remains coherent while responding to local conditions. The deviations have a reason, even if nobody planned each one in advance. Alexander's term roughness names a quality within coherent forms, not the absence of skill. In the first book of The Nature of Order, he places it among fifteen ways centers support one another. Picture a stone path turning around the roots of a mature tree. The variation is evidence of fit, not failure. What looks imperfect in isolation may be precisely what allows the larger arrangement to work.",
+      "Industrial regularity has its own virtues. Standard dimensions can make repairs cheaper, construction safer, and spaces more accessible. The interesting question is not whether precision is the enemy of life. It is where precision supports a larger whole and where enforcing uniformity erases necessary differences.",
+      "Find an irregularity in something well made. Can you tell whether it is evidence of adaptation, accumulated wear, or simply a defect?"
+    ],
+    "ending_label": "Here is something to notice.",
+    "ending": "Notice a carefully made irregular object. Is its irregularity a response to something real in its surroundings?",
+    "guid": "living-patterns-2026-trial-09",
+    "audio": "2026-12-30-09-roughness-spacious-v4.mp3",
+    "duration": "3:36",
+    "tags": [
+      "roughness",
+      "wholeness",
+      "craft"
+    ],
+    "related": [
+      6
+    ],
+    "concept_note": "Roughness, one of Alexander's fifteen properties, can express local adaptation within coherent structure.",
+    "ambience": {
+      "label": "A small indoor fire",
+      "creator": "NomadApe",
+      "source_url": "https://freesound.org/people/NomadApe/sounds/444920/",
+      "license": "CC0"
+    },
+    "editorial_verified": true,
+    "audio_verified": true,
+    "pronunciation_verified": true,
+    "ambience_reviewed": true,
+    "source_ledger": [
+      {
+        "work": "The Nature of Order, Book One: The Phenomenon of Life",
+        "chapters": "Fifteen structural properties: roughness",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book/the-nature-of-order-an-essay-on-the-art-of-building-and-the-nature-of-the-universe-book-one-the-phenomenon-of-life/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "audio_sha256": "cf46fe4be1ebb3dddfedc08df907ffbc511e921b9bbfdcb69e71682e72a0ba99"
+  },
+  {
+    "number": 10,
+    "status": "ready",
+    "title": "Centers make a place come alive.",
+    "description": "A courtyard reveals Alexander's central claim: the life of a place arises from the relationships among its centers.",
+    "reflection": [
+      "A courtyard can feel gathered and complete, while another with nearly the same dimensions feels scattered. Alexander asked us to attend to this difference before reaching for a style or a rule. The experience of life in a place, he argued, is not merely an ornamental preference. It may reveal relationships among the parts of its structure.",
+      "In the first volume of The Nature of Order, he describes centers that support one another. A doorway, a patch of light, the shape of a bench, and the space they surround may each become more distinct because the others are present. The larger whole is not assembled from independent objects. It grows through relationships that make those objects belong.",
+      "This way of seeing asks for patient comparison. Look at two arrangements of the same furniture. Notice where attention rests, how movement flows, and whether a corner invites someone to stay. Rather than deciding immediately which style is fashionable, ask what each arrangement allows to happen and which centers are strengthened. A center is not necessarily a circle, or even something with a clearly marked edge. It may be the place where two paths meet, a shaded sitting area, or the arrangement of objects beside a doorway. Its strength depends on the other centers around it. This is why moving a single chair can sometimes change an entire room, while buying an expensive new piece of furniture changes almost nothing.",
+      "Alexander's proposal is demanding precisely because it asks us to take the felt life of ordinary surroundings seriously. The work begins with close attention, then continues through changes that preserve what is already coherent."
+    ],
+    "ending_label": "Here is something to notice.",
+    "ending": "Look for one center in a familiar place that seems to strengthen several others at once.",
+    "guid": "living-patterns-2026-trial-10",
+    "audio": "2026-12-31-10-living-centers-spacious-v4.mp3",
+    "duration": "3:34",
+    "tags": [
+      "centers",
+      "wholeness",
+      "structure"
+    ],
+    "related": [
+      1,
+      2
+    ],
+    "concept_note": "Based on The Phenomenon of Life's account of living structure and reinforcing centers.",
+    "ambience": {
+      "label": "Robin, light spring rain, distant children",
+      "creator": "kvgarlic",
+      "source_url": "https://freesound.org/people/kvgarlic/sounds/807419/",
+      "license": "CC0"
+    },
+    "editorial_verified": true,
+    "audio_verified": true,
+    "pronunciation_verified": true,
+    "ambience_reviewed": true,
+    "source_ledger": [
+      {
+        "work": "The Nature of Order, Book One: The Phenomenon of Life",
+        "chapters": "Living structure; centers; wholeness",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book/the-nature-of-order-an-essay-on-the-art-of-building-and-the-nature-of-the-universe-book-one-the-phenomenon-of-life/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "audio_sha256": "bff749f4896f687864d2aad89e1f7a983a0895b398260db643446e0e25250582"
   }
 ]
