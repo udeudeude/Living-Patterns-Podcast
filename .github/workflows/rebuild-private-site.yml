@@ -1,0 +1,39 @@
+name: Rebuild private editorial site
+on:
+  push:
+    branches: [production-pilots-pronunciation-20261222]
+    paths:
+      - "data/show.json"
+      - "scripts/build.py"
+      - ".github/workflows/rebuild-private-site.yml"
+permissions:
+  contents: write
+concurrency:
+  group: living-patterns-private-site-build
+  cancel-in-progress: false
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh source before deterministic build
+        run: |
+          git fetch origin production-pilots-pronunciation-20261222
+          git checkout -B trial origin/production-pilots-pronunciation-20261222
+      - name: Regenerate canonical feed and website
+        run: |
+          python3 scripts/build.py
+          python3 scripts/build.py --check
+          python3 scripts/test_pilots.py
+          python3 scripts/test_release.py
+      - name: Commit updated public presentation privately
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml preview-feed.xml index.html
+          if git diff --cached --quiet; then echo "No site changes"; exit 0; fi
+          git commit -m "Sync generated feed and website to affirmative editorial data"
+          git fetch origin production-pilots-pronunciation-20261222
+          git rebase origin/production-pilots-pronunciation-20261222
+          git push origin HEAD:production-pilots-pronunciation-20261222
