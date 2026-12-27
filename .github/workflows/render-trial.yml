@@ -57,6 +57,8 @@ jobs:
           git add data/release-ready.json data/trial-masters/ 2026-12-*-spacious-v4.mp3
           git diff --cached --quiet && exit 1
           git commit -m "Stage two verified George trial masters without publishing"
+          git fetch origin production-pilots-pronunciation-20261222
+          git rebase origin/production-pilots-pronunciation-20261222
           git push origin HEAD:production-pilots-pronunciation-20261222
       - uses: actions/upload-artifact@v4
         if: always()
