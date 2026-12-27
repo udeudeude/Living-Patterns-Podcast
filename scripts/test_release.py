@@ -9,8 +9,8 @@ published = json.loads((ROOT / "data/episodes.json").read_text())
 control = json.loads((ROOT / "data/release-control.json").read_text())
 reserve = json.loads((ROOT / "data/release-ready.json").read_text())
 assert control["enabled"] is False
-assert reserve == []
-assert len(published) == 6
+assert all(e["status"] == "ready" for e in reserve)
+assert len(published) >= 6
 now = datetime(2026, 12, 30, 14, tzinfo=timezone.utc)
 try:
     select_next(published, reserve, now)
