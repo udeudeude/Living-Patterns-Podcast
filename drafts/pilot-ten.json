@@ -2,59 +2,97 @@
   {
     "number": 7,
     "status": "draft",
-    "title": "When a doorway is a place",
-    "theme": "thresholds",
-    "source_anchor": "The Timeless Way of Building",
+    "title": "The plan that could be revised",
+    "theme": "participation",
+    "source_anchor": "The Oregon Experiment (1975), organic order, participation, diagnosis and coordination",
     "reflection": [
-      "A doorway is often drawn as a line: inside on one side, outside on the other. But the best entrances are rarely only lines. They have depth. There is somewhere to stop, turn, look, wait for another person, or change pace before entering. A porch, a recessed step, a patch of shelter, even the widening of a path can give arrival a shape.",
-      "Consider the difference between entering a room directly from a crowded corridor and approaching it through a small intermediate place. In the second case, the body has time to orient itself. The threshold belongs to both sides without being identical to either. It may accommodate a greeting, a wet coat, a moment of uncertainty, or a conversation that should not yet move indoors.",
-      "Christopher Alexander's account of living patterns makes this more than an architectural nicety. An entrance can help several centers reinforce one another: the street, the doorway, the people meeting there, and the room beyond. But a deep threshold can also obstruct access if its steps, narrowings, or social rituals exclude someone. Depth is useful only when it makes passage more humane.",
-      "Look at one entrance you use frequently. Where does arrival actually begin? What happens there that the plan of the building does not acknowledge?"
+      "A master plan usually shows a place as it ought to look in the future. The buildings stand in their assigned positions, the paths are straight, and time has apparently stopped. But a university lives in a different kind of time. People cut across lawns on routes no drawing predicted. A department needs a new room. A cherished courtyard grows shady as its trees mature. A plan drawn twenty years in advance cannot know all of this.",
+      "In the nineteen seventies, Christopher Alexander and his colleagues proposed an unusual alternative for the University of Oregon. Instead of treating one finished map as the authority, they designed a continuing process of growth. The people who used the campus would participate in shaping it. Shared patterns would describe what the community valued. Repeated diagnosis would reveal what needed attention. Construction would proceed through many small changes as well as necessary larger ones.",
+      "The radical part was not simply inviting opinions. It was making observation and revision part of the institution itself. A path should be considered in relation to where people actually walk. An addition should strengthen the places around it. One local improvement must still be coordinated with the good of the whole. The campus, in this account, is neither a monument to a planner nor a loose collection of private wishes. It is a place whose order can emerge through care over time.",
+      "Imagine walking through the campus at the end of a wet afternoon. You notice the muddy shortcut between two buildings, the crowded doorway where students wait out the rain, and the quiet patch of sheltered ground no one designed as a gathering place. Each observation is information. Alexander's experiment asks what might happen if a university could answer such information with its next act of building."
     ],
-    "ending_form": "observation",
-    "ambience_direction": "quiet inhabited street",
-    "source_verification": "editorial source cross-check pending",
+    "ending_form": "question",
+    "ambience_direction": "quiet dawn city birds, fixed level",
+    "source_verification": "verified against Christopher Alexander CES archive and University of Oregon campus planning history",
     "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
+    "publication": "private; excluded from feed",
+    "description": "At the University of Oregon, Christopher Alexander proposed replacing the fixed master plan with a living process of participation, diagnosis, and piecemeal growth.",
+    "ending_label": "Here is a question to carry with you.",
+    "ending": "Which place you know is still being managed according to an old picture of how people ought to use it, rather than how they actually do?",
+    "tags": [
+      "participation",
+      "piecemeal growth",
+      "campus"
+    ],
+    "concept_note": "Grounded in The Oregon Experiment's six principles, especially participation, piecemeal growth, diagnosis, and coordination.",
+    "source_ledger": [
+      {
+        "work": "The Oregon Experiment",
+        "authors": "Christopher Alexander, Murray Silverstein, Shlomo Angel, Sara Ishikawa, and Denny Abrams",
+        "year": 1975,
+        "chapters": "Organic Order; Participation; Piecemeal Growth; Patterns; Diagnosis; Coordination",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book-overview/the-oregon-experiment/",
+          "https://christopher-alexander-ces-archive.org/project/master-plan-for-the-university-of-oregon-2/"
+        ],
+        "verified_claims": [
+          "Replaced the fixed-image campus master plan with an ongoing participatory process",
+          "Six principles included participation, diagnosis, piecemeal growth and coordination"
+        ]
+      }
+    ],
+    "ambience_key": "berlin-dawn",
+    "ambience_start": 0,
+    "ambience_rms_db": -45.5
   },
   {
     "number": 8,
     "status": "draft",
-    "title": "The plan that could be revised",
-    "theme": "participation",
-    "source_anchor": "The Oregon Experiment",
+    "title": "A window is not merely a hole",
+    "theme": "light",
+    "source_anchor": "A Pattern Language (1977), pattern 180 Window Place, pp. 833-836",
     "reflection": [
-      "A university campus is never finished in the way a diagram is finished. Students find shortcuts. A department grows while another shrinks. Trees mature, buildings age, and a path that seemed sensible on paper becomes inconvenient in rain. A master plan may preserve an image while losing contact with the place it claims to organize.",
-      "In The Oregon Experiment, Alexander and his collaborators argued for a different kind of order: growth through many smaller decisions, informed by the people who inhabit the campus. The challenge was not simply to let everyone vote on appearances. It was to create processes in which actual use could influence construction, repair, and the allocation of resources.",
-      "Participation has limits. People disagree, and those who can attend meetings do not necessarily represent those who cannot. A campus also needs long-term infrastructure, safety, and coordination. A living process must therefore make disagreement visible rather than pretending that spontaneous preferences automatically add up to a whole.",
-      "Think of a place managed by people who rarely use it. What observation would its users contribute that a distant planner might miss?"
+      "A window admits light, but its usefulness depends on what surrounds it. A pane placed high in a blank wall may brighten a room without making anywhere pleasant to sit. Another, close to a seat and a broad sill, becomes a small destination. A person can read there, watch the weather, or talk without leaving the room.",
+      "In A Pattern Language, Christopher Alexander and his collaborators gave this idea a name: Window Place. A window need not be an isolated opening cut into a wall. It can become a small place of its own, large enough for someone to settle, with a seat, a low sill, or a recess that holds conversation. The pattern is linked to other decisions about light, view, privacy, and the shape of a room. The whole arrangement matters, not merely the size of the glass.",
+      "An ordinary chair can make this lesson visible. Put it near a window, but leave it facing a blank wall, and the light may be present without being welcomed. Turn the chair toward the view and give the body a comfortable place to rest, and a small center begins to form. Window places do not require elaborate bay windows. They require that the architecture acknowledge what someone actually does beside the light.",
+      "Pay attention to one window today. Does the light reach a place where somebody can sit? Can the view be enjoyed without blocking passage through the room? Is there a ledge, a recess, or even a chair that has quietly turned an opening into a destination?"
     ],
-    "ending_form": "question",
-    "ambience_direction": "campus footsteps",
-    "source_verification": "editorial source cross-check pending",
+    "ending_form": "observation",
+    "ambience_direction": "distant park birds at constant very low level",
+    "source_verification": "verified against A Pattern Language, pattern 180",
     "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
+    "publication": "private; excluded from feed",
+    "description": "Christopher Alexander's Window Place: how a window becomes somewhere to be, rather than simply somewhere light enters.",
+    "ending_label": "Here is something to notice.",
+    "ending": "Find the window in a familiar room that deserves to become a place. What single adjustment would let someone linger there?",
+    "source_ledger": [
+      {
+        "work": "A Pattern Language",
+        "authors": "Christopher Alexander et al.",
+        "year": 1977,
+        "chapters": "Pattern 180: Window Place, pp. 833-836",
+        "urls": [
+          "https://alexander.wiki/patterns/window-place",
+          "https://patternlanguage.cc/Patterns/Window-Place-%28180%29"
+        ],
+        "verified_claims": [
+          "A window place includes an inhabitable setting near a window",
+          "Pattern 180 relates to light, low sills, built-in seating and surrounding room structure"
+        ]
+      }
+    ],
+    "tags": [
+      "window place",
+      "light",
+      "centers"
+    ],
+    "concept_note": "An interpretation of pattern 180, Window Place, and its links to related patterns.",
+    "ambience_key": "nashville-park-birds",
+    "ambience_start": 0,
+    "ambience_rms_db": -45.5
   },
   {
     "number": 9,
-    "status": "draft",
-    "title": "A window is not merely a hole",
-    "theme": "light",
-    "source_anchor": "A Pattern Language",
-    "reflection": [
-      "A window admits light, but its usefulness depends on what surrounds it. A pane placed high in a blank wall may brighten a room without making anywhere pleasant to sit. Another, close to a seat and a broad sill, becomes a small destination. A person can read there, watch the weather, or talk without leaving the room.",
-      "The pattern language treats windows in relation to rooms, views, and daily life, not as interchangeable products. The question is less how much glass a building contains than whether light and attention have somewhere to gather. A window may connect an interior to a garden while preserving privacy from a street. It can frame a tree, or make a corner legible at a certain hour.",
-      "Yet more glazing is not automatically better. In a hot climate, an exposed pane may make a room difficult to inhabit. In a cold one, glare and heat loss can undo the apparent generosity. The living arrangement emerges from a particular place, its weather, and its occupants.",
-      "Notice a window that people gravitate toward. Is it the view, the light, the seat, or the relationship among them that makes it work?"
-    ],
-    "ending_form": "observation",
-    "ambience_direction": "soft wind through leaves",
-    "source_verification": "editorial source cross-check pending",
-    "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
-  },
-  {
-    "number": 10,
     "status": "draft",
     "title": "What the crooked wall knows",
     "theme": "roughness",
@@ -72,7 +110,7 @@
     "publication": "private; excluded from feed"
   },
   {
-    "number": 11,
+    "number": 10,
     "status": "draft",
     "title": "How a place becomes more alive",
     "theme": "wholeness",
@@ -90,7 +128,7 @@
     "publication": "private; excluded from feed"
   },
   {
-    "number": 12,
+    "number": 11,
     "status": "draft",
     "title": "The garden that grows by correction",
     "theme": "repair",
@@ -108,7 +146,7 @@
     "publication": "private; excluded from feed"
   },
   {
-    "number": 13,
+    "number": 12,
     "status": "draft",
     "title": "The price of a perfect diagram",
     "theme": "systems",
@@ -126,7 +164,7 @@
     "publication": "private; excluded from feed"
   },
   {
-    "number": 14,
+    "number": 13,
     "status": "draft",
     "title": "A street is made between buildings",
     "theme": "public life",
@@ -144,7 +182,7 @@
     "publication": "private; excluded from feed"
   },
   {
-    "number": 15,
+    "number": 14,
     "status": "draft",
     "title": "A house made with its inhabitants",
     "theme": "construction",
@@ -162,7 +200,7 @@
     "publication": "private; excluded from feed"
   },
   {
-    "number": 16,
+    "number": 15,
     "status": "draft",
     "title": "What remains after the building is finished",
     "theme": "stewardship",
@@ -175,6 +213,24 @@
     ],
     "ending_form": "open ending",
     "ambience_direction": "light rain",
+    "source_verification": "editorial source cross-check pending",
+    "audio_status": "not synthesized",
+    "publication": "private; excluded from feed"
+  },
+  {
+    "number": 16,
+    "status": "draft",
+    "title": "When a doorway is a place",
+    "theme": "thresholds",
+    "source_anchor": "The Timeless Way of Building",
+    "reflection": [
+      "A doorway is often drawn as a line: inside on one side, outside on the other. But the best entrances are rarely only lines. They have depth. There is somewhere to stop, turn, look, wait for another person, or change pace before entering. A porch, a recessed step, a patch of shelter, even the widening of a path can give arrival a shape.",
+      "Consider the difference between entering a room directly from a crowded corridor and approaching it through a small intermediate place. In the second case, the body has time to orient itself. The threshold belongs to both sides without being identical to either. It may accommodate a greeting, a wet coat, a moment of uncertainty, or a conversation that should not yet move indoors.",
+      "Christopher Alexander's account of living patterns makes this more than an architectural nicety. An entrance can help several centers reinforce one another: the street, the doorway, the people meeting there, and the room beyond. But a deep threshold can also obstruct access if its steps, narrowings, or social rituals exclude someone. Depth is useful only when it makes passage more humane.",
+      "Look at one entrance you use frequently. Where does arrival actually begin? What happens there that the plan of the building does not acknowledge?"
+    ],
+    "ending_form": "observation",
+    "ambience_direction": "quiet inhabited street",
     "source_verification": "editorial source cross-check pending",
     "audio_status": "not synthesized",
     "publication": "private; excluded from feed"
