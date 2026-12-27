@@ -266,10 +266,10 @@
     "theme": "public life",
     "source_anchor": "A New Theory of Urban Design",
     "reflection": [
-      "A street is not simply a strip of pavement left after buildings are placed. Its character comes from the walls, doors, trees, corners, and activities that face it. A small change in one frontage can alter how the whole street feels and functions.",
-      "In A New Theory of Urban Design, Alexander and his collaborators explored how urban form might grow through a sequence of local acts. Each act would be judged by whether it improved the larger configuration. That is a demanding proposition: a new building cannot be evaluated only as an attractive object, because its edges become part of public life. Alexander's urban design experiment did not begin with a heroic plan of a completed city. His team and students worked through many separate design problems in a model of San Francisco, asking how each intervention could contribute to the larger urban fabric. Warehouses, streets, a public square and a fishing pier became successive opportunities to strengthen the whole. The important unit was not the isolated project but the relationship of each new project to its neighbors.",
-      "There is a tension here. The freedom of one property owner may damage a shared street, while rigid planning rules may suppress the local adjustment that would improve it. Neither total spontaneity nor total control guarantees a coherent place. The quality of the relationships has to remain visible in the decisions.",
-      "Walk a block and notice where the street seems to hold together. Which building edges contribute, and which behave as though the public space does not exist?"
+      "A street is not simply a strip of pavement left after buildings have been placed. Its character comes from the walls, doors, trees, steps, corners, and daily activities facing it. A doorway can give an otherwise blank frontage a place to stop. A building turning its back to the street can leave the same stretch curiously empty. The space between buildings is itself something built.",
+      "In A New Theory of Urban Design, Alexander and his collaborators asked whether a city could grow through a succession of acts, each one helping to shape a larger whole. Their 1987 book reports an experiment with graduate students, working through roughly ninety design problems in a model of a densely developed part of San Francisco. A public square, warehouses, hotels, and a fishing pier were not separate compositions. Each was another occasion to ask what the neighboring places needed.",
+      "To see what this changes, imagine placing a small building beside an existing square. Its entrance could face away from the square, leaving a long closed edge. Or the building could help form the square's boundary and give it a doorway, an overhang, and windows where people might pause. The building would serve its own purpose in either position. Only one arrangement would make the space beside it more complete. Alexander's experiment makes that relationship a central part of design, not an afterthought.",
+      "Walk an ordinary block and notice the moment a street begins to feel like a room outdoors. What do its buildings do together that none could accomplish alone?"
     ],
     "ending_form": "observation",
     "ambience_direction": "distant pedestrian street",
@@ -281,10 +281,13 @@
         "work": "A New Theory of Urban Design",
         "chapters": "Seven rules; incremental urban model",
         "urls": [
-          "https://christopher-alexander-ces-archive.org/book-overview/a-new-theory-of-urban-design/"
+          "https://christopher-alexander-ces-archive.org/book-overview/a-new-theory-of-urban-design/",
+          "https://www.patternlanguage.com/bookstore/new-theory-of-urban-design.html"
         ],
         "verified_claims": [
-          "The major attributed idea is supported by the cited Alexander project/book record."
+          "Seven-rule framework tested through roughly ninety design problems",
+          "Student model examined San Francisco warehouses, hotels, piers, and public square",
+          "The coherence of each act depended on its contribution to the growing urban whole"
         ]
       }
     ],
@@ -308,10 +311,10 @@
     "theme": "construction",
     "source_anchor": "The Production of Houses",
     "reflection": [
-      "A house can be delivered as a finished commodity, with its future occupants asked to adapt themselves to the result. Or its making can include the people who will live there, allowing their knowledge of daily routines to shape the work. The second possibility is harder to organize, but it changes what counts as expertise.",
-      "The Production of Houses describes an effort to reorganize building around participation and a more integrated construction process. Alexander's interest was not merely in collecting preferences before professionals began. It was in bringing design and making closer together, so that choices could be tested against emerging reality.",
-      "Participation can become theater if residents are offered only trivial decisions. It can also become exhausting if every detail demands consensus. A good process needs clear responsibilities, practical limits, and room for skilled builders to contribute knowledge that occupants do not yet possess. In northern Mexico in 1976, Alexander and his collaborators built a small group of houses with families taking part in the layout and construction of their homes. That detail matters. Each house differed because the lives inside it differed. The construction process needed to make room for those differences rather than treating a household as a customer choosing from a fixed catalogue of finished plans.",
-      "Consider a room that has been altered after years of use. Which changes would have been difficult for its original designer to anticipate?"
+      "Imagine being asked to choose a house from a finished catalogue. You may select a wall color or a kitchen fitting, but the shape of your day is supposed to fit the plan already drawn. Christopher Alexander proposed something more radical: people could help determine the form of the places they would inhabit, at the moment those places were actually being made.",
+      "In Mexicali, northern Mexico, his team worked with five families during the nineteen seventies to lay out and construct their houses. The families helped mark rooms and building outlines on the ground itself, before those arrangements were fixed as conventional drawings. Students and builders joined them. A person could stand where a doorway would be, see how one room met another, and discover whether a proposed arrangement answered the needs of the household.",
+      "The process reached into the work of construction. A shared builders' yard, purpose-made interlocking blocks, and lightweight vaulted roofs formed part of an effort to make the houses affordable without making them interchangeable. The five finished houses differed. Their differences were not decorative variations applied to a standardized product; they followed from the lives and decisions of the participating families. The Production of Houses turns this experience into a larger argument about who controls the production of our surroundings.",
+      "When a home is changed after years of occupation, it often reveals knowledge no distant designer possessed. Alexander wanted some of that knowledge to enter the work from the beginning, while the house was still taking form."
     ],
     "ending_form": "question",
     "ambience_direction": "distant hand tools",
@@ -323,10 +326,15 @@
         "work": "The Production of Houses",
         "chapters": "Mexicali housing project (1976); seven housing-production principles",
         "urls": [
-          "https://christopher-alexander-ces-archive.org/book/the-production-of-houses/"
+          "https://christopher-alexander-ces-archive.org/book-overview/the-production-of-houses/",
+          "https://christopher-alexander-ces-archive.org/project/low-cost-houses-for-mexicali/",
+          "https://christopher-alexander-ces-archive.org/drawing/low-cost-houses-for-mexicali-layout-of-the-individual-houses/"
         ],
         "verified_claims": [
-          "The major attributed idea is supported by the cited Alexander project/book record."
+          "Five Mexicali houses laid out and constructed with participating families and students",
+          "Layouts were staked out on the actual site before formal drawings",
+          "Builders' yard, specialized blocks and lightweight vaulted roofs helped make construction affordable",
+          "The Production of Houses develops seven general housing-production principles"
         ]
       }
     ],
@@ -350,10 +358,10 @@
     "theme": "stewardship",
     "source_anchor": "The Battle for the Life and Beauty of the Earth",
     "reflection": [
-      "A building's opening day makes an easy photograph. The years afterward are harder to picture. Paint wears, water finds weaknesses, neighbors change, and uses multiply. The building's quality is revealed not only by its initial form but by how it can be cared for.",
-      "In The Battle for the Life and Beauty of the Earth, Alexander and his collaborators describe the struggle to realize a different building process in an institutional setting. The story matters because good intentions do not float above contracts, budgets, professional habits, and organizational power. They have to survive contact with them. The story begins with the Eishin Campus in Japan, the largest project undertaken by Alexander's Center for Environmental Structure. In telling it, he makes institutions part of the subject. The experience of using a building depends not only on the shape of its windows and courtyards but on the agreements, priorities and responsibilities that make it possible to build and care for them. An architecture of life asks for a different organization of work as well as a different appearance.",
-      "A living place is not one that never changes. This is why the process of making and the process of care cannot be treated as separate concerns. Stewardship requires judgment about what to preserve, what to repair, and what has become an obstacle. It also requires someone with time, authority, and resources to do the work. Beauty without maintenance can become a burden passed to others.",
-      "Return to a building you admired when it was new. What has age disclosed about the quality of its original decisions?"
+      "A school campus may look complete in a photograph: buildings, roofs, paths, and courtyards, all calmly arranged. A photograph cannot show the decisions that made those relationships possible. Christopher Alexander came to believe that the way a place is produced is inseparable from the quality of the place itself. A living whole cannot simply be specified at a distance and delivered unchanged.",
+      "His book The Battle for the Life and Beauty of the Earth tells the story of Eishin, a school campus near Tokyo built in the nineteen eighties. It was the largest project undertaken by his Center for Environmental Structure: twenty-nine buildings developed across about twenty acres. The work involved students and faculty as well as the designers and builders. At that scale, attention to a single doorway or courtyard had to coexist with contracts, budgets, schedules, and decisions about who was permitted to change a plan.",
+      "Alexander distinguished two kinds of production system. One fixes the design early and treats building as the mechanical execution of instructions. The other allows an emerging place to be understood and adjusted through a sequence of careful acts. His concern was not simply which system made more attractive buildings. It was which relationships of responsibility, skill, and authority made a genuinely coherent environment possible.",
+      "Think of a building you know well. Its visible form embodies a thousand decisions you never saw: where work could pause for reconsideration, who had a voice, and which details were allowed to become more exact as they were built. In Alexander's account, those invisible decisions are part of the architecture."
     ],
     "ending_form": "open ending",
     "ambience_direction": "light rain",
@@ -365,10 +373,13 @@
         "work": "The Battle for the Life and Beauty of the Earth",
         "chapters": "Eishin Campus project and competing production systems",
         "urls": [
-          "https://christopher-alexander-ces-archive.org/book/the-battle-for-the-life-and-beauty-of-the-earth-a-struggle-between-two-world-systems/"
+          "https://christopher-alexander-ces-archive.org/book-overview/the-battle-for-the-life-and-beauty-of-the-earth-a-struggle-between-two-world-systems/",
+          "https://bcnm.berkeley.edu/events/13/art-tech-culture/1338/the-battle-for-the-life-and-beauty-of-the-earth"
         ],
         "verified_claims": [
-          "The major attributed idea is supported by the cited Alexander project/book record."
+          "Eishin campus near Tokyo was Center for Environmental Structure's largest realized project",
+          "Twenty-nine buildings on roughly twenty acres",
+          "Alexander distinguishes two building production systems and reports student/faculty involvement"
         ]
       }
     ],
