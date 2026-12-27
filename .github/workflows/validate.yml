@@ -26,3 +26,5 @@ jobs:
         run: python3 scripts/build.py --check
       - name: Validate unpublished pilots and pronunciation safety
         run: python3 scripts/test_pilots.py
+      - name: Validate release gating
+        run: python3 scripts/test_release.py
