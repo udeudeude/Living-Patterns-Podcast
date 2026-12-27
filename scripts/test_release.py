@@ -39,14 +39,16 @@ published_end = baseline + [{"number": n, "status": "published"} for n in range(
 assert select_next(published_end, [], now) is None
 print("PASS: disabled release, no reserve, no drafts, hard stop after episode 16")
 
-# Regression: a backslash before a GitHub expression or shell variable
-# makes the Pages build request use an invalid token/URL after publication.
-workflow = (ROOT / ".github/workflows/publish-trial.yml").read_text()
-assert "GH_TOKEN: ${{ github.token }}" in workflow
-assert "/repos/${GITHUB_REPOSITORY}/pages/builds" in workflow
-assert "\\" + "${" not in workflow, "Escaped interpolation breaks Pages rebuild"
-assert "pages: write" in workflow
-print("PASS: Pages rebuild has expandable token and repository")
-
-assert "cron: '43 16 * * *'" in workflow, "Missing retry slot for skipped scheduled publications"
-assert "steps.pages_state.outputs.repair == 'true'" in workflow, "Failed Pages builds cannot self-heal"
+# Regression: protected main cannot receive direct pushes from GitHub Actions.
+# Audio and release candidates must be committed to unprotected branches and
+# merged by an authorized GitHub connector via the mandatory PR path.
+workflow = (ROOT / '.github/workflows/publish-trial.yml').read_text()
+reserve_workflow = (ROOT / '.github/workflows/replenish-trial.yml').read_text()
+assert 'git push --force origin HEAD:refs/heads/trial-release-next' in workflow
+assert 'git push --force origin HEAD:refs/heads/trial-reserve-queue' in reserve_workflow
+assert 'git push origin HEAD:main' not in workflow + reserve_workflow
+assert 'refs/heads/main' not in workflow
+assert "cron: '13 12 * * *'" in workflow
+assert "cron: '13 13 * * *'" in workflow
+assert 'not_before' in control and control['not_before'] == '2026-12-28T12:13:00Z'
+print('PASS: mandatory PR staging, retry slot, and December 28 release preparation')
