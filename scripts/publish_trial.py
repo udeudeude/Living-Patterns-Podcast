@@ -55,6 +55,6 @@ def main():
     subprocess.run(["python3","scripts/build.py"],cwd=ROOT,check=True)
     subprocess.run(["python3","scripts/build.py","--check"],cwd=ROOT,check=True)
     print("PUBLISHED LOCALLY",selected["number"],selected["title"],selected["published_at"])
-    # GitHub commit/push and live availability verification happen in workflow.
+    # The workflow stages a protected-main PR candidate; the connected automation merges it after checks.
 if __name__=="__main__":
     main()
