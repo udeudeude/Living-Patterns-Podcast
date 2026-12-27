@@ -1,0 +1,217 @@
+{
+  "number": 10,
+  "audio_file": "2026-12-31-10-living-centers-spacious-v4.mp3",
+  "audio_sha256": "bff749f4896f687864d2aad89e1f7a983a0895b398260db643446e0e25250582",
+  "narration_sha256": "4887f41f7232184185c1ca2a493b1be2fe73bec7077123a27c0d129962c4dcc4",
+  "duration_seconds": 214.25,
+  "voice": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "sections": [
+    {
+      "kind": "title",
+      "start_seconds": 0.6,
+      "duration_seconds": 3.925,
+      "following_pause_seconds": 2.8,
+      "chunks": 1,
+      "text_sha256": "6a222e35fbb20b3f0441947b5336d6b9c695f19a3e778b00c2740ec970c1b3d9"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 7.325,
+      "duration_seconds": 9.6,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "75e156a16379fedbd6e373eb933ac25fd9649713dcad9d732106608a89fc6a30"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 17.975,
+      "duration_seconds": 8.35,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "c091603b0157e2a070fde9735322b7f99ba198312d15cc785983bbef3fcdcc97"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 27.575,
+      "duration_seconds": 8.125,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "94cbff0e1c7edd7f80a3e06e4b72fa1483872dd70867533854e60b0487132803"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 36.7,
+      "duration_seconds": 5.9,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "eb0d103150774c811e09bf2ef763d14c20aaa500edfe0b44c1d3ea4f8aa4449b"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 46.4,
+      "duration_seconds": 8.25,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "8e17331d8a036a2f15e63c7329c71d67faf29678f071e7ddfda979d19b446a06"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 55.9,
+      "duration_seconds": 11.825,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "4392fb6381b335e21e8d60caa53ef3a30170ef5df47deb589fb515868a07a14b"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 68.725,
+      "duration_seconds": 6.025,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "8deccab364375686b5ae5ca8de527b8c1aa1b8b73d42a6123d4a41e1b0a38eff"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 76.15,
+      "duration_seconds": 5.95,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "cbbec941df3d87a7c9ca3f85361e1eaf9a8b965caa7bda1cd93f6d1884bd6e86"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 85.9,
+      "duration_seconds": 4.875,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "16401419d37f600f19eec59b2f7b71203d4dc5f4ab5790b103d317ae5d1f5449"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 91.775,
+      "duration_seconds": 4.825,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "67ae91f58d78c08a105531aab6e62d3e333c82966307fed1f6a6f71626e29597"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 98.0,
+      "duration_seconds": 8.85,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "d90752ede5802696fb11a617e8bce79103d4eda734f414981bc50730d5ada4d3"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 108.0,
+      "duration_seconds": 12.075,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "638d83069e636d00174d6d28141078f6805e80c7c0321f17ca173f401c603002"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 121.125,
+      "duration_seconds": 8.35,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "02e2cd53cec303278bbf41f9b581fa04c2a0952daf4588a89649230fb2d1a7a2"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 130.725,
+      "duration_seconds": 10.425,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "c8dadc975324154b24718728f0a9e1e66bbb57f3b9c738acfb47d022127cea95"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 142.15,
+      "duration_seconds": 5.175,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "ec7c4f25188d454206fbd976312eb88817366898d9f27c513154a5105e32ec5c"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 148.725,
+      "duration_seconds": 13.65,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "0216ae447840a40a70027ea7cbf1bb7804af9f293eb2e3b65d5b0947f13866f8"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 166.175,
+      "duration_seconds": 12.5,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "f278496be784467b9328ffbd2e63c6de7dde751aeee466f7a2fcb4b6046fa92c"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 180.075,
+      "duration_seconds": 10.25,
+      "following_pause_seconds": 5.1,
+      "chunks": 1,
+      "text_sha256": "755b6488e4d102582de47228ea07be25e66fe17fb5fcae6aee3284f1768b7730"
+    },
+    {
+      "kind": "transition",
+      "start_seconds": 195.425,
+      "duration_seconds": 3.725,
+      "following_pause_seconds": 2.25,
+      "chunks": 1,
+      "text_sha256": "2e49ec80407b969d85bf8bf4dbc841f2776aae02d3f76e28aec58ebcfc42199b"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 201.4,
+      "duration_seconds": 8.35,
+      "following_pause_seconds": 4.5,
+      "chunks": 1,
+      "text_sha256": "154bd50ac2f054256ca3fe1273565179803b7c405b3c53359f90fa0dbf0e90ab"
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/807/807419_1050391-hq.mp3",
+    "sha256": "4ec62de87347a078044cab16f6102fd6e841c6a57c6aa0d1e6dcb24db724a942",
+    "seconds": 189.903,
+    "source_rms": 0.02705147814818162,
+    "looped": true,
+    "source_start_seconds": 0
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -57.5,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 0.04994399,
+    "background_mixed_rms_dbfs": -57.53,
+    "narration_peak": 0.418,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 298,
+    "script_word_count": 298,
+    "token_similarity": 0.9866,
+    "transcription_sha256": "cea954b3572c6ef37e1100394de6a390ab36ca2dea69a15da38c019b5fb972aa",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "source_ledger": [
+    {
+      "work": "The Nature of Order, Book One: The Phenomenon of Life",
+      "chapters": "Living structure; centers; wholeness",
+      "urls": [
+        "https://christopher-alexander-ces-archive.org/book/the-nature-of-order-an-essay-on-the-art-of-building-and-the-nature-of-the-universe-book-one-the-phenomenon-of-life/"
+      ],
+      "verified_claims": [
+        "The major attributed idea is supported by the cited Alexander project/book record."
+      ]
+    }
+  ],
+  "status": "machine-verified; listening judgement not certified"
+}

@@ -1,0 +1,241 @@
+{
+  "number": 9,
+  "audio_file": "2026-12-30-09-roughness-spacious-v4.mp3",
+  "audio_sha256": "cf46fe4be1ebb3dddfedc08df907ffbc511e921b9bbfdcb69e71682e72a0ba99",
+  "narration_sha256": "f370976f557d5b05513215253ebc36dfd590a0a007739f8c42aa3196c7eb69ad",
+  "duration_seconds": 216.25,
+  "voice": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "sections": [
+    {
+      "kind": "title",
+      "start_seconds": 0.6,
+      "duration_seconds": 3.775,
+      "following_pause_seconds": 2.8,
+      "chunks": 1,
+      "text_sha256": "1074ab5381766d0b6f403004f17201f64bd7f874a42d80b7afe92dc364dfe245"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 7.175,
+      "duration_seconds": 4.85,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "fb19c818d63555dc9419cde76f84216272736dcf9908abe6eabf2501c57aafd4"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 13.075,
+      "duration_seconds": 7.55,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "b6f91b432844624a49e288a0cf78f29eb4f567d2ce7b9c9de3cd2a6a27635962"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 21.875,
+      "duration_seconds": 5.225,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "cdf9ddec403ae1dee30d15583a5f38f10aef9e72b94327c5cecb9d1790e2054f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 28.1,
+      "duration_seconds": 10.425,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "86b467328b1b03504141cd7f0c0d36f58db14162d59190f35cc82c9ea2e11c78"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 42.325,
+      "duration_seconds": 8.35,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "20ae1ec5a427bdbabbc790ac127ab1a25ddc2dea6114d19eb36c8718b58cfd6a"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 51.925,
+      "duration_seconds": 4.475,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "5175b64a36a0e89cbf1c6522ba2ebc865971de7d3c96d62563d8ab38470fee93"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 57.4,
+      "duration_seconds": 6.4,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "d45ef3238ee5f857cb25b130f2f6c38488b0e75beeec056e61a6698282e7830e"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 65.2,
+      "duration_seconds": 9.4,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "034b7564ffa2f7c536d9e264e80361088e186577afcc0f0b92cf406d31868515"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 75.75,
+      "duration_seconds": 7.575,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "f4f495ec851ffc9cdd54bc89810b2119979e4be4e96a8333485314252638dde6"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 84.375,
+      "duration_seconds": 9.475,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "3e3eba51e995729690e1c73f4c9fa7744dc75f6d71564846f5a16d7b6dc2c434"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 95.1,
+      "duration_seconds": 9.7,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "65ac567313098ab4b54d86ac67a3ee5ccd8c9ae244062e595884d62c3fa1dc6d"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 105.8,
+      "duration_seconds": 6.3,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "29385bbbdcabbd854e37485484c037cbb6a338e6c2d7cd000874ad8d512d3bb6"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 113.5,
+      "duration_seconds": 5.4,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "50136797337031c35d9171b4a88c0752b15764c4569fd51f09d68a4885968f04"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 120.05,
+      "duration_seconds": 8.9,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "61f516258c30a700fb28695f05a7461e084b3a545ad353bfb1ef49a9cb19e9e4"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 132.75,
+      "duration_seconds": 5.375,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "b988cf576979406b8588a1f1be226f944a74e6bb1f25cc0eff6d563604d36a1b"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 139.125,
+      "duration_seconds": 9.35,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "ba745091937abf7ba50369b8b72ffdd988f826038aee5f3695e01cf3e3c2fd59"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 149.875,
+      "duration_seconds": 7.25,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "25852bd190fe9278aec6c753102377e72eeb661c094f610d79119b33b824a580"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 158.275,
+      "duration_seconds": 10.425,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "f62204012c3ba8e00b7992c028143b4a86be7b4ed3f4d98702f8e81956a69951"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 172.5,
+      "duration_seconds": 4.9,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "7f265afaa7492c92a8ac5e6f95e0e83e828cbc89aa3dd5d3717fa7e2f5a794cb"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 178.8,
+      "duration_seconds": 8.75,
+      "following_pause_seconds": 5.1,
+      "chunks": 1,
+      "text_sha256": "9a2167150e33149aa3f7454fcb8078e3f164d220664a8a6bb99c2394c0ab3600"
+    },
+    {
+      "kind": "transition",
+      "start_seconds": 192.65,
+      "duration_seconds": 3.725,
+      "following_pause_seconds": 2.25,
+      "chunks": 1,
+      "text_sha256": "2e49ec80407b969d85bf8bf4dbc841f2776aae02d3f76e28aec58ebcfc42199b"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 198.625,
+      "duration_seconds": 5.175,
+      "following_pause_seconds": 1.1,
+      "chunks": 1,
+      "text_sha256": "5a6e88874805ae4ff6ae1e63f4266502cd20029874be5b4661b83edbe96b1971"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 204.9,
+      "duration_seconds": 6.85,
+      "following_pause_seconds": 4.5,
+      "chunks": 1,
+      "text_sha256": "0352bbe0f7265ce2e052a628a334aaae260b5aceb94fa8559996abba235ad8ac"
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/444/444920_8439257-hq.mp3",
+    "sha256": "75c29c436bb6ae70ca324602e7747a7cbcebf18b6a088ed93c331ce890c1c28b",
+    "seconds": 71.239,
+    "source_rms": 0.00820003169610667,
+    "looped": true,
+    "source_start_seconds": 0
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -57.5,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 0.16180384,
+    "background_mixed_rms_dbfs": -57.6,
+    "narration_peak": 0.468,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 264,
+    "script_word_count": 266,
+    "token_similarity": 0.9925,
+    "transcription_sha256": "58dad58a52c7a71bec90f64385b792433a950f0eb68da84dedced3900b09390d",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "source_ledger": [
+    {
+      "work": "The Nature of Order, Book One: The Phenomenon of Life",
+      "chapters": "Fifteen structural properties: roughness",
+      "urls": [
+        "https://christopher-alexander-ces-archive.org/book/the-nature-of-order-an-essay-on-the-art-of-building-and-the-nature-of-the-universe-book-one-the-phenomenon-of-life/"
+      ],
+      "verified_claims": [
+        "The major attributed idea is supported by the cited Alexander project/book record."
+      ]
+    }
+  ],
+  "status": "machine-verified; listening judgement not certified"
+}
