@@ -96,54 +96,126 @@
     "status": "draft",
     "title": "What the crooked wall knows",
     "theme": "roughness",
-    "source_anchor": "The Nature of Order, Book One",
+    "source_anchor": "The Nature of Order, Book One: The Phenomenon of Life",
     "reflection": [
       "A wall built by hand may wander slightly. The bricks do not form a perfect mathematical grid, and the mortar joints vary. From a distance, the wall still reads as one thing. Up close, its irregularities may reveal adjustments to stones, soil, corners, and the person making it.",
-      "Alexander names roughness among the properties that can contribute to living structure. This is not permission for careless work. A badly fitted door is not improved by calling it organic. Roughness becomes valuable when a form remains coherent while responding to local conditions. The deviations have a reason, even if nobody planned each one in advance.",
+      "Alexander names roughness among the properties that can contribute to living structure. This is not permission for careless work. A badly fitted door is not improved by calling it organic. Roughness becomes valuable when a form remains coherent while responding to local conditions. The deviations have a reason, even if nobody planned each one in advance. Alexander's term roughness names a quality within coherent forms, not the absence of skill. In the first book of The Nature of Order, he places it among fifteen ways centers support one another. Picture a stone path turning around the roots of a mature tree. The variation is evidence of fit, not failure. What looks imperfect in isolation may be precisely what allows the larger arrangement to work.",
       "Industrial regularity has its own virtues. Standard dimensions can make repairs cheaper, construction safer, and spaces more accessible. The interesting question is not whether precision is the enemy of life. It is where precision supports a larger whole and where enforcing uniformity erases necessary differences.",
       "Find an irregularity in something well made. Can you tell whether it is evidence of adaptation, accumulated wear, or simply a defect?"
     ],
     "ending_form": "experiment",
     "ambience_direction": "workshop room tone",
-    "source_verification": "editorial source cross-check pending",
+    "source_verification": "verified against Christopher Alexander CES archive or full pattern text",
     "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
+    "publication": "private; excluded from feed",
+    "source_ledger": [
+      {
+        "work": "The Nature of Order, Book One: The Phenomenon of Life",
+        "chapters": "Fifteen structural properties: roughness",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book/the-nature-of-order-an-essay-on-the-art-of-building-and-the-nature-of-the-universe-book-one-the-phenomenon-of-life/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "description": "Why Christopher Alexander counted roughness among the properties of living structure.",
+    "ending_label": "Here is something to notice.",
+    "ending": "Notice a carefully made irregular object. Is its irregularity a response to something real in its surroundings?",
+    "tags": [
+      "roughness",
+      "wholeness",
+      "craft"
+    ],
+    "concept_note": "Roughness, one of Alexander's fifteen properties, can express local adaptation within coherent structure.",
+    "ambience_key": "fireplace",
+    "ambience_start": 0,
+    "ambience_rms_db": -45.5
   },
   {
     "number": 10,
     "status": "draft",
     "title": "How a place becomes more alive",
     "theme": "wholeness",
-    "source_anchor": "The Nature of Order, Book One",
+    "source_anchor": "The Nature of Order, Book One: The Phenomenon of Life",
     "reflection": [
       "A courtyard can feel gathered and complete, while another with nearly the same dimensions feels scattered. Alexander asked us to attend to this difference before reaching for a style or a rule. The experience of life in a place, he argued, is not merely an ornamental preference. It may reveal relationships among the parts of its structure.",
       "In the first volume of The Nature of Order, he describes centers that support one another. A doorway, a patch of light, the shape of a bench, and the space they surround may each become more distinct because the others are present. The larger whole is not assembled from independent objects. It grows through relationships that make those objects belong.",
-      "This way of seeing asks for patient comparison. Look at two arrangements of the same furniture. Notice where attention rests, how movement flows, and whether a corner invites someone to stay. Rather than deciding immediately which style is fashionable, ask what each arrangement allows to happen and which centers are strengthened.",
+      "This way of seeing asks for patient comparison. Look at two arrangements of the same furniture. Notice where attention rests, how movement flows, and whether a corner invites someone to stay. Rather than deciding immediately which style is fashionable, ask what each arrangement allows to happen and which centers are strengthened. A center is not necessarily a circle, or even something with a clearly marked edge. It may be the place where two paths meet, a shaded sitting area, or the arrangement of objects beside a doorway. Its strength depends on the other centers around it. This is why moving a single chair can sometimes change an entire room, while buying an expensive new piece of furniture changes almost nothing.",
       "Alexander's proposal is demanding precisely because it asks us to take the felt life of ordinary surroundings seriously. The work begins with close attention, then continues through changes that preserve what is already coherent."
     ],
     "ending_form": "observation",
     "ambience_direction": "no ambience",
-    "source_verification": "editorial source cross-check pending",
+    "source_verification": "verified against Christopher Alexander CES archive or full pattern text",
     "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
+    "publication": "private; excluded from feed",
+    "source_ledger": [
+      {
+        "work": "The Nature of Order, Book One: The Phenomenon of Life",
+        "chapters": "Living structure; centers; wholeness",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book/the-nature-of-order-an-essay-on-the-art-of-building-and-the-nature-of-the-universe-book-one-the-phenomenon-of-life/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "description": "A courtyard reveals Alexander's central claim: the life of a place arises from the relationships among its centers.",
+    "ending_label": "Here is something to notice.",
+    "ending": "Look for one center in a familiar place that seems to strengthen several others at once.",
+    "tags": [
+      "centers",
+      "wholeness",
+      "structure"
+    ],
+    "concept_note": "Based on The Phenomenon of Life's account of living structure and reinforcing centers.",
+    "ambience_key": "light-rain-robin-children",
+    "ambience_start": 0,
+    "ambience_rms_db": -45.5
   },
   {
     "number": 11,
     "status": "draft",
     "title": "The garden that grows by correction",
     "theme": "repair",
-    "source_anchor": "The Nature of Order, Book Two",
+    "source_anchor": "The Nature of Order, Book Two: The Process of Creating Life",
     "reflection": [
       "A gardener rarely transforms a mature garden in one stroke. A plant casts more shade than expected. Water collects where the drawing showed dry ground. A path appears because feet repeatedly choose it. Each observation offers a chance to change something small without destroying everything that already works.",
-      "In the second volume of The Nature of Order, Alexander describes a process of unfolding: transformations that preserve and strengthen the wholeness already present. The sequence matters. A change that would be sensible at the end may be premature at the beginning, before the place has revealed what it needs.",
+      "In the second volume of The Nature of Order, Alexander describes a process of unfolding: transformations that preserve and strengthen the wholeness already present. The sequence matters. A change that would be sensible at the end may be premature at the beginning, before the place has revealed what it needs. A garden is an unusually clear teacher of sequence. The gardener first sees what is there. A hedge may create a pocket of shelter; a neglected corner may already be a good place for a bench. The next change makes those existing strengths more distinct. Only after living with that change does the next possibility become apparent. The garden does not obey a final image imposed before the first seed was planted.",
       "This is not a romantic argument for improvisation without knowledge. A diseased tree may require urgent removal. Drainage can demand engineering. But even decisive interventions can be guided by attention to relationships, rather than a fixed picture of how the garden ought to look.",
       "Visit a planted place you know across seasons. What has it taught its caretakers that could not have been known from the first drawing?"
     ],
     "ending_form": "small practice",
     "ambience_direction": "garden birds",
-    "source_verification": "editorial source cross-check pending",
+    "source_verification": "verified against Christopher Alexander CES archive or full pattern text",
     "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
+    "publication": "private; excluded from feed",
+    "source_ledger": [
+      {
+        "work": "The Nature of Order, Book Two: The Process of Creating Life",
+        "chapters": "Structure-preserving transformations; unfolding",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book/the-nature-of-order-an-essay-on-the-art-of-building-and-the-nature-of-the-universe-book-two-the-process-of-creating-life/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "description": "In The Process of Creating Life, Alexander proposes growth through transformations that strengthen existing wholeness.",
+    "ending_label": "Here is a small practice to try.",
+    "ending": "Choose one place that has changed over several seasons. What could its caretakers have learned only by seeing it grow?",
+    "tags": [
+      "unfolding",
+      "garden",
+      "repair"
+    ],
+    "concept_note": "Interprets Book Two's process of structure-preserving transformations.",
+    "ambience_key": "french-park-birds",
+    "ambience_start": 0,
+    "ambience_rms_db": -45.5
   },
   {
     "number": 12,
@@ -154,14 +226,38 @@
     "reflection": [
       "A diagram makes complexity manageable by selecting what matters. It can reveal a pattern of circulation, the distribution of light, or the relationship between activities. But the selection is also a loss. The drawing becomes dangerous when its maker forgets what was omitted.",
       "In Notes on the Synthesis of Form, the young Alexander investigated design problems as interacting requirements. A solution could fail not because one component was poorly made, but because changes in one part produced trouble elsewhere. This analytical ambition differs in tone from his later writing about wholeness, yet the continuity is striking: a design must answer to relationships rather than isolated objects.",
-      "The difficulty is that requirements are not all commensurable. An inexpensive plan may be hard to maintain. An efficient corridor may make encounters unpleasant. A numerical score can help us compare alternatives, but it cannot decide what deserves to count.",
+      "The difficulty is that requirements are not all commensurable. An inexpensive plan may be hard to maintain. An efficient corridor may make encounters unpleasant. A numerical score can help us compare alternatives, but it cannot decide what deserves to count. Alexander was concerned with what he called misfit: the many ways a form can fail to answer its situation. An umbrella that keeps the rain off but prevents two people passing on a narrow walkway is not a complete answer. A building that is efficient to draw but awkward to use has the same problem at a larger scale. The task is not simply to solve each requirement separately, but to notice which requirements change when another one is met.",
       "Take a familiar design decision and list the requirements it satisfies. Then look for the person, season, or form of use that never entered the diagram."
     ],
     "ending_form": "experiment",
     "ambience_direction": "quiet interior",
-    "source_verification": "editorial source cross-check pending",
+    "source_verification": "verified against Christopher Alexander CES archive or full pattern text",
     "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
+    "publication": "private; excluded from feed",
+    "source_ledger": [
+      {
+        "work": "Notes on the Synthesis of Form",
+        "chapters": "Fit between form and context; selfconscious and unselfconscious processes",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book/notes-on-the-synthesis-of-form/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "description": "The young Alexander asked how form could answer many interconnected requirements without losing contact with lived reality.",
+    "ending_label": "Here is a small experiment.",
+    "ending": "Study a solution you admire. Which demands did it resolve together, and which did it leave outside the drawing?",
+    "tags": [
+      "form and context",
+      "design method",
+      "fit"
+    ],
+    "concept_note": "Based on the argument of Notes on the Synthesis of Form (1964).",
+    "ambience_key": "berlin-cafe",
+    "ambience_start": 24,
+    "ambience_rms_db": -45.5
   },
   {
     "number": 13,
@@ -171,15 +267,39 @@
     "source_anchor": "A New Theory of Urban Design",
     "reflection": [
       "A street is not simply a strip of pavement left after buildings are placed. Its character comes from the walls, doors, trees, corners, and activities that face it. A small change in one frontage can alter how the whole street feels and functions.",
-      "In A New Theory of Urban Design, Alexander and his collaborators explored how urban form might grow through a sequence of local acts. Each act would be judged by whether it improved the larger configuration. That is a demanding proposition: a new building cannot be evaluated only as an attractive object, because its edges become part of public life.",
+      "In A New Theory of Urban Design, Alexander and his collaborators explored how urban form might grow through a sequence of local acts. Each act would be judged by whether it improved the larger configuration. That is a demanding proposition: a new building cannot be evaluated only as an attractive object, because its edges become part of public life. Alexander's urban design experiment did not begin with a heroic plan of a completed city. His team and students worked through many separate design problems in a model of San Francisco, asking how each intervention could contribute to the larger urban fabric. Warehouses, streets, a public square and a fishing pier became successive opportunities to strengthen the whole. The important unit was not the isolated project but the relationship of each new project to its neighbors.",
       "There is a tension here. The freedom of one property owner may damage a shared street, while rigid planning rules may suppress the local adjustment that would improve it. Neither total spontaneity nor total control guarantees a coherent place. The quality of the relationships has to remain visible in the decisions.",
       "Walk a block and notice where the street seems to hold together. Which building edges contribute, and which behave as though the public space does not exist?"
     ],
     "ending_form": "observation",
     "ambience_direction": "distant pedestrian street",
-    "source_verification": "editorial source cross-check pending",
+    "source_verification": "verified against Christopher Alexander CES archive or full pattern text",
     "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
+    "publication": "private; excluded from feed",
+    "source_ledger": [
+      {
+        "work": "A New Theory of Urban Design",
+        "chapters": "Seven rules; incremental urban model",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book-overview/a-new-theory-of-urban-design/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "description": "Alexander's urban design experiment asked how ordinary building decisions could make a coherent city.",
+    "ending_label": "Here is something to notice.",
+    "ending": "Walk one street slowly. Which building most clearly helps form the public space outside it?",
+    "tags": [
+      "urban design",
+      "public life",
+      "wholeness"
+    ],
+    "concept_note": "Interprets the incremental city-building simulation of A New Theory of Urban Design.",
+    "ambience_key": "station-hall",
+    "ambience_start": 0,
+    "ambience_rms_db": -45.5
   },
   {
     "number": 14,
@@ -190,14 +310,38 @@
     "reflection": [
       "A house can be delivered as a finished commodity, with its future occupants asked to adapt themselves to the result. Or its making can include the people who will live there, allowing their knowledge of daily routines to shape the work. The second possibility is harder to organize, but it changes what counts as expertise.",
       "The Production of Houses describes an effort to reorganize building around participation and a more integrated construction process. Alexander's interest was not merely in collecting preferences before professionals began. It was in bringing design and making closer together, so that choices could be tested against emerging reality.",
-      "Participation can become theater if residents are offered only trivial decisions. It can also become exhausting if every detail demands consensus. A good process needs clear responsibilities, practical limits, and room for skilled builders to contribute knowledge that occupants do not yet possess.",
+      "Participation can become theater if residents are offered only trivial decisions. It can also become exhausting if every detail demands consensus. A good process needs clear responsibilities, practical limits, and room for skilled builders to contribute knowledge that occupants do not yet possess. In northern Mexico in 1976, Alexander and his collaborators built a small group of houses with families taking part in the layout and construction of their homes. That detail matters. Each house differed because the lives inside it differed. The construction process needed to make room for those differences rather than treating a household as a customer choosing from a fixed catalogue of finished plans.",
       "Consider a room that has been altered after years of use. Which changes would have been difficult for its original designer to anticipate?"
     ],
     "ending_form": "question",
     "ambience_direction": "distant hand tools",
-    "source_verification": "editorial source cross-check pending",
+    "source_verification": "verified against Christopher Alexander CES archive or full pattern text",
     "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
+    "publication": "private; excluded from feed",
+    "source_ledger": [
+      {
+        "work": "The Production of Houses",
+        "chapters": "Mexicali housing project (1976); seven housing-production principles",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book/the-production-of-houses/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "description": "In Mexico, Alexander and collaborators developed houses with the families who would inhabit them.",
+    "ending_label": "Here is a question to carry with you.",
+    "ending": "Consider the most useful change made to a home after people moved in. What knowledge did living there reveal?",
+    "tags": [
+      "housing",
+      "participation",
+      "construction"
+    ],
+    "concept_note": "Grounded in The Production of Houses' account of family-participatory housing in northern Mexico.",
+    "ambience_key": "distant-playground",
+    "ambience_start": 0,
+    "ambience_rms_db": -45.5
   },
   {
     "number": 15,
@@ -207,32 +351,80 @@
     "source_anchor": "The Battle for the Life and Beauty of the Earth",
     "reflection": [
       "A building's opening day makes an easy photograph. The years afterward are harder to picture. Paint wears, water finds weaknesses, neighbors change, and uses multiply. The building's quality is revealed not only by its initial form but by how it can be cared for.",
-      "In The Battle for the Life and Beauty of the Earth, Alexander and his collaborators describe the struggle to realize a different building process in an institutional setting. The story matters because good intentions do not float above contracts, budgets, professional habits, and organizational power. They have to survive contact with them.",
-      "A living place is not one that never changes. Nor is every alteration an improvement. Stewardship requires judgment about what to preserve, what to repair, and what has become an obstacle. It also requires someone with time, authority, and resources to do the work. Beauty without maintenance can become a burden passed to others.",
+      "In The Battle for the Life and Beauty of the Earth, Alexander and his collaborators describe the struggle to realize a different building process in an institutional setting. The story matters because good intentions do not float above contracts, budgets, professional habits, and organizational power. They have to survive contact with them. The story begins with the Eishin Campus in Japan, the largest project undertaken by Alexander's Center for Environmental Structure. In telling it, he makes institutions part of the subject. The experience of using a building depends not only on the shape of its windows and courtyards but on the agreements, priorities and responsibilities that make it possible to build and care for them. An architecture of life asks for a different organization of work as well as a different appearance.",
+      "A living place is not one that never changes. This is why the process of making and the process of care cannot be treated as separate concerns. Stewardship requires judgment about what to preserve, what to repair, and what has become an obstacle. It also requires someone with time, authority, and resources to do the work. Beauty without maintenance can become a burden passed to others.",
       "Return to a building you admired when it was new. What has age disclosed about the quality of its original decisions?"
     ],
     "ending_form": "open ending",
     "ambience_direction": "light rain",
-    "source_verification": "editorial source cross-check pending",
+    "source_verification": "verified against Christopher Alexander CES archive or full pattern text",
     "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
+    "publication": "private; excluded from feed",
+    "source_ledger": [
+      {
+        "work": "The Battle for the Life and Beauty of the Earth",
+        "chapters": "Eishin Campus project and competing production systems",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book/the-battle-for-the-life-and-beauty-of-the-earth-a-struggle-between-two-world-systems/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "description": "Alexander's account of Japan's Eishin Campus asks what kinds of institutions can create and sustain living buildings.",
+    "ending_label": "Carry this thought with you.",
+    "ending": "A building is the visible residue of many invisible decisions. Which of them will still matter a decade after its opening?",
+    "tags": [
+      "Eishin",
+      "institutions",
+      "building process"
+    ],
+    "concept_note": "Based on Alexander's account of the Eishin Campus and opposing production systems.",
+    "ambience_key": "no ambience",
+    "ambience_start": 0,
+    "ambience_rms_db": 0
   },
   {
     "number": 16,
     "status": "draft",
-    "title": "When a doorway is a place",
+    "title": "Waiting is a kind of room",
     "theme": "thresholds",
-    "source_anchor": "The Timeless Way of Building",
+    "source_anchor": "A Pattern Language, pattern 150",
     "reflection": [
-      "A doorway is often drawn as a line: inside on one side, outside on the other. But the best entrances are rarely only lines. They have depth. There is somewhere to stop, turn, look, wait for another person, or change pace before entering. A porch, a recessed step, a patch of shelter, even the widening of a path can give arrival a shape.",
-      "Consider the difference between entering a room directly from a crowded corridor and approaching it through a small intermediate place. In the second case, the body has time to orient itself. The threshold belongs to both sides without being identical to either. It may accommodate a greeting, a wet coat, a moment of uncertainty, or a conversation that should not yet move indoors.",
-      "Christopher Alexander's account of living patterns makes this more than an architectural nicety. An entrance can help several centers reinforce one another: the street, the doorway, the people meeting there, and the room beyond. But a deep threshold can also obstruct access if its steps, narrowings, or social rituals exclude someone. Depth is useful only when it makes passage more humane.",
-      "Look at one entrance you use frequently. Where does arrival actually begin? What happens there that the plan of the building does not acknowledge?"
+      "A waiting room can feel longer than the time spent inside it. A row of identical chairs faces a wall. The door that matters is shut, yet everyone keeps looking toward it. Nothing else can happen here, so the mind is held in a state of unfinished arrival. Waiting becomes the only activity the place permits.",
+      "In A Pattern Language, Christopher Alexander and his collaborators proposed something more generous. In the pattern called A Place to Wait, the waiting area can borrow life from other activities. There might be a cafe, a view of the street, or somewhere to read. People who are not waiting may also have a reason to be there. The interval becomes part of ordinary life rather than an interruption of it.",
+      "The pattern has another side. Someone waiting may not want activity. A sheltered seat beside a garden, or a quiet corner apart from the main circulation, can make room for inward attention. The aim is not to fill every minute with distraction. It is to offer genuine choice: a place to join life, or a place to retreat from it, while remaining close enough to hear when one is needed.",
+      "Imagine a clinic, a station, or an office where the waiting is already unavoidable. Its architect cannot abolish uncertainty. But it can make space for a newspaper, a conversation, a patch of sunlight, or silence. In that small act, the waiting person is treated as someone still living a life, not merely as a number in a queue."
     ],
     "ending_form": "observation",
-    "ambience_direction": "quiet inhabited street",
-    "source_verification": "editorial source cross-check pending",
+    "ambience_direction": "distant railway hall, fixed very quiet",
+    "source_verification": "verified against Christopher Alexander CES archive or full pattern text",
     "audio_status": "not synthesized",
-    "publication": "private; excluded from feed"
+    "publication": "private; excluded from feed",
+    "source_ledger": [
+      {
+        "work": "A Pattern Language",
+        "chapters": "Pattern 150: A Place to Wait, pp. 707-711",
+        "urls": [
+          "https://alexander.wiki/patterns/a-place-to-wait"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "description": "Waiting need not be dead time. In A Pattern Language, Alexander imagines places that support both activity and quiet while people wait.",
+    "ending_label": "Here is something to notice.",
+    "ending": "At the next place you wait, notice whether the surroundings give you a genuine choice about how to inhabit the interval.",
+    "tags": [
+      "waiting",
+      "public interiors",
+      "choice"
+    ],
+    "concept_note": "An interpretation of A Pattern Language, pattern 150, A Place to Wait.",
+    "ambience_key": "station-hall",
+    "ambience_start": 18,
+    "ambience_rms_db": -45.5
   }
 ]
