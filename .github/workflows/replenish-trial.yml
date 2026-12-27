@@ -1,5 +1,10 @@
 name: Replenish verified unpublished episode reserve
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'drafts/pilot-ten.json'
+      - '.github/workflows/replenish-trial.yml'
   schedule:
     - cron: '0 11 * * *'
   workflow_dispatch:
