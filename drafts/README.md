@@ -16,16 +16,12 @@
 1. **Editorial:** primary-source verification, critical revision, full-duration
    pacing, and a second independent review. The current drafts are shorter than
    the released three-minute episodes; expand only where substance warrants it.
-2. **Pronunciation:** episode four contains the verb *record* in the surfaces/weather
-   sentence. George reportedly stressed it as the noun. The candidate in
-   `scripts/pronunciation.py` changes only the token phonemes for *records*;
-   the canonical script remains intact. This is **not yet approved**.
-   Render paired baseline and phoneme-corrected sentence-level auditions, then listen before selecting one.
+2. **Pronunciation:** Keep episode 4's released recording unchanged, per listener decision. The previous pronunciation experiment is archived as a candidate, not a release requirement. Do not apply a token override to episodes 1 or 4.
 3. **Audio:** build a sentence-level audition utility and a section-level
    provenance manifest; retain untouched approved sections when replacing
    a sentence. Verify joins, timing, and loudness after replacement.
 4. **Atmospheres:** audition approved library sources in the actual mixes.
-   The critical pilot has no added ambience, to test silence as a real option.
+   One pilot has no added ambience, to test silence as a real option.
 5. **Release:** do not publish pilots or overwrite v4 masters automatically.
    The podcast feed remains at six episodes until editorial and listening checks pass.
 
@@ -52,24 +48,14 @@ The v3-named regression file tests the fixed background algorithm used by v4.
 Passing mechanical checks does not verify the spoken pronunciation or the
 accuracy of interpretations of Alexander's books.
 
-## 23 December: first real George pronunciation audition
 
-GitHub Actions run [51273440140](https://github.com/udeudeude/Living-Patterns-Podcast/actions/runs/51273440140)
-successfully synthesized two WAV files using George at 0.78 speed.
-The run archived both files and their exact phoneme sequences.
+## Ten-day publication trial
 
-**Important finding:** Misaki's baseline token for *records* was already
-`ɹɪkˈɔːdz`, with stress before the second vowel. Thus the user's
-reported noun-like sound cannot be explained simply by a missing
-second-syllable stress marker. The experimental token `ɹɪˈkɔːdz`
-moves the stress marker to the start of the second syllable. Both
-are phonetic candidates for the same original word; neither has been
-listener-approved. The two rendered files are distinct, but a difference
-in samples is **not** proof of the correct audible emphasis.
-
-The generated artifact is named `george-records-verb-auditions` and
-contains `baseline.wav`, `verb-stress-candidate.wav`, and
-`manifest.json`. Preserve the published v4 master until the
-pronunciation is verified by ear.
-
-**Listener verdict, 24 December:** Episode 1's untouched George audition is perfect. The experimental episode 1 phoneme override was rejected. The problematic verb is in episode 4: 'Its surfaces record weather, use, strain, and care.' Do not alter episode 1.
+The listener has authorized ten daily surprises, with feedback around day eight.
+All ten complete audio masters must be produced and internally checked before
+any release. `data/release-control.json` deliberately remains disabled and
+`data/release-ready.json` empty. `scripts/release_next.py` is a **selector**,
+not a publisher. It will refuse missing or unapproved audio and stop after
+number 16. A GitHub Actions publication workflow and protected-branch update
+strategy must be implemented and tested before the gate is enabled. Do not
+claim daily releases are running until the full chain is verified.
