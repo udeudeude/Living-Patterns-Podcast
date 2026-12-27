@@ -1,0 +1,229 @@
+{
+  "number": 8,
+  "audio_file": "2026-12-29-08-window-place-spacious-v4.mp3",
+  "audio_sha256": "67b91bed7c6b67d6de916b83af493eb45ce3e929676b6c696bc6a33a63ab72a3",
+  "narration_sha256": "7b61c9628a121a2a68c6b14c201a419577f42acd3c3322f5f75e7b7a48654f3e",
+  "duration_seconds": 201.301,
+  "voice": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "sections": [
+    {
+      "kind": "title",
+      "start_seconds": 0.6,
+      "duration_seconds": 3.925,
+      "following_pause_seconds": 2.8,
+      "chunks": 1,
+      "text_sha256": "0ef3d86442a5242b6d7461bc80316e548a54b3d26f744fa1a11b62511388e2a7"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 7.325,
+      "duration_seconds": 6.9,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "ae5708a8208f82dd11c62b1537d1560d80cdfb43e63c36a20cfb776293d07fb2"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 15.275,
+      "duration_seconds": 8.95,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "b3e553c2c576534541ae0f6000d55f8ed45c2230e1335a222c9b3f901f805486"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 25.475,
+      "duration_seconds": 7.4,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "eee27d5187abaa80c036a11b5597acd27ce358867cdb8bd8885cb850b0b046ea"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 33.875,
+      "duration_seconds": 7.125,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "b892f320f234e702d79748614335b96ed158df13b06e030967ce52a27c2659a3"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 44.8,
+      "duration_seconds": 9.9,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "5e36c3938baedea57b8915bad7568c62c4ef8cc2907dcec027da0cb273385bb4"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 55.95,
+      "duration_seconds": 6.525,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "2eeb263ba931d8b35a332d572f64c3f73e85b90de30184419d246fc931bd6f26"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 63.475,
+      "duration_seconds": 12.625,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "3be26aeb57430a66a3d4317dba3b257446c6dc9f6e8a4a7b39b1a90256ace1b6"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 77.5,
+      "duration_seconds": 8.475,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "b96d5bddf2b88a3a6f9b96e2332677affda3c0f5fc8656ed84e8422ae407064f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 87.125,
+      "duration_seconds": 6.0,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "09f45acacd1c1bda6a927059234953f80e2a1542f9374ff9f5e39718903ca099"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 96.925,
+      "duration_seconds": 5.15,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "00928de92205490e269a19e2ca5cae243c9eb5c71751240df8b933739ed54e47"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 103.075,
+      "duration_seconds": 9.35,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "322dbb8b4e3faeea4f25bd7bed98137d3fa33db6e2c9b2581b39a262d5c362e6"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 113.825,
+      "duration_seconds": 10.4,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "446e9efb0dd0e129df4fbb775bd8bb7450068d2e441075008209c85dcae6060b"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 125.375,
+      "duration_seconds": 5.85,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "1168d715352ff934d4f6771cd27a35cca2039dde16cb904796e038eb8e31e725"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 132.275,
+      "duration_seconds": 8.375,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "83e5550109c40291bb73aa2f0b043c29758991a9dbff474e3e49a44aa340d99b"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 144.45,
+      "duration_seconds": 4.45,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "eabc2b970f8390f6510b7af05ffce61ae7f9dc703d10a1e17baa990eb219e17c"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 150.3,
+      "duration_seconds": 5.075,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "7764627ba720ba59939cbad326411bab7e46629389289d3e22ebeda3a975eb1a"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 156.525,
+      "duration_seconds": 6.05,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "df29df503f360ceb84bcfb01b7a65298d6cce0863f0586cc097d2999a04864d7"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 163.625,
+      "duration_seconds": 9.125,
+      "following_pause_seconds": 5.1,
+      "chunks": 1,
+      "text_sha256": "3b8ac285063829abe952054e7d6c8900bd1c192ae36c619009c767b9cb31a480"
+    },
+    {
+      "kind": "transition",
+      "start_seconds": 177.85,
+      "duration_seconds": 3.725,
+      "following_pause_seconds": 2.25,
+      "chunks": 1,
+      "text_sha256": "2e49ec80407b969d85bf8bf4dbc841f2776aae02d3f76e28aec58ebcfc42199b"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 183.825,
+      "duration_seconds": 6.675,
+      "following_pause_seconds": 1.1,
+      "chunks": 1,
+      "text_sha256": "6d68687ce4e077177c78ff3bfbde544a5ac8508cb0aecb525ef6fc69cfb5d6cf"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 191.6,
+      "duration_seconds": 5.2,
+      "following_pause_seconds": 4.5,
+      "chunks": 1,
+      "text_sha256": "77f98df453448d8be68c82ba5fca7b2e55e1c85fefe0b5725be57baceb1c573c"
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/805/805671_17258992-hq.mp3",
+    "sha256": "9d6f7ad897c0b95c50ad2e854a688e284ce84c8243c4f99f1f0e54f9cff504b4",
+    "seconds": 125.418,
+    "source_rms": 0.01867975600659462,
+    "looped": true,
+    "source_start_seconds": 0
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -57.5,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 0.06592963,
+    "background_mixed_rms_dbfs": -57.54,
+    "narration_peak": 0.447,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 290,
+    "script_word_count": 291,
+    "token_similarity": 0.988,
+    "transcription_sha256": "70e8e87c819a06cb79d77b746ee86bba9e8702242323ca31e9bc38a06620d988",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "source_ledger": [
+    {
+      "work": "A Pattern Language",
+      "authors": "Christopher Alexander et al.",
+      "year": 1977,
+      "chapters": "Pattern 180: Window Place, pp. 833-836",
+      "urls": [
+        "https://alexander.wiki/patterns/window-place",
+        "https://patternlanguage.cc/Patterns/Window-Place-%28180%29"
+      ],
+      "verified_claims": [
+        "A window place includes an inhabitable setting near a window",
+        "Pattern 180 relates to light, low sills, built-in seating and surrounding room structure"
+      ]
+    }
+  ],
+  "status": "machine-verified; listening judgement not certified"
+}

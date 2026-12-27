@@ -25,6 +25,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
+from pronunciation import prepare_phonemes
 
 ROOT = Path(__file__).resolve().parents[1]
 EPISODES = ROOT / "data" / "episodes.json"
@@ -257,13 +258,15 @@ def get_ambience(record, sample_count, start):
     return selected, provenance
 
 
-def voice_segment(pipe, words):
+def voice_segment(pipe, words, phoneme_tokens=None):
     # Complete standalone sentences, never isolated labels.
     if not words or not words.rstrip().endswith((".", "!", "?")):
         raise RuntimeError("Narration block must be a complete utterance: " + repr(words))
     segments = []
     counts = 0
-    for result in pipe(words, voice=VOICE, speed=SPEED):
+    generator = (pipe.generate_from_tokens(phoneme_tokens, voice=VOICE, speed=SPEED)
+                 if phoneme_tokens is not None else pipe(words, voice=VOICE, speed=SPEED))
+    for result in generator:
         wave = result.audio
         if hasattr(wave, "detach"):
             wave = wave.detach().cpu().numpy()
@@ -288,7 +291,7 @@ def voice_segment(pipe, words):
     return audio, counts
 
 
-def synthesize_episode(pipe, ep):
+def synthesize_episode(pipe, ep, approved_pronunciation_ids=()):
     title = ep["title"].strip()
     # Every currently published title is a complete imperative sentence.
     # Keeping it as its own utterance avoids the upward, incomplete-phrase cue.
@@ -318,7 +321,9 @@ def synthesize_episode(pipe, ep):
     sections = []
     cursor = len(output[0])
     for text, pause, kind in beats:
-        speech, n = voice_segment(pipe, text)
+        phoneme_tokens, applied_ids = (prepare_phonemes(pipe, ep['number'], text, approved_pronunciation_ids)
+                                       if approved_pronunciation_ids else (None, []))
+        speech, n = voice_segment(pipe, text, phoneme_tokens if applied_ids else None)
         if len(speech) / SAMPLE_RATE < 1:
             raise RuntimeError(f"Abnormally short utterance: episode {ep['number']} {kind}")
         start = cursor
@@ -329,6 +334,7 @@ def synthesize_episode(pipe, ep):
             "duration_seconds":round(len(speech) / SAMPLE_RATE,2),
             "kokoro_chunks":n,"chars":len(text),"text_sha256":sha256_bytes(text.encode()),
             "following_pause_seconds":pause,
+            "pronunciation_overrides":applied_ids,
         })
         quiet = np.zeros(int(pause * SAMPLE_RATE), dtype=np.float32)
         output.append(quiet)

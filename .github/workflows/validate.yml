@@ -24,3 +24,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate canonical data and generated files
         run: python3 scripts/build.py --check
+      - name: Validate unpublished pilots and pronunciation safety
+        run: python3 scripts/test_pilots.py
+      - name: Validate release gating
+        run: python3 scripts/test_release.py
+      - name: Compile scheduled production and publisher
+        run: python3 -m py_compile scripts/render_trial.py scripts/publish_trial.py scripts/release_next.py

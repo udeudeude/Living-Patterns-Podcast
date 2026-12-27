@@ -1,0 +1,81 @@
+name: Publish one verified Living Patterns episode
+on:
+  schedule:
+    # 09:13 Eastern Standard Time. UTC time remains fixed in summer.
+    - cron: '13 14 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: living-patterns-daily-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Enforce launch gate and publish no more than one episode
+        run: python3 scripts/publish_trial.py
+      - name: Commit canonical feed and site together
+        id: commit
+        run: |
+          if git diff --quiet -- data/episodes.json feed.xml index.html preview-feed.xml; then
+            echo "No episode is due or a release gate prevented publication."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/episodes.json feed.xml index.html preview-feed.xml
+          git commit -m "Publish next verified Living Patterns trial episode"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Explicitly request GitHub Pages rebuild
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: \${{ github.token }}
+        run: |
+          # Commits by the workflow GITHUB_TOKEN do not trigger Pages branch builds.
+          curl --fail-with-body --silent --show-error \
+            -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "X-GitHub-Api-Version: 2026-03-10" \
+            "https://api.github.com/repos/\${GITHUB_REPOSITORY}/pages/builds"
+      - name: Confirm public RSS includes new reachable audio
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          python3 - <<'PY'
+          import json,time,urllib.request
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          episodes=json.loads(Path("data/episodes.json").read_text())
+          latest=episodes[-1]
+          url="https://udeudeude.github.io/Living-Patterns-Podcast/feed.xml"
+          for attempt in range(20):
+            try:
+              req=urllib.request.Request(url,headers={"Cache-Control":"no-cache"})
+              with urllib.request.urlopen(req,timeout=20) as response:
+                assert response.status==200
+                items=ET.fromstring(response.read()).findall("./channel/item")
+              assert len(items)==len(episodes),(len(items),len(episodes))
+              matching=[e for e in items if e.findtext("guid")==latest["guid"]]
+              assert len(matching)==1
+              audio=matching[0].find("enclosure").get("url")
+              assert audio.endswith(latest["audio"])
+              with urllib.request.urlopen(urllib.request.Request(audio,headers={"Range":"bytes=0-31"}),timeout=20) as response:
+                assert response.status in (200,206) and response.read(32)
+              print("PUBLIC RELEASE VERIFIED", latest["number"],audio)
+              break
+            except Exception:
+              if attempt==19: raise
+              time.sleep(25)
+          PY

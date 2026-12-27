@@ -4,10 +4,10 @@ This document is the production lock for the podcast. Change it deliberately, no
 
 ## Current sonic baseline
 
-The narrator is the approved Kokoro `bm_george` voice and is not open for voice auditions. The title-first opening is approved by listening. Other sonic parameters remain provisional until the pilot episodes are reviewed.
+The narrator is the approved Kokoro `bm_george` voice, with title-first opening and the v4 spacious sonic treatment. Retain the six published masters as-is, including episode four. New episodes are internally reviewed without advance listener audition.
 
 - Narrator: Kokoro `bm_george`
-- Kokoro speed: `0.88`
+- Kokoro speed: `0.78`
 - Opening ambience: a brief margin before the spoken episode title; the 3.0-second original preroll is not a requirement for a title-first opening
 - After episode title: 1.8 seconds
 - Ordinary paragraph pause: 1.35 seconds
@@ -18,10 +18,10 @@ The narrator is the approved Kokoro `bm_george` voice and is not open for voice 
 - Final program loudness: -16 LUFS
 - True-peak ceiling: -1.5 dBTP
 - Target loudness range: 8 LU
-- MP3: 44.1 kHz, stereo, 96 kbps
+- MP3: 44.1 kHz, stereo, 128 kbps
 - Music: none by default
 
-The ambience bed should be quiet enough to disappear beneath attentive speech and become perceptible mainly in the breathing spaces. Duck ambience beneath narration rather than competing with it.
+The ambience bed should be quiet enough to disappear beneath attentive speech and become perceptible mainly in the breathing spaces. Maintain exactly the same very quiet ambience gain during narration and pauses; no speech-triggered ducking.
 
 ## Approved atmosphere direction (11 December 2026)
 

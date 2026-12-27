@@ -9,7 +9,7 @@ spec = importlib.util.spec_from_file_location("remaster_six", filename)
 mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mod)
 assert mod.SPEED == 0.78, mod.SPEED
-assert mod.OUT.name == "remaster-v3"
+assert mod.OUT.name == "remaster-v4"
 fs = mod.SAMPLE_RATE
 n = 20 * fs
 time = np.arange(n, dtype=np.float32) / fs
