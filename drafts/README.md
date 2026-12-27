@@ -22,7 +22,7 @@
    a sentence. Verify joins, timing, and loudness after replacement.
 4. **Atmospheres:** audition approved library sources in the actual mixes.
    One pilot has no added ambience, to test silence as a real option.
-5. **Release:** do not publish pilots or overwrite v4 masters automatically.
+5. **Release:** publish only verified trial episodes through the explicit release gate and never overwrite existing v4 masters.
    The podcast feed remains at six episodes until editorial and listening checks pass.
 
 ## Current production baseline
@@ -52,10 +52,12 @@ accuracy of interpretations of Alexander's books.
 ## Ten-day publication trial
 
 The listener has authorized ten daily surprises, with feedback around day eight.
-All ten complete audio masters must be produced and internally checked before
-any release. `data/release-control.json` deliberately remains disabled and
+The first two fully checked masters must form a reserve before the initial
+release; remaining masters are produced in parallel, with a hard stop whenever
+the reserve is empty. `data/release-control.json` deliberately remains disabled and
 `data/release-ready.json` empty. `scripts/release_next.py` is a **selector**,
 not a publisher. It will refuse missing or unapproved audio and stop after
-number 16. A GitHub Actions publication workflow and protected-branch update
-strategy must be implemented and tested before the gate is enabled. Do not
+number 16. A GitHub Actions publication workflow and source-complete reserve are being
+verified before enabling the gate. Publication starts only after main-branch
+integration and verifiable public audio. Do not
 claim daily releases are running until the full chain is verified.
