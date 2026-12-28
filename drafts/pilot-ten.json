@@ -359,7 +359,7 @@
     "source_anchor": "The Battle for the Life and Beauty of the Earth",
     "reflection": [
       "A school campus may look complete in a photograph: buildings, roofs, paths, and courtyards, all calmly arranged. A photograph cannot show the decisions that made those relationships possible. Christopher Alexander came to believe that the way a place is produced is inseparable from the quality of the place itself. A living whole cannot simply be specified at a distance and delivered unchanged.",
-      "His book The Battle for the Life and Beauty of the Earth tells the story of Eishin, a school campus near Tokyo built in the nineteen eighties. It was the largest project undertaken by his Center for Environmental Structure: twenty-nine buildings developed across about twenty acres. The work involved students and faculty as well as the designers and builders. At that scale, attention to a single doorway or courtyard had to coexist with contracts, budgets, schedules, and decisions about who was permitted to change a plan.",
+      "His book The Battle for the Life and Beauty of the Earth tells the story of Eishin, a school campus near Tokyo built in the nineteen eighties. It was the largest project undertaken by his Center for Environmental Structure: thirty-five buildings designed for a campus of roughly nine hectares, although the planned college complex was not built as originally envisioned. The work involved students and faculty as well as the designers and builders. At that scale, attention to a single doorway or courtyard had to coexist with contracts, budgets, schedules, and decisions about who was permitted to change a plan.",
       "Alexander distinguished two kinds of production system. One fixes the design early and treats building as the mechanical execution of instructions. The other allows an emerging place to be understood and adjusted through a sequence of careful acts. His concern was not simply which system made more attractive buildings. It was which relationships of responsibility, skill, and authority made a genuinely coherent environment possible.",
       "Think of a building you know well. Its visible form embodies a thousand decisions you never saw: where work could pause for reconsideration, who had a voice, and which details were allowed to become more exact as they were built. In Alexander's account, those invisible decisions are part of the architecture."
     ],
@@ -374,11 +374,12 @@
         "chapters": "Eishin Campus project and competing production systems",
         "urls": [
           "https://christopher-alexander-ces-archive.org/book-overview/the-battle-for-the-life-and-beauty-of-the-earth-a-struggle-between-two-world-systems/",
-          "https://bcnm.berkeley.edu/events/13/art-tech-culture/1338/the-battle-for-the-life-and-beauty-of-the-earth"
+          "https://bcnm.berkeley.edu/events/13/art-tech-culture/1338/the-battle-for-the-life-and-beauty-of-the-earth",
+          "https://christopher-alexander-ces-archive.org/project/the-campus-of-eishin-high-school-and-college/"
         ],
         "verified_claims": [
           "Eishin campus near Tokyo was Center for Environmental Structure's largest realized project",
-          "Twenty-nine buildings on roughly twenty acres",
+          "Eishin site about nine hectares; 35 buildings designed; planned college complex not built in full",
           "Alexander distinguishes two building production systems and reports student/faculty involvement"
         ]
       }
