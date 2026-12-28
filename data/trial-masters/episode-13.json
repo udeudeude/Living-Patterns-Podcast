@@ -1,0 +1,220 @@
+{
+  "number": 13,
+  "audio_file": "2027-01-03-13-street-spacious-v4.mp3",
+  "audio_sha256": "f0f7dc0caa4b383c4ac89589e1175a13120549c594b82cb36110673963c83254",
+  "narration_sha256": "82413543c3413efe27183d4b502c13a32611826341a54e19cd58812e1c5773b1",
+  "duration_seconds": 207.625,
+  "voice": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "sections": [
+    {
+      "kind": "title",
+      "start_seconds": 0.6,
+      "duration_seconds": 4.0,
+      "following_pause_seconds": 2.8,
+      "chunks": 1,
+      "text_sha256": "4592639e4270a4afbea6107f87822e883305f1c9eee88998ac8582d045658303"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 7.4,
+      "duration_seconds": 7.925,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "3d1d35e84b09034694459f99f16711efe4b84502c47a6df26a1987d42633a036"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 16.375,
+      "duration_seconds": 9.275,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "a86092278688712c3206d22b11e4066850a73773752bd3c36662181c008b3c10"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 26.9,
+      "duration_seconds": 6.425,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "709e71fea340e99697e914af3fe93ba4059c1334ba7646650633ce8030549d4b"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 34.325,
+      "duration_seconds": 7.7,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "f1d0e7a59b0856ecb2e7762bc1e5199658213bb686b648eb82fb83078cabc296"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 43.425,
+      "duration_seconds": 5.55,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "2cbe9cd7bb4f353910ebfe14b58ee8aca4d8dc577a3eb03f8e4702d0dc3f665f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 52.775,
+      "duration_seconds": 15.25,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "c70c019921da0ded502516f6e7c9278a497589a1a4fd71c29f81465df323832c"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 69.275,
+      "duration_seconds": 17.025,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "3d620b0ce0488a093e8d139d0c47955f63f011e96b149010ded694a6d8455c21"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 87.3,
+      "duration_seconds": 8.35,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "57f6bf2e8e70488a76bc1ff621610cc9859b9f4381d1699f2c188611bcbb1a9d"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 97.05,
+      "duration_seconds": 6.7,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "8fd94da122f316a4c613750c8f120a32a834e47418f5000c98f76917a39c124d"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 107.55,
+      "duration_seconds": 8.3,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "49dd59c7e6611dbf659bc65d75ba76372b254edd65cc042bfb7b7980c28e96c3"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 116.85,
+      "duration_seconds": 7.025,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "e2ee746faa5d393eef3086d153d4e06fbbb8bab1110da889ab73282fc3d7a687"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 125.275,
+      "duration_seconds": 10.925,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "78a6a0ea480dcac94bcc93b811c822d61408a7610042cc344a57b9b5e8d65265"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 137.35,
+      "duration_seconds": 5.7,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "1bf6149f06c75c89ac5fc71aee48a64a72603b4e5c727485e7ad740319ab84d6"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 144.1,
+      "duration_seconds": 6.35,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "fa36633d80a29af0c9c0e01553a1d7be4660b3dccb127ce14cc81ba9fcc51aa4"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 151.7,
+      "duration_seconds": 9.325,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "ea49459f8fc1a9fde9084982995a5774d5b00186b241db78e0882e4b23023fa7"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 164.825,
+      "duration_seconds": 9.175,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "f8a1131ae30fa31948d5606b69c1a6969a3415587467cae8af71ccb183f03183"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 175.4,
+      "duration_seconds": 6.25,
+      "following_pause_seconds": 5.1,
+      "chunks": 1,
+      "text_sha256": "25c0a763572129af3a443b02598cf42cbfac51e6cdb4bebdd62054b47aa5e458"
+    },
+    {
+      "kind": "transition",
+      "start_seconds": 186.75,
+      "duration_seconds": 3.725,
+      "following_pause_seconds": 2.25,
+      "chunks": 1,
+      "text_sha256": "2e49ec80407b969d85bf8bf4dbc841f2776aae02d3f76e28aec58ebcfc42199b"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 192.725,
+      "duration_seconds": 3.1,
+      "following_pause_seconds": 1.1,
+      "chunks": 1,
+      "text_sha256": "bbfd2e170ae52f2f611411903cf700f11898fddd448321fb5dcc23c433027593"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 196.925,
+      "duration_seconds": 6.2,
+      "following_pause_seconds": 4.5,
+      "chunks": 1,
+      "text_sha256": "73334a81d2535cf22eb61b35958aa715c184a43caa483801a3421f61ff7fdc93"
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/846/846213_5078736-hq.mp3",
+    "sha256": "80027552d019b07bc7281ade09e164ae61fc57f9dea8e164dca20d912ab578b0",
+    "seconds": 162.116,
+    "source_rms": 0.02981230456566099,
+    "looped": true,
+    "source_start_seconds": 0
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -57.5,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 0.04499383,
+    "background_mixed_rms_dbfs": -57.57,
+    "narration_peak": 0.415,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 279,
+    "script_word_count": 280,
+    "token_similarity": 0.9911,
+    "transcription_sha256": "8a15a7084aa34807d2ce18fde2c69e1f6c80da119b911ce6022ff119eb5a33eb",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "source_ledger": [
+    {
+      "work": "A New Theory of Urban Design",
+      "chapters": "Seven rules; incremental urban model",
+      "urls": [
+        "https://christopher-alexander-ces-archive.org/book-overview/a-new-theory-of-urban-design/",
+        "https://www.patternlanguage.com/bookstore/new-theory-of-urban-design.html"
+      ],
+      "verified_claims": [
+        "Seven-rule framework tested through roughly ninety design problems",
+        "Student model examined San Francisco warehouses, hotels, piers, and public square",
+        "The coherence of each act depended on its contribution to the growing urban whole"
+      ]
+    }
+  ],
+  "status": "machine-verified; listening judgement not certified"
+}
