@@ -48,7 +48,7 @@ def verify_once(episodes, origin=ORIGIN, opener=urlopen):
         assert enclosure.get("type") == "audio/mpeg", "Unexpected enclosure MIME type"
         url = enclosure.get("url")
         urls.append(url)
-        assert url in by_url, "Deployed feed contains an unrecognized audio enclosure"
+        assert url in by_url, "Deployed feed does not match canonical published files"
         episode = by_url[url]
         # Do not accept a feed that silently changes a published episode's
         # identity while retaining its original playable enclosure.
