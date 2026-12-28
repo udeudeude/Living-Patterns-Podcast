@@ -20,14 +20,24 @@ def test_trial_sequence():
     show = json.loads((ROOT / "data/show.json").read_text(encoding="utf-8"))
     preview = json.loads((ROOT / "data/preview.json").read_text(encoding="utf-8"))
     control = json.loads((ROOT / "data/release-control.json").read_text(encoding="utf-8"))
-    assert [episode["number"] for episode in originals] == list(range(1, FIRST))
+    # On a release PR, canonical data already contains episode 7 (and later
+    # releases). The rehearsal must remain valid throughout the trial, not
+    # assume that publication has never begun.
+    assert FIRST - 1 <= len(originals) <= LAST, "Unexpected published inventory size"
+    assert [e["number"] for e in originals] == list(range(1, len(originals) + 1)), (
+        "Published episodes are not contiguous"
+    )
+    assert all(e["status"] == "published" for e in originals)
     assert [episode["number"] for episode in reserve] == list(range(FIRST, LAST + 1))
     assert control == {
         "enabled": True, "first": FIRST, "last": LAST,
         "not_before": "2026-12-28T12:13:00Z",
     }, "Trial release control changed"
-    approved = deepcopy(originals)
-    simulation = deepcopy(originals)
+    approved = deepcopy(originals[:FIRST - 1])
+    actual_published = deepcopy(originals)
+    # Always replay the whole ten-day trial from the untouched six originals,
+    # even after real releases have entered the canonical feed.
+    simulation = deepcopy(approved)
     start = datetime(2026, 12, 28, 12, 13, tzinfo=timezone.utc)
     itunes_episode = "{http://www.itunes.com/dtds/podcast-1.0.dtd}episode"
 
@@ -45,6 +55,16 @@ def test_trial_sequence():
         simulation.append(selected)
         assert simulation[:len(approved)] == approved, "Original published episode altered"
         assert [item["number"] for item in simulation] == list(range(1, number + 1))
+        if number <= len(actual_published):
+            # Published records must still match what the checked reserve
+            # would have released. Their real timestamp may differ from the
+            # deterministic rehearsal timestamp.
+            existing = actual_published[number - 1]
+            expected = dict(selected, published_at=existing["published_at"],
+                            updated_at=existing["updated_at"])
+            assert existing == expected, (
+                f"Already-published episode {number} diverges from approved master"
+            )
         validate(show, simulation, preview)
         feed = ET.fromstring(build_feed(show, simulation))
         items = feed.findall("./channel/item")
@@ -65,8 +85,23 @@ def test_trial_sequence():
     assert select_next(simulation, reserve, start + timedelta(days=10)) is None, (
         "Release must stop after episode 16"
     )
-    assert originals == approved, "Dry run mutated canonical input"
-    print("PASS: ten daily releases simulated, valid feeds at every step, hard stop at 16")
+    # Exercise the next release using the actual partially published feed.
+    # This catches regressions hidden by a rehearsal that always starts at 6.
+    resumed = deepcopy(actual_published)
+    for number in range(len(resumed) + 1, LAST + 1):
+        when = start + timedelta(days=number - FIRST)
+        selected = select_next(resumed, reserve, when)
+        assert selected is not None and selected["number"] == number, (
+            f"Resumed publication selected wrong episode {number}"
+        )
+        resumed.append(selected)
+        validate(show, resumed, preview)
+    assert resumed[:len(actual_published)] == actual_published, (
+        "Resumed publication altered an existing episode"
+    )
+    assert select_next(resumed, reserve, start + timedelta(days=10)) is None
+    assert originals == actual_published, "Dry run mutated canonical input"
+    print("PASS: ten-day rehearsal and resume from live inventory, feeds valid, stop at 16")
 
 
 if __name__ == "__main__":
