@@ -28,6 +28,8 @@ jobs:
         run: python3 scripts/test_pilots.py
       - name: Validate release gating
         run: python3 scripts/test_release.py
+      - name: Dry-run all ten daily releases and validate each generated feed
+        run: python3 scripts/test_trial_sequence.py
       - name: Reject stale narration, altered provenance or mismatched MP3 masters
         run: python3 scripts/check_trial_provenance.py
       - name: Regression-test live publication and byte-range checks
