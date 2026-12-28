@@ -1,0 +1,198 @@
+{
+  "number": 14,
+  "audio_file": "2027-01-04-14-houses-spacious-v4.mp3",
+  "audio_sha256": "13ef88ab6876d8427cddef94547e2e16b4eba1f2579c1cdbf8b745f43d23a63b",
+  "narration_sha256": "1d1b3b4e4ffb50512231bf428fe1227f2c55837c8170ede70617b5a2951029b9",
+  "duration_seconds": 203.55,
+  "voice": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "sections": [
+    {
+      "kind": "title",
+      "start_seconds": 0.6,
+      "duration_seconds": 3.925,
+      "following_pause_seconds": 2.8,
+      "chunks": 1,
+      "text_sha256": "fb24cd51150f4931788b8d50a110d33eb71a9cb2d7e3b9accd526a7fc9d2bc4e"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 7.325,
+      "duration_seconds": 6.025,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "63c11a7251f8884620000aaeeff79a2eb966fd33dfd9acdc1032cc793bfc04a3"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 14.4,
+      "duration_seconds": 10.8,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "4e20e136ef3165634940aafd982187191a5ce77b3ab22f292cc6ba7a388438dc"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 26.45,
+      "duration_seconds": 15.35,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "a488eba9eab3d8ddb29d338e0263688367752213a1773fca424dbf9010a17137"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 45.6,
+      "duration_seconds": 12.75,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "50b7c6d08e414573ca72196389685925606d1804bc89edc129c0a2dfe8d11b6c"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 59.6,
+      "duration_seconds": 12.2,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "aa8fe88ca1aca5a4ef47322bf2c22a54cb65b283f7b5c3c581362c2929f08c80"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 72.8,
+      "duration_seconds": 3.875,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "6b7c45af32a2544a377e11a05ba0c91c6677f7d3a152965682451c612b2b152a"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 78.075,
+      "duration_seconds": 13.425,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "cfb02b7e4f500ad514ae0fdfb3832c812aed9ac2e105c94326be95939bfb0b0a"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 95.3,
+      "duration_seconds": 5.1,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "fbd3b971ce615636be27034463797a4cf785b4184242b28d7224e872b58b07e0"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 101.4,
+      "duration_seconds": 15.3,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "3b0016b9a3a309656433500160d566128b0fedd9e05c6dba9a2bbf64ebcdd67e"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 118.1,
+      "duration_seconds": 3.75,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "7c2389ab64fdea16b28c9ce8a294c8be1fe6dd585993a737e41583e974b3decd"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 123.0,
+      "duration_seconds": 14.1,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "6bf209680be6f6388713683b64cec35bd464dab194996b796fa2f3b0330fe79f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 138.15,
+      "duration_seconds": 11.65,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "dfd4e2bd549f58b2773a04cb1628c0477ca63f2fce71371f6745feca5722bff2"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 153.6,
+      "duration_seconds": 10.325,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "890c93f71bfd6f244d789b194b82c8c48ceef621c88fa773775fe3a79637fe7f"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 165.325,
+      "duration_seconds": 9.65,
+      "following_pause_seconds": 5.1,
+      "chunks": 1,
+      "text_sha256": "5c05358ff59d8d12604b279f5e8aec53e2a8f8c3a75b5c6788937d3588f85cf4"
+    },
+    {
+      "kind": "transition",
+      "start_seconds": 180.075,
+      "duration_seconds": 4.2,
+      "following_pause_seconds": 2.25,
+      "chunks": 1,
+      "text_sha256": "77ddf6c65f0cda3a3ec291020c205af21182ab29f161bf7a3502bba2e794830d"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 186.525,
+      "duration_seconds": 7.175,
+      "following_pause_seconds": 1.1,
+      "chunks": 1,
+      "text_sha256": "aefede0d6e4aeb63dea46a6e6148fce45e864dc3cc3d75726f8b97a83cc3e2c4"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 194.8,
+      "duration_seconds": 4.25,
+      "following_pause_seconds": 4.5,
+      "chunks": 1,
+      "text_sha256": "4fba7e5ad307a257bc500457604fe14e61348bbfd30792b70dd790c4ad475f61"
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/738/738778_13230621-hq.mp3",
+    "sha256": "2510f8aded81d4fcfc902dc76d7b34503da7625420fedf4898c1973b96454c6e",
+    "seconds": 80.682,
+    "source_rms": 0.0060289193172212,
+    "looped": true,
+    "source_start_seconds": 0
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -57.5,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 0.21136582,
+    "background_mixed_rms_dbfs": -57.54,
+    "narration_peak": 0.452,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 284,
+    "script_word_count": 285,
+    "token_similarity": 0.9807,
+    "transcription_sha256": "42e390a8476de89dc98a57e41cfd219ead3f2aa2e2f2168f743b7ac0ee73c641",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "source_ledger": [
+    {
+      "work": "The Production of Houses",
+      "chapters": "Mexicali housing project (1976); seven housing-production principles",
+      "urls": [
+        "https://christopher-alexander-ces-archive.org/book-overview/the-production-of-houses/",
+        "https://christopher-alexander-ces-archive.org/project/low-cost-houses-for-mexicali/",
+        "https://christopher-alexander-ces-archive.org/drawing/low-cost-houses-for-mexicali-layout-of-the-individual-houses/"
+      ],
+      "verified_claims": [
+        "Five Mexicali houses laid out and constructed with participating families and students",
+        "Layouts were staked out on the actual site before formal drawings",
+        "Builders' yard, specialized blocks and lightweight vaulted roofs helped make construction affordable",
+        "The Production of Houses develops seven general housing-production principles"
+      ]
+    }
+  ],
+  "status": "machine-verified; listening judgement not certified"
+}

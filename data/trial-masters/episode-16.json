@@ -1,0 +1,225 @@
+{
+  "number": 16,
+  "audio_file": "2027-01-06-16-waiting-spacious-v4.mp3",
+  "audio_sha256": "f7800b20722873d37fb3d7be8e9ccab9522edce3a27e60dd5efb5ade993a3a28",
+  "narration_sha256": "d47f92f15fdffd94560aba48a6689cff3a483ca354d08b96ceeb33b17c272867",
+  "duration_seconds": 199.475,
+  "voice": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "sections": [
+    {
+      "kind": "title",
+      "start_seconds": 0.6,
+      "duration_seconds": 3.45,
+      "following_pause_seconds": 2.8,
+      "chunks": 1,
+      "text_sha256": "d6a9bde6425314974f1bd4a09bdf279b8555303eff487edf5b7f9e217108abff"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 6.85,
+      "duration_seconds": 6.2,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "f65bd374b9e7ed3c6603a3ff76804bcff4a9997692b41846a3366fcea7bc5de0"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 14.1,
+      "duration_seconds": 5.0,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "92a969f8f0f281e61388b85bd92092f51d22acbcdaea7a65d939a15abdeb9396"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 20.35,
+      "duration_seconds": 6.675,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "2a458a361d2ba6cfb40fd7c56d935bb76e879422f0197954d4c0d7c24c0b45f5"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 28.025,
+      "duration_seconds": 7.975,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "e6e74bc17a30e668fc7d28f669170c1f0c7bb62fd467769073eef3c1ce1062de"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 37.4,
+      "duration_seconds": 5.7,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "3f8e3e6071c8d59cc6c95835a153bf958de98dc89d6b4a9a59ff1f0759146a66"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 46.9,
+      "duration_seconds": 9.1,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "bd74ae5dc4946d0a579b4ba935d92b78093399157eea193fd2deab4c30f3f20d"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 57.25,
+      "duration_seconds": 8.425,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "50ced6f5941f65d5a32d4ab53e16dc110f54f2877a2fc82c4b65398a961496fb"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 66.675,
+      "duration_seconds": 6.025,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "634feaac163b37d04f84cc1ae5eaa74ff21f001978d8802203415d66acdcb380"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 74.1,
+      "duration_seconds": 5.925,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "23eea1876cf19592abdae983f0c771579706eec702db9aa310a33265bdf731ac"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 81.175,
+      "duration_seconds": 7.375,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "9838f29f595015b01448fdb3944a1557652a69741346501dbb286ce7634ab670"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 92.35,
+      "duration_seconds": 3.625,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "4c0cd6bee6468ce3c917a9706bc2e4bfed5c798c46f6b6c019c0e7325ebb95c8"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 96.975,
+      "duration_seconds": 4.55,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "5d1142b1a3bf5a9c59555628b10c1f5ff1213ecaf864d42549170b3b33e838ad"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 102.925,
+      "duration_seconds": 10.825,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "1de4562234bb1d2b8c3ea3f577f53dd626961930e66b0a402c53f03d4792d859"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 114.9,
+      "duration_seconds": 5.475,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "3e509126f6272c9d30c7e2b34238042cdb0efe40e7be2d68056e21df7000f309"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 121.425,
+      "duration_seconds": 12.475,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "a9a2857abe80ed22415a0f7c8f73a51d9c644afc0fe8312bb22024e896ee018e"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 137.7,
+      "duration_seconds": 8.025,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "8861f4c9bd8a4234d0c27854e6785ed2d86e92b1c6287933fd961b0250479ce4"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 147.125,
+      "duration_seconds": 4.95,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "3fac75310ad61d66886fab7d6bf241e8fd3972f4338f025d60e11e1ac2ef3001"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 153.225,
+      "duration_seconds": 8.125,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "121f00cce44d8ee5119ced32172c05ad44248510286a8ce847d79eeb078743a1"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 162.4,
+      "duration_seconds": 10.9,
+      "following_pause_seconds": 5.1,
+      "chunks": 1,
+      "text_sha256": "5a47dc23ff501a86f8f0d1f6999933dddf2e294badf6b14f7828c6611b7b46d0"
+    },
+    {
+      "kind": "transition",
+      "start_seconds": 178.4,
+      "duration_seconds": 3.725,
+      "following_pause_seconds": 2.25,
+      "chunks": 1,
+      "text_sha256": "2e49ec80407b969d85bf8bf4dbc841f2776aae02d3f76e28aec58ebcfc42199b"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 184.375,
+      "duration_seconds": 10.6,
+      "following_pause_seconds": 4.5,
+      "chunks": 1,
+      "text_sha256": "404e6d1d446469a02d1f9c8faf8b658c1629c8889ca65e06a280f43c8f74255e"
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/846/846213_5078736-hq.mp3",
+    "sha256": "80027552d019b07bc7281ade09e164ae61fc57f9dea8e164dca20d912ab578b0",
+    "seconds": 162.116,
+    "source_rms": 0.02981230456566099,
+    "looped": true,
+    "source_start_seconds": 18
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -57.5,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 0.04264789,
+    "background_mixed_rms_dbfs": -57.61,
+    "narration_peak": 0.422,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 285,
+    "script_word_count": 285,
+    "token_similarity": 0.9965,
+    "transcription_sha256": "55e7117ebac462a6d6a82d54aa34b0a3e9d34ecea1aa6f67dbbaf6a0534b8898",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "source_ledger": [
+    {
+      "work": "A Pattern Language",
+      "chapters": "Pattern 150: A Place to Wait, pp. 707-711",
+      "urls": [
+        "https://alexander.wiki/patterns/a-place-to-wait"
+      ],
+      "verified_claims": [
+        "The major attributed idea is supported by the cited Alexander project/book record."
+      ]
+    }
+  ],
+  "status": "machine-verified; listening judgement not certified"
+}

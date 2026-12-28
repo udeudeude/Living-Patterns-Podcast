@@ -301,5 +301,208 @@
       }
     ],
     "audio_sha256": "1e140989b253b1380ef7997bca29198e08f22d4cd36715796e1e329b61c10d9d"
+  },
+  {
+    "number": 13,
+    "status": "ready",
+    "title": "A street grows between buildings.",
+    "description": "Alexander's urban design experiment asked how ordinary building decisions could make a coherent city.",
+    "reflection": [
+      "A street is not simply a strip of pavement left after buildings have been placed. Its character comes from the walls, doors, trees, steps, corners, and daily activities facing it. A doorway can give an otherwise blank frontage a place to stop. A building turning its back to the street can leave the same stretch curiously empty. The space between buildings is itself something built.",
+      "In A New Theory of Urban Design, Alexander and his collaborators asked whether a city could grow through a succession of acts, each one helping to shape a larger whole. Their 1987 book reports an experiment with graduate students, working through roughly ninety design problems in a model of a densely developed part of San Francisco. A public square, warehouses, hotels, and a fishing pier were not separate compositions. Each was another occasion to ask what the neighboring places needed.",
+      "To see what this changes, imagine placing a small building beside an existing square. Its entrance could face away from the square, leaving a long closed edge. Or the building could help form the square's boundary and give it a doorway, an overhang, and windows where people might pause. The building would serve its own purpose in either position. Only one arrangement would make the space beside it more complete. Alexander's experiment makes that relationship a central part of design, not an afterthought.",
+      "Walk an ordinary block and notice the moment a street begins to feel like a room outdoors. What do its buildings do together that none could accomplish alone?"
+    ],
+    "ending_label": "Here is something to notice.",
+    "ending": "Walk one street slowly. Which building most clearly helps form the public space outside it?",
+    "guid": "living-patterns-2026-trial-13",
+    "audio": "2027-01-03-13-street-spacious-v4.mp3",
+    "duration": "3:28",
+    "tags": [
+      "urban design",
+      "public life",
+      "wholeness"
+    ],
+    "related": [
+      5
+    ],
+    "concept_note": "Interprets the incremental city-building simulation of A New Theory of Urban Design.",
+    "ambience": {
+      "label": "Railway hall in the rain",
+      "creator": "one_moment",
+      "source_url": "https://freesound.org/people/one_moment/sounds/846213/",
+      "license": "CC0"
+    },
+    "editorial_verified": true,
+    "audio_verified": true,
+    "pronunciation_verified": true,
+    "ambience_reviewed": true,
+    "source_ledger": [
+      {
+        "work": "A New Theory of Urban Design",
+        "chapters": "Seven rules; incremental urban model",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book-overview/a-new-theory-of-urban-design/",
+          "https://www.patternlanguage.com/bookstore/new-theory-of-urban-design.html"
+        ],
+        "verified_claims": [
+          "Seven-rule framework tested through roughly ninety design problems",
+          "Student model examined San Francisco warehouses, hotels, piers, and public square",
+          "The coherence of each act depended on its contribution to the growing urban whole"
+        ]
+      }
+    ],
+    "audio_sha256": "f0f7dc0caa4b383c4ac89589e1175a13120549c594b82cb36110673963c83254"
+  },
+  {
+    "number": 14,
+    "status": "ready",
+    "title": "Build a house with its inhabitants.",
+    "description": "In Mexico, Alexander and collaborators developed houses with the families who would inhabit them.",
+    "reflection": [
+      "Imagine being asked to choose a house from a finished catalogue. You may select a wall color or a kitchen fitting, but the shape of your day is supposed to fit the plan already drawn. Christopher Alexander proposed something more radical: people could help determine the form of the places they would inhabit, at the moment those places were actually being made.",
+      "In Mexicali, northern Mexico, his team worked with five families during the nineteen seventies to lay out and construct their houses. The families helped mark rooms and building outlines on the ground itself, before those arrangements were fixed as conventional drawings. Students and builders joined them. A person could stand where a doorway would be, see how one room met another, and discover whether a proposed arrangement answered the needs of the household.",
+      "The process reached into the work of construction. A shared builders' yard, purpose-made interlocking blocks, and lightweight vaulted roofs formed part of an effort to make the houses affordable without making them interchangeable. The five finished houses differed. Their differences were not decorative variations applied to a standardized product; they followed from the lives and decisions of the participating families. The Production of Houses turns this experience into a larger argument about who controls the production of our surroundings.",
+      "When a home is changed after years of occupation, it often reveals knowledge no distant designer possessed. Alexander wanted some of that knowledge to enter the work from the beginning, while the house was still taking form."
+    ],
+    "ending_label": "Here is a question to carry with you.",
+    "ending": "Consider the most useful change made to a home after people moved in. What knowledge did living there reveal?",
+    "guid": "living-patterns-2026-trial-14",
+    "audio": "2027-01-04-14-houses-spacious-v4.mp3",
+    "duration": "3:24",
+    "tags": [
+      "housing",
+      "participation",
+      "construction"
+    ],
+    "related": [
+      1
+    ],
+    "concept_note": "Grounded in The Production of Houses' account of family-participatory housing in northern Mexico.",
+    "ambience": {
+      "label": "Children playing quietly in the distance",
+      "creator": "CheatinSloth",
+      "source_url": "https://freesound.org/people/CheatinSloth/sounds/738778/",
+      "license": "CC0"
+    },
+    "editorial_verified": true,
+    "audio_verified": true,
+    "pronunciation_verified": true,
+    "ambience_reviewed": true,
+    "source_ledger": [
+      {
+        "work": "The Production of Houses",
+        "chapters": "Mexicali housing project (1976); seven housing-production principles",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book-overview/the-production-of-houses/",
+          "https://christopher-alexander-ces-archive.org/project/low-cost-houses-for-mexicali/",
+          "https://christopher-alexander-ces-archive.org/drawing/low-cost-houses-for-mexicali-layout-of-the-individual-houses/"
+        ],
+        "verified_claims": [
+          "Five Mexicali houses laid out and constructed with participating families and students",
+          "Layouts were staked out on the actual site before formal drawings",
+          "Builders' yard, specialized blocks and lightweight vaulted roofs helped make construction affordable",
+          "The Production of Houses develops seven general housing-production principles"
+        ]
+      }
+    ],
+    "audio_sha256": "13ef88ab6876d8427cddef94547e2e16b4eba1f2579c1cdbf8b745f43d23a63b"
+  },
+  {
+    "number": 15,
+    "status": "ready",
+    "title": "A building's life begins before its doors open.",
+    "description": "Alexander's account of Japan's Eishin Campus asks what kinds of institutions can create and sustain living buildings.",
+    "reflection": [
+      "A school campus may look complete in a photograph: buildings, roofs, paths, and courtyards, all calmly arranged. A photograph cannot show the decisions that made those relationships possible. Christopher Alexander came to believe that the way a place is produced is inseparable from the quality of the place itself. A living whole cannot simply be specified at a distance and delivered unchanged.",
+      "His book The Battle for the Life and Beauty of the Earth tells the story of Eishin, a school campus near Tokyo built in the nineteen eighties. It was the largest project undertaken by his Center for Environmental Structure: thirty-five buildings designed for a campus of roughly nine hectares, although the planned college complex was not built as originally envisioned. The work involved students and faculty as well as the designers and builders. At that scale, attention to a single doorway or courtyard had to coexist with contracts, budgets, schedules, and decisions about who was permitted to change a plan.",
+      "Alexander distinguished two kinds of production system. One fixes the design early and treats building as the mechanical execution of instructions. The other allows an emerging place to be understood and adjusted through a sequence of careful acts. His concern was not simply which system made more attractive buildings. It was which relationships of responsibility, skill, and authority made a genuinely coherent environment possible.",
+      "Think of a building you know well. Its visible form embodies a thousand decisions you never saw: where work could pause for reconsideration, who had a voice, and which details were allowed to become more exact as they were built. In Alexander's account, those invisible decisions are part of the architecture."
+    ],
+    "ending_label": "Carry this thought with you.",
+    "ending": "A building is the visible residue of many invisible decisions. Which of them will still matter a decade after its opening?",
+    "guid": "living-patterns-2026-trial-15",
+    "audio": "2027-01-05-15-eishin-spacious-v4.mp3",
+    "duration": "3:47",
+    "tags": [
+      "Eishin",
+      "institutions",
+      "building process"
+    ],
+    "related": [
+      4
+    ],
+    "concept_note": "Based on Alexander's account of the Eishin Campus and opposing production systems.",
+    "ambience": null,
+    "editorial_verified": true,
+    "audio_verified": true,
+    "pronunciation_verified": true,
+    "ambience_reviewed": true,
+    "source_ledger": [
+      {
+        "work": "The Battle for the Life and Beauty of the Earth",
+        "chapters": "Eishin Campus project and competing production systems",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book-overview/the-battle-for-the-life-and-beauty-of-the-earth-a-struggle-between-two-world-systems/",
+          "https://bcnm.berkeley.edu/events/13/art-tech-culture/1338/the-battle-for-the-life-and-beauty-of-the-earth",
+          "https://christopher-alexander-ces-archive.org/project/the-campus-of-eishin-high-school-and-college/"
+        ],
+        "verified_claims": [
+          "Eishin campus near Tokyo was Center for Environmental Structure's largest realized project",
+          "Eishin site about nine hectares; 35 buildings designed; planned college complex not built in full",
+          "Alexander distinguishes two building production systems and reports student/faculty involvement"
+        ]
+      }
+    ],
+    "audio_sha256": "1b1a77306133574c1c87a9735fc0d07d8cc75e650b551b67122215981ea5c7db"
+  },
+  {
+    "number": 16,
+    "status": "ready",
+    "title": "Waiting can become a place.",
+    "description": "Waiting need not be dead time. In A Pattern Language, Alexander imagines places that support both activity and quiet while people wait.",
+    "reflection": [
+      "A waiting room can feel longer than the time spent inside it. A row of identical chairs faces a wall. The door that matters is shut, yet everyone keeps looking toward it. Nothing else can happen here, so the mind is held in a state of unfinished arrival. Waiting becomes the only activity the place permits.",
+      "In A Pattern Language, Christopher Alexander and his collaborators proposed something more generous. In the pattern called A Place to Wait, the waiting area can borrow life from other activities. There might be a cafe, a view of the street, or somewhere to read. People who are not waiting may also have a reason to be there. The interval becomes part of ordinary life rather than an interruption of it.",
+      "The pattern has another side. Someone waiting may not want activity. A sheltered seat beside a garden, or a quiet corner apart from the main circulation, can make room for inward attention. The aim is not to fill every minute with distraction. It is to offer genuine choice: a place to join life, or a place to retreat from it, while remaining close enough to hear when one is needed.",
+      "Imagine a clinic, a station, or an office where the waiting is already unavoidable. Its architect cannot abolish uncertainty. But it can make space for a newspaper, a conversation, a patch of sunlight, or silence. In that small act, the waiting person is treated as someone still living a life, not merely as a number in a queue."
+    ],
+    "ending_label": "Here is something to notice.",
+    "ending": "At the next place you wait, notice whether the surroundings give you a genuine choice about how to inhabit the interval.",
+    "guid": "living-patterns-2026-trial-16",
+    "audio": "2027-01-06-16-waiting-spacious-v4.mp3",
+    "duration": "3:19",
+    "tags": [
+      "waiting",
+      "public interiors",
+      "choice"
+    ],
+    "related": [
+      3
+    ],
+    "concept_note": "An interpretation of A Pattern Language, pattern 150, A Place to Wait.",
+    "ambience": {
+      "label": "Railway hall in the rain",
+      "creator": "one_moment",
+      "source_url": "https://freesound.org/people/one_moment/sounds/846213/",
+      "license": "CC0"
+    },
+    "editorial_verified": true,
+    "audio_verified": true,
+    "pronunciation_verified": true,
+    "ambience_reviewed": true,
+    "source_ledger": [
+      {
+        "work": "A Pattern Language",
+        "chapters": "Pattern 150: A Place to Wait, pp. 707-711",
+        "urls": [
+          "https://alexander.wiki/patterns/a-place-to-wait"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "audio_sha256": "f7800b20722873d37fb3d7be8e9ccab9522edce3a27e60dd5efb5ade993a3a28"
   }
 ]

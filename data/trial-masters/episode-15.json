@@ -1,0 +1,205 @@
+{
+  "number": 15,
+  "audio_file": "2027-01-05-15-eishin-spacious-v4.mp3",
+  "audio_sha256": "1b1a77306133574c1c87a9735fc0d07d8cc75e650b551b67122215981ea5c7db",
+  "narration_sha256": "c547b096ac5b451a6bc2b0c05356d2d2221f40791395d38c6d666660684ffc09",
+  "duration_seconds": 227.15,
+  "voice": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "sections": [
+    {
+      "kind": "title",
+      "start_seconds": 0.6,
+      "duration_seconds": 5.35,
+      "following_pause_seconds": 2.8,
+      "chunks": 1,
+      "text_sha256": "ca5ac994ad1cf76fceb49921bf33809249c5fa8430e710399231025c4916fc66"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 8.75,
+      "duration_seconds": 10.825,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "b4424c5cac91306b303eee996cadcd0decf0bd33427f709b03a8f4beec61c679"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 20.625,
+      "duration_seconds": 7.5,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "a8e95b5fe6b28e397b302f956b6ff14d7acc5ef997dbdc5ed29271b93f834613"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 29.375,
+      "duration_seconds": 11.35,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "9cc9744b339bd2107aa7b37ad5748804ffb3f62cc13a166470455886f114b5cc"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 41.725,
+      "duration_seconds": 8.025,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "51ac7682f9502853e351a0b581192ab0a698da15eb31272a2b66850db72a778d"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 53.55,
+      "duration_seconds": 12.65,
+      "following_pause_seconds": 1.25,
+      "chunks": 1,
+      "text_sha256": "a3e222634d5ec7750e1132a75091800c8234cee4bc9992983f0e5e58c071349a"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 67.45,
+      "duration_seconds": 20.25,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "e5b1cb5ce797ecd616a3c8b7e7fc52304f8c2c6da8a48bbbfea644566dd0e3bb"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 88.7,
+      "duration_seconds": 7.5,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "151bea45fe32e25aa8f231a3c9b596784e0070f1684ba95ccef3fb97f461e6a7"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 97.6,
+      "duration_seconds": 15.425,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "d6ddd9a33e321e3353ce10c5004d082471fed7ab0bbe0ce15a3e044f9839edbe"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 116.825,
+      "duration_seconds": 5.75,
+      "following_pause_seconds": 1.0,
+      "chunks": 1,
+      "text_sha256": "823f6d20dc30e3c0731af9e8d19f2b14c7a8f028774da94c532de55038b182a7"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 123.575,
+      "duration_seconds": 9.55,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "1a858b72df68e67dfd8efcbac6a95391acc9de9627ad259fd02b0f01e719a0b2"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 134.525,
+      "duration_seconds": 9.4,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "bb3fca8b76e548241a5fc0597ed881c0c5d7c422f688002847817f60bcf7cbcd"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 145.075,
+      "duration_seconds": 6.95,
+      "following_pause_seconds": 1.05,
+      "chunks": 1,
+      "text_sha256": "aa56318007f5a81c6a3339691576e0c57ba26594620ddd74232f0c2c0c2a5073"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 153.075,
+      "duration_seconds": 11.0,
+      "following_pause_seconds": 3.8,
+      "chunks": 1,
+      "text_sha256": "c6a14ef9821c0c465f8250a1efa6c829cdc0fa215a341760b5a03e63ee664b89"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 167.875,
+      "duration_seconds": 3.725,
+      "following_pause_seconds": 1.4,
+      "chunks": 1,
+      "text_sha256": "cf4f687e65349835b82659965e7ed3ee3605821282d2390be293dc4fba47cd37"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 173.0,
+      "duration_seconds": 16.45,
+      "following_pause_seconds": 1.15,
+      "chunks": 1,
+      "text_sha256": "792b9b7096213c2058d21398ae30bec4714f54cbc254f85074be2ef47af14bf6"
+    },
+    {
+      "kind": "reflection",
+      "start_seconds": 190.6,
+      "duration_seconds": 7.725,
+      "following_pause_seconds": 5.1,
+      "chunks": 1,
+      "text_sha256": "718da9d3380543d9e18e38e507e99e8e6eaf28e7485a36b898afed52ddaa4d44"
+    },
+    {
+      "kind": "transition",
+      "start_seconds": 203.425,
+      "duration_seconds": 2.975,
+      "following_pause_seconds": 2.25,
+      "chunks": 1,
+      "text_sha256": "435ee58077914ac5e3e8d52b1901bf3a01da9329d3e1db31ca59a6f5fcefd8b7"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 208.65,
+      "duration_seconds": 7.025,
+      "following_pause_seconds": 1.1,
+      "chunks": 1,
+      "text_sha256": "f21fdf43005ba773bcf1d85a8baabc28490f9783206ac408718b74ae0dc31f00"
+    },
+    {
+      "kind": "ending",
+      "start_seconds": 216.775,
+      "duration_seconds": 5.875,
+      "following_pause_seconds": 4.5,
+      "chunks": 1,
+      "text_sha256": "090079cef10999bf42e0c78da48b0f3e3efc40186de7d247887514b4bef744fa"
+    }
+  ],
+  "atmosphere": {
+    "key": "no ambience",
+    "source": "intentional silence"
+  },
+  "mix": {
+    "voice_triggered_ducking_db": 0,
+    "no_added_ambience": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 298,
+    "script_word_count": 312,
+    "token_similarity": 0.9639,
+    "transcription_sha256": "4ed7ab6a1db69c0da964c1c84cbe867cfc54541985a89e3ce954e95a22b0ead9",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "source_ledger": [
+    {
+      "work": "The Battle for the Life and Beauty of the Earth",
+      "chapters": "Eishin Campus project and competing production systems",
+      "urls": [
+        "https://christopher-alexander-ces-archive.org/book-overview/the-battle-for-the-life-and-beauty-of-the-earth-a-struggle-between-two-world-systems/",
+        "https://bcnm.berkeley.edu/events/13/art-tech-culture/1338/the-battle-for-the-life-and-beauty-of-the-earth",
+        "https://christopher-alexander-ces-archive.org/project/the-campus-of-eishin-high-school-and-college/"
+      ],
+      "verified_claims": [
+        "Eishin campus near Tokyo was Center for Environmental Structure's largest realized project",
+        "Eishin site about nine hectares; 35 buildings designed; planned college complex not built in full",
+        "Alexander distinguishes two building production systems and reports student/faculty involvement"
+      ]
+    }
+  ],
+  "status": "machine-verified; listening judgement not certified"
+}
