@@ -203,5 +203,103 @@
       }
     ],
     "audio_sha256": "bff749f4896f687864d2aad89e1f7a983a0895b398260db643446e0e25250582"
+  },
+  {
+    "number": 11,
+    "status": "ready",
+    "title": "A garden grows by correction.",
+    "description": "In The Process of Creating Life, Alexander proposes growth through transformations that strengthen existing wholeness.",
+    "reflection": [
+      "A gardener rarely transforms a mature garden in one stroke. A plant casts more shade than expected. Water collects where the drawing showed dry ground. A path appears because feet repeatedly choose it. Each observation offers a chance to change something small without destroying everything that already works.",
+      "In the second volume of The Nature of Order, Alexander describes a process of unfolding: transformations that preserve and strengthen the wholeness already present. The sequence matters. A change that would be sensible at the end may be premature at the beginning, before the place has revealed what it needs. A garden is an unusually clear teacher of sequence. The gardener first sees what is there. A hedge may create a pocket of shelter; a neglected corner may already be a good place for a bench. The next change makes those existing strengths more distinct. Only after living with that change does the next possibility become apparent. The garden does not obey a final image imposed before the first seed was planted.",
+      "This is not a romantic argument for improvisation without knowledge. A diseased tree may require urgent removal. Drainage can demand engineering. But even decisive interventions can be guided by attention to relationships, rather than a fixed picture of how the garden ought to look.",
+      "Visit a planted place you know across seasons. What has it taught its caretakers that could not have been known from the first drawing?"
+    ],
+    "ending_label": "Here is a small practice to try.",
+    "ending": "Choose one place that has changed over several seasons. What could its caretakers have learned only by seeing it grow?",
+    "guid": "living-patterns-2026-trial-11",
+    "audio": "2027-01-01-11-garden-unfolding-spacious-v4.mp3",
+    "duration": "3:29",
+    "tags": [
+      "unfolding",
+      "garden",
+      "repair"
+    ],
+    "related": [
+      4
+    ],
+    "concept_note": "Interprets Book Two's process of structure-preserving transformations.",
+    "ambience": {
+      "label": "Birdsong in a French park",
+      "creator": "ValentinPetiteau",
+      "source_url": "https://freesound.org/people/ValentinPetiteau/sounds/563547/",
+      "license": "CC0"
+    },
+    "editorial_verified": true,
+    "audio_verified": true,
+    "pronunciation_verified": true,
+    "ambience_reviewed": true,
+    "source_ledger": [
+      {
+        "work": "The Nature of Order, Book Two: The Process of Creating Life",
+        "chapters": "Structure-preserving transformations; unfolding",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book/the-nature-of-order-an-essay-on-the-art-of-building-and-the-nature-of-the-universe-book-two-the-process-of-creating-life/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "audio_sha256": "457d03328d661079cb0581e273640f4a1e6873893397c3b60668a4bc7c46094f"
+  },
+  {
+    "number": 12,
+    "status": "ready",
+    "title": "A perfect diagram leaves something out.",
+    "description": "The young Alexander asked how form could answer many interconnected requirements without losing contact with lived reality.",
+    "reflection": [
+      "A diagram makes complexity manageable by selecting what matters. It can reveal a pattern of circulation, the distribution of light, or the relationship between activities. But the selection is also a loss. The drawing becomes dangerous when its maker forgets what was omitted.",
+      "In Notes on the Synthesis of Form, the young Alexander investigated design problems as interacting requirements. A solution could fail not because one component was poorly made, but because changes in one part produced trouble elsewhere. This analytical ambition differs in tone from his later writing about wholeness, yet the continuity is striking: a design must answer to relationships rather than isolated objects.",
+      "The difficulty is that requirements are not all commensurable. An inexpensive plan may be hard to maintain. An efficient corridor may make encounters unpleasant. A numerical score can help us compare alternatives, but it cannot decide what deserves to count. Alexander was concerned with what he called misfit: the many ways a form can fail to answer its situation. An umbrella that keeps the rain off but prevents two people passing on a narrow walkway is not a complete answer. A building that is efficient to draw but awkward to use has the same problem at a larger scale. The task is not simply to solve each requirement separately, but to notice which requirements change when another one is met.",
+      "Take a familiar design decision and list the requirements it satisfies. Then look for the person, season, or form of use that never entered the diagram."
+    ],
+    "ending_label": "Here is a small experiment.",
+    "ending": "Study a solution you admire. Which demands did it resolve together, and which did it leave outside the drawing?",
+    "guid": "living-patterns-2026-trial-12",
+    "audio": "2027-01-02-12-synthesis-form-spacious-v4.mp3",
+    "duration": "3:32",
+    "tags": [
+      "form and context",
+      "design method",
+      "fit"
+    ],
+    "related": [
+      1
+    ],
+    "concept_note": "Based on the argument of Notes on the Synthesis of Form (1964).",
+    "ambience": {
+      "label": "A quiet Berlin café",
+      "creator": "dbspin",
+      "source_url": "https://freesound.org/people/dbspin/sounds/396678/",
+      "license": "CC0"
+    },
+    "editorial_verified": true,
+    "audio_verified": true,
+    "pronunciation_verified": true,
+    "ambience_reviewed": true,
+    "source_ledger": [
+      {
+        "work": "Notes on the Synthesis of Form",
+        "chapters": "Fit between form and context; selfconscious and unselfconscious processes",
+        "urls": [
+          "https://christopher-alexander-ces-archive.org/book/notes-on-the-synthesis-of-form/"
+        ],
+        "verified_claims": [
+          "The major attributed idea is supported by the cited Alexander project/book record."
+        ]
+      }
+    ],
+    "audio_sha256": "1e140989b253b1380ef7997bca29198e08f22d4cd36715796e1e329b61c10d9d"
   }
 ]
