@@ -30,7 +30,7 @@ ORIGINAL_AUDIO = {
 
 def git_blob_hash_bytes(data):
     digest = hashlib.sha1()
-    digest.update(f"blob {len(data)}\\0".encode("ascii").replace(b"\\0", b"\\x00"))
+    digest.update(f"blob {len(data)}".encode("ascii") + bytes([0]))
     digest.update(data)
     return digest.hexdigest()
 
@@ -38,7 +38,7 @@ def git_blob_hash_bytes(data):
 def git_blob_hash_file(path):
     size = path.stat().st_size
     digest = hashlib.sha1()
-    digest.update(f"blob {size}\\0".encode("ascii").replace(b"\\0", b"\\x00"))
+    digest.update(f"blob {size}".encode("ascii") + bytes([0]))
     with path.open("rb") as stream:
         for block in iter(lambda: stream.read(1024 * 1024), b""):
             digest.update(block)
