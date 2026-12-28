@@ -52,3 +52,29 @@ assert "cron: '13 12 * * *'" in workflow
 assert "cron: '13 13 * * *'" in workflow
 assert 'not_before' in control and control['not_before'] == '2026-12-28T12:13:00Z'
 print('PASS: mandatory PR staging, retry slot, and December 28 release preparation')
+
+# Regression: the 08:13 fallback must never force-overwrite an unmerged
+# candidate staged by the 07:13 run; stale merged branches remain reusable.
+from publish_trial import has_pending_release_candidate
+
+fresh = dict(reserve[0])
+fresh["status"] = "published"
+assert fresh["number"] == 7
+assert has_pending_release_candidate(baseline, baseline + [fresh])
+assert not has_pending_release_candidate(baseline + [fresh], baseline + [fresh])
+assert not has_pending_release_candidate(baseline + [fresh], baseline)
+try:
+    has_pending_release_candidate(baseline, baseline + [fresh, dict(reserve[1], status="published")])
+except RuntimeError as exc:
+    assert "numbers" in str(exc)
+else:
+    raise AssertionError("Multiple new staged releases accepted")
+altered = [dict(e) for e in baseline]
+altered[3] = dict(altered[3], title="Episode four mistakenly replaced")
+try:
+    has_pending_release_candidate(baseline, altered + [fresh])
+except RuntimeError as exc:
+    assert "alters" in str(exc)
+else:
+    raise AssertionError("Pending candidate changed a published episode")
+print("PASS: staged candidate safety across fallback runs and protected episode four")
