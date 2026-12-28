@@ -8,6 +8,8 @@ matching Content-Range for every published episode.
 import json
 import re
 import time
+from datetime import datetime
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
@@ -16,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://udeudeude.github.io/Living-Patterns-Podcast/"
 RANGE = "bytes=0-31"
 ALLOWED_MIME = {"audio/mpeg", "audio/mp3", "application/octet-stream"}
+ITUNES_NS = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 
 
 def verify_once(episodes, origin=ORIGIN, opener=urlopen):
@@ -26,6 +29,7 @@ def verify_once(episodes, origin=ORIGIN, opener=urlopen):
     assert all(1 <= e["number"] <= 16 for e in published), "Episode outside approved bounds"
     expected = [origin + e["audio"] for e in published]
     assert len(set(expected)) == len(expected), "Duplicate published audio URL"
+    by_url = {origin + e["audio"]: e for e in published}
 
     feed_request = Request(
         origin + "feed.xml",
@@ -37,11 +41,29 @@ def verify_once(episodes, origin=ORIGIN, opener=urlopen):
 
     items = rss.findall("./channel/item")
     urls = []
+    enclosure_sizes = {}
     for item in items:
         enclosure = item.find("enclosure")
         assert enclosure is not None, "Podcast item lacks audio enclosure"
         assert enclosure.get("type") == "audio/mpeg", "Unexpected enclosure MIME type"
-        urls.append(enclosure.get("url"))
+        url = enclosure.get("url")
+        urls.append(url)
+        assert url in by_url, "Deployed feed does not match canonical published files"
+        episode = by_url[url]
+        # Do not accept a feed that silently changes a published episode's
+        # identity while retaining its original playable enclosure.
+        assert item.findtext("title") == episode["title"], "Published episode title changed"
+        assert item.findtext("guid") == episode["guid"], "Published episode GUID changed"
+        assert item.findtext("description") == episode["description"], "Published episode description changed"
+        assert item.findtext(f"{{{ITUNES_NS}}}episode") == str(episode["number"]), (
+            "Published podcast episode number changed"
+        )
+        actual_date = parsedate_to_datetime(item.findtext("pubDate"))
+        expected_date = datetime.fromisoformat(episode["published_at"].replace("Z", "+00:00"))
+        assert actual_date == expected_date, "Published episode date changed"
+        length = enclosure.get("length", "")
+        assert length.isdecimal() and int(length) >= 32, "Invalid podcast enclosure byte length"
+        enclosure_sizes[url] = int(length)
     assert len(items) == len(expected), f"Deployed feed has {len(items)}, expected {len(expected)}"
     assert len(set(urls)) == len(urls), "Duplicate audio enclosure in deployed feed"
     assert set(urls) == set(expected), "Deployed feed does not match canonical published files"
@@ -54,6 +76,9 @@ def verify_once(episodes, origin=ORIGIN, opener=urlopen):
             match = re.fullmatch(r"bytes 0-31/([1-9][0-9]*)", content_range)
             assert match and int(match.group(1)) >= 32, (
                 f"Invalid Content-Range {content_range!r}: {url}"
+            )
+            assert int(match.group(1)) == enclosure_sizes[url], (
+                f"Enclosure length differs from served MP3 size: {url}"
             )
             mime = response.headers.get("Content-Type", "").split(";")[0].lower().strip()
             assert mime in ALLOWED_MIME, f"Unexpected audio MIME type {mime!r}: {url}"

@@ -2,14 +2,20 @@
 """Offline regression tests for live podcast publication verification."""
 import io
 import unittest
+from datetime import datetime, timezone
+from email.utils import format_datetime
 from xml.etree import ElementTree as ET
 
-from verify_live_feed import verify_once, ORIGIN
+from verify_live_feed import verify_once, ORIGIN, ITUNES_NS
 
 
 EPISODES = [
-    {"number": 1, "status": "published", "audio": "one.mp3"},
-    {"number": 2, "status": "published", "audio": "two.mp3"},
+    {"number": 1, "status": "published", "audio": "one.mp3", "title": "One",
+     "description": "First reflection", "guid": "living-patterns-one",
+     "published_at": "2026-09-01T12:00:00Z"},
+    {"number": 2, "status": "published", "audio": "two.mp3", "title": "Two",
+     "description": "Second reflection", "guid": "living-patterns-two",
+     "published_at": "2026-09-02T12:00:00Z"},
 ]
 
 
@@ -21,13 +27,38 @@ class FakeResponse(io.BytesIO):
 
 
 def fake_opener(audio_status=206, content_range="bytes 0-31/1234", sample_size=32,
-                feed_urls=None, audio_mime="audio/mpeg"):
+                feed_urls=None, audio_mime="audio/mpeg", title_override=None,
+                guid_override=None, number_override=None, date_override=None,
+                description_override=None, enclosure_length="1234"):
     urls = feed_urls or [ORIGIN + e["audio"] for e in EPISODES]
     root = ET.Element("rss")
     channel = ET.SubElement(root, "channel")
-    for url in urls:
+    for index, url in enumerate(urls):
+        episode = EPISODES[min(index, len(EPISODES) - 1)]
         item = ET.SubElement(channel, "item")
-        ET.SubElement(item, "enclosure", {"url": url, "type": "audio/mpeg"})
+        ET.SubElement(item, "title").text = (
+            title_override if index == 0 and title_override is not None else episode["title"]
+        )
+        ET.SubElement(item, "description").text = (
+            description_override if index == 0 and description_override is not None
+            else episode["description"]
+        )
+        ET.SubElement(item, "guid").text = (
+            guid_override if index == 0 and guid_override is not None else episode["guid"]
+        )
+        ET.SubElement(item, f"{{{ITUNES_NS}}}episode").text = str(
+            number_override if index == 0 and number_override is not None else episode["number"]
+        )
+        ET.SubElement(item, "pubDate").text = (
+            date_override if index == 0 and date_override is not None
+            else format_datetime(
+                datetime.fromisoformat(episode["published_at"].replace("Z", "+00:00")),
+                usegmt=True,
+            )
+        )
+        ET.SubElement(item, "enclosure", {
+            "url": url, "type": "audio/mpeg", "length": enclosure_length
+        })
     feed = ET.tostring(root)
 
     def open_request(request, timeout):
@@ -65,6 +96,31 @@ class LiveFeedVerificationTests(unittest.TestCase):
     def test_stale_feed_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "Deployed feed has"):
             verify_once(EPISODES, opener=fake_opener(feed_urls=[ORIGIN + "one.mp3"]))
+
+    def test_published_title_swap_is_rejected(self):
+        with self.assertRaisesRegex(AssertionError, "title changed"):
+            verify_once(EPISODES, opener=fake_opener(title_override="Replaced"))
+
+    def test_published_guid_swap_is_rejected(self):
+        with self.assertRaisesRegex(AssertionError, "GUID changed"):
+            verify_once(EPISODES, opener=fake_opener(guid_override="recycled-guid"))
+
+    def test_published_number_swap_is_rejected(self):
+        with self.assertRaisesRegex(AssertionError, "episode number changed"):
+            verify_once(EPISODES, opener=fake_opener(number_override=7))
+
+    def test_published_description_swap_is_rejected(self):
+        with self.assertRaisesRegex(AssertionError, "description changed"):
+            verify_once(EPISODES, opener=fake_opener(description_override="Other episode"))
+
+    def test_published_date_swap_is_rejected(self):
+        with self.assertRaisesRegex(AssertionError, "date changed"):
+            verify_once(EPISODES, opener=fake_opener(
+                date_override="Thu, 01 Oct 2026 12:00:00 GMT"))
+
+    def test_mismatched_enclosure_length_is_rejected(self):
+        with self.assertRaisesRegex(AssertionError, "Enclosure length differs"):
+            verify_once(EPISODES, opener=fake_opener(enclosure_length="5000"))
 
     def test_changed_original_audio_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "does not match"):
