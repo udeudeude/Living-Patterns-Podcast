@@ -19,6 +19,10 @@ EPISODES = [
 ]
 
 
+# Synthetic on-disk master prefixes, independent of the fake HTTP server.
+APPROVED_PREFIXES = {"one.mp3": b"x" * 32, "two.mp3": b"x" * 32}
+
+
 class FakeResponse(io.BytesIO):
     def __init__(self, data, status, headers=None):
         super().__init__(data)
@@ -29,7 +33,7 @@ class FakeResponse(io.BytesIO):
 def fake_opener(audio_status=206, content_range="bytes 0-31/1234", sample_size=32,
                 feed_urls=None, audio_mime="audio/mpeg", title_override=None,
                 guid_override=None, number_override=None, date_override=None,
-                description_override=None, enclosure_length="1234"):
+                description_override=None, enclosure_length="1234", sample_byte=b"x"):
     urls = feed_urls or [ORIGIN + e["audio"] for e in EPISODES]
     root = ET.Element("rss")
     channel = ET.SubElement(root, "channel")
@@ -67,7 +71,7 @@ def fake_opener(audio_status=206, content_range="bytes 0-31/1234", sample_size=3
         assert request.get_header("Range") == "bytes=0-31", "Must request 32-byte range"
         assert request.full_url in urls, "Unexpected audio URL"
         return FakeResponse(
-            b"x" * sample_size, audio_status,
+            sample_byte * sample_size, audio_status,
             {"Content-Range": content_range, "Content-Type": audio_mime},
         )
     return open_request
@@ -75,56 +79,63 @@ def fake_opener(audio_status=206, content_range="bytes 0-31/1234", sample_size=3
 
 class LiveFeedVerificationTests(unittest.TestCase):
     def test_genuine_byte_ranges_pass(self):
-        self.assertEqual(verify_once(EPISODES, opener=fake_opener()), 2)
+        self.assertEqual(verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener()), 2)
 
     def test_server_ignoring_range_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "ignored byte range"):
-            verify_once(EPISODES, opener=fake_opener(audio_status=200))
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(audio_status=200))
 
     def test_invalid_content_range_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "Invalid Content-Range"):
-            verify_once(EPISODES, opener=fake_opener(content_range="bytes 1-32/1234"))
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(content_range="bytes 1-32/1234"))
 
     def test_short_audio_range_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "Incorrect audio byte-range"):
-            verify_once(EPISODES, opener=fake_opener(sample_size=16))
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(sample_size=16))
 
     def test_wrong_audio_type_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "Unexpected audio MIME"):
-            verify_once(EPISODES, opener=fake_opener(audio_mime="text/html"))
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(audio_mime="text/html"))
 
     def test_stale_feed_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "Deployed feed has"):
-            verify_once(EPISODES, opener=fake_opener(feed_urls=[ORIGIN + "one.mp3"]))
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(feed_urls=[ORIGIN + "one.mp3"]))
 
     def test_published_title_swap_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "title changed"):
-            verify_once(EPISODES, opener=fake_opener(title_override="Replaced"))
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(title_override="Replaced"))
 
     def test_published_guid_swap_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "GUID changed"):
-            verify_once(EPISODES, opener=fake_opener(guid_override="recycled-guid"))
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(guid_override="recycled-guid"))
 
     def test_published_number_swap_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "episode number changed"):
-            verify_once(EPISODES, opener=fake_opener(number_override=7))
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(number_override=7))
 
     def test_published_description_swap_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "description changed"):
-            verify_once(EPISODES, opener=fake_opener(description_override="Other episode"))
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(description_override="Other episode"))
 
     def test_published_date_swap_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "date changed"):
-            verify_once(EPISODES, opener=fake_opener(
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(
                 date_override="Thu, 01 Oct 2026 12:00:00 GMT"))
+
+    def test_same_length_but_wrong_audio_bytes_is_rejected(self):
+        # Metadata, range handling and file size all agree, but the payload is
+        # not the approved master. The old verifier incorrectly accepted this.
+        with self.assertRaisesRegex(AssertionError, "differs from approved master"):
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES,
+                        opener=fake_opener(sample_byte=b"z"))
 
     def test_mismatched_enclosure_length_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "Enclosure length differs"):
-            verify_once(EPISODES, opener=fake_opener(enclosure_length="5000"))
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(enclosure_length="5000"))
 
     def test_changed_original_audio_is_rejected(self):
         with self.assertRaisesRegex(AssertionError, "does not match"):
-            verify_once(EPISODES, opener=fake_opener(
+            verify_once(EPISODES, local_prefixes=APPROVED_PREFIXES, opener=fake_opener(
                 feed_urls=[ORIGIN + "one.mp3", ORIGIN + "wrong.mp3"]))
 
 
