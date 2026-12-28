@@ -30,5 +30,7 @@ jobs:
         run: python3 scripts/test_release.py
       - name: Reject stale narration, altered provenance or mismatched MP3 masters
         run: python3 scripts/check_trial_provenance.py
+      - name: Regression-test live publication and byte-range checks
+        run: python3 scripts/test_verify_live_feed.py
       - name: Compile scheduled production and publisher
         run: python3 -m py_compile scripts/render_trial.py scripts/publish_trial.py scripts/release_next.py
