@@ -60,7 +60,8 @@ def verify_once(episodes, origin=ORIGIN, opener=urlopen):
         )
         actual_date = parsedate_to_datetime(item.findtext("pubDate"))
         expected_date = datetime.fromisoformat(episode["published_at"].replace("Z", "+00:00"))
-        assert actual_date == expected_date, "Published episode date changed"
+        # RSS dates have whole-second precision; canonical release times can have microseconds.
+        assert actual_date == expected_date.replace(microsecond=0), "Published episode date changed"
         length = enclosure.get("length", "")
         assert length.isdecimal() and int(length) >= 32, "Invalid podcast enclosure byte length"
         enclosure_sizes[url] = int(length)

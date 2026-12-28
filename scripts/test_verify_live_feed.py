@@ -12,7 +12,7 @@ from verify_live_feed import verify_once, ORIGIN, ITUNES_NS
 EPISODES = [
     {"number": 1, "status": "published", "audio": "one.mp3", "title": "One",
      "description": "First reflection", "guid": "living-patterns-one",
-     "published_at": "2026-09-01T12:00:00Z"},
+     "published_at": "2026-09-01T12:00:00.341812Z"},
     {"number": 2, "status": "published", "audio": "two.mp3", "title": "Two",
      "description": "Second reflection", "guid": "living-patterns-two",
      "published_at": "2026-09-02T12:00:00Z"},
