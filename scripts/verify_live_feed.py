@@ -21,7 +21,7 @@ ALLOWED_MIME = {"audio/mpeg", "audio/mp3", "application/octet-stream"}
 ITUNES_NS = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 
 
-def verify_once(episodes, origin=ORIGIN, opener=urlopen):
+def verify_once(episodes, origin=ORIGIN, opener=urlopen, local_prefixes=None):
     """Perform one live check; opener injection permits offline regression tests."""
     published = [e for e in episodes if e.get("status") == "published"]
     assert published, "No published episodes"
@@ -85,6 +85,16 @@ def verify_once(episodes, origin=ORIGIN, opener=urlopen):
             assert mime in ALLOWED_MIME, f"Unexpected audio MIME type {mime!r}: {url}"
             sample = response.read(33)
             assert len(sample) == 32, f"Incorrect audio byte-range length {len(sample)}: {url}"
+            # A valid HTTP 206 and matching size do not prove the host is
+            # serving the approved master. Compare actual streamed bytes.
+            audio_name = by_url[url]["audio"]
+            if local_prefixes is None:
+                with (ROOT / audio_name).open("rb") as master:
+                    approved_prefix = master.read(32)
+            else:
+                approved_prefix = local_prefixes[audio_name]
+            assert len(approved_prefix) == 32, f"Approved MP3 prefix missing: {audio_name}"
+            assert sample == approved_prefix, f"Live MP3 differs from approved master: {url}"
         print("VERIFIED RANGE 0-31", url, flush=True)
     return len(items)
 
