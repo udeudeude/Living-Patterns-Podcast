@@ -89,8 +89,23 @@ def check():
                 f"{prefix}: unapproved narrator or tempo")
         require(master["mix"].get("voice_triggered_ducking_db") == 0,
                 f"{prefix}: ambience ducking is forbidden")
-        require(master["atmosphere"]["key"] == draft["ambience_key"],
-                f"{prefix}: ambience differs from approved selection")
+        ambience_key = draft["ambience_key"]
+        if ambience_key == "no ambience":
+            require(master["atmosphere"].get("key") == "no ambience"
+                    and master["mix"].get("no_added_ambience") is True,
+                    f"{prefix}: intended silence was not preserved")
+        else:
+            library = json.loads((ROOT / "data/atmosphere-library.json").read_text(encoding="utf-8"))
+            approved = {source["key"]: source for source in library["kept_sources"]}
+            require(ambience_key in approved, f"{prefix}: unapproved atmosphere source")
+            source_id = re.search(r"/sounds/(\d+)/", approved[ambience_key]["source_url"])
+            provenance_url = master["atmosphere"].get("download_url", "")
+            require(source_id is not None
+                    and f"/{source_id.group(1)}_" in provenance_url,
+                    f"{prefix}: rendered ambience provenance differs from approved source")
+            require(master["atmosphere"].get("source_start_seconds")
+                    == draft["ambience_start"],
+                    f"{prefix}: ambience source window differs from approved edit")
         asr = master["transcription_check"]
         require(asr["token_similarity"] >= 0.76
                 and asr["recognized_word_count"] >= 0.70 * asr["script_word_count"],
