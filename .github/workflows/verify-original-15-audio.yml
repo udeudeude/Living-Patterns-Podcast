@@ -25,10 +25,14 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: Install independent MP3 decoder
+      - name: Find or install independent MP3 decoder
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg
+          if command -v ffprobe && command -v ffmpeg; then
+            ffprobe -version | head -n 1
+          else
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
       - name: Check original E15 exact text, 29 scored phrases and SHA-pinned master
         run: python3 scripts/check_original_15_asset.py
       - name: Decode the full E15 MP3 and measure real audio levels
