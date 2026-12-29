@@ -1,0 +1,29 @@
+name: Preserve approved episode 9 wording
+on:
+  pull_request:
+    paths:
+      - "drafts/editorial-rebuild-09.md"
+      - "production/episode-09-performance-score.json"
+      - "scripts/test_approved_09_score.py"
+      - ".github/workflows/verify-approved-09.yml"
+  push:
+    branches: [main]
+    paths:
+      - "drafts/editorial-rebuild-09.md"
+      - "production/episode-09-performance-score.json"
+      - "scripts/test_approved_09_score.py"
+      - ".github/workflows/verify-approved-09.yml"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate exact approved original episode 9 prose and timing
+        run: python3 scripts/test_approved_09_score.py
+      - name: Preserve published masters and existing validated episode 8
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/build.py --check
