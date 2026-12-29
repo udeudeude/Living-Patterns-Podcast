@@ -1,0 +1,204 @@
+{
+  "episode": 10,
+  "status": "internal_editorial_candidate_unpublished_no_audio_authorized",
+  "source_file": "drafts/editorial-rebuild-10.md",
+  "source_blob_sha": "5600e15eb276afda114c35e382cd6e99e11c91ff",
+  "narrator": "bm_george",
+  "target_speed": 0.78,
+  "pre_roll_seconds": 0.65,
+  "direction": "Observe two chairs physically moving before making the social discovery. The leap is from matching objects to freedom to change one's participation. Underplay the language of belonging; let physical examples do the work. Use pauses for reorientation and contrast, never an even rhythm. No alternate or rejected source. Any mixed audio must use only approved licensed ambience at a fixed very low gain, without ducking.",
+  "segments": [
+    {
+      "text": "Let the chairs disagree.",
+      "role": "title",
+      "pause_after_seconds": 2.25,
+      "reason": "Allow the unusual idea of disagreement between chairs to land before the opening scene."
+    },
+    {
+      "text": "At the end of dinner, someone turns a dining chair sideways and leans an arm across its back.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.3,
+      "reason": "Give the listener time to picture a chair being turned, not a set of abstract furniture."
+    },
+    {
+      "text": "Another person leaves the table for the deeper chair near the wall.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.35,
+      "reason": "Second person changes seats; allow the camera to move across the room."
+    },
+    {
+      "text": "Nothing has been announced, but the furniture has begun to register a change of occasion.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.5,
+      "reason": "Withhold the reveal briefly: furniture registers an unannounced change."
+    },
+    {
+      "text": "Eating together required people to face the same centre.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 0.95,
+      "reason": "The dining-table premise is simple and should not be weighed down."
+    },
+    {
+      "text": "Conversation no longer does.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 3.9,
+      "reason": "A short counterpoint opens the room outward; leave a long transition."
+    },
+    {
+      "text": "Matching chairs make sense around a table.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.05,
+      "reason": "Admit that uniformity can be appropriate; avoid a false universal rule."
+    },
+    {
+      "text": "They allow a shared activity to proceed without much negotiation.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.2,
+      "reason": "One activity and little negotiation form the reason, spoken evenly."
+    },
+    {
+      "text": "Trouble starts when the logic of a matching set becomes the logic of an entire room.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.5,
+      "reason": "Mark the precise place where a useful order becomes a constraint."
+    },
+    {
+      "text": "A tall stool permits a passing remark without a commitment to stay.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.15,
+      "reason": "Visualize the upright temporary seat without caricaturing its user."
+    },
+    {
+      "text": "A low, soft chair lets somebody settle into listening.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.3,
+      "reason": "Make listening in the deep chair audible as a contrasting posture."
+    },
+    {
+      "text": "A firm chair with arms can make standing again easier.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.4,
+      "reason": "A concrete accessibility accommodation, with no moralizing."
+    },
+    {
+      "text": "And the same person may want all three before the evening is over.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 3.7,
+      "reason": "The same person changes needs: this is the reversal of fixed character types."
+    },
+    {
+      "text": "These differences are easy to dismiss as variations in taste.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1,
+      "reason": "Lead with the conventional interpretation of furniture variety."
+    },
+    {
+      "text": "Yet furniture does more than accommodate bodies.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 0.9,
+      "reason": "Push beyond taste to bodily participation immediately."
+    },
+    {
+      "text": "It proposes a posture, and a posture can change the terms of an encounter: who can turn toward whom, who feels able to linger, who can withdraw a little without leaving.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 2.05,
+      "reason": "This long sentence contains three distinct kinds of social freedom; allow its cadence to register."
+    },
+    {
+      "text": "The difference between a stool and an armchair is not simply how comfortable they are.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.35,
+      "reason": "Set up a seeming ergonomic explanation before overturning it."
+    },
+    {
+      "text": "Each allows a different degree of belonging to the gathering.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 4,
+      "reason": "Leave the distinction of belonging available for quiet thought."
+    },
+    {
+      "text": "An orderly row is useful when everybody needs to face one direction.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.3,
+      "reason": "Qualify the argument honestly: rows have an essential purpose."
+    },
+    {
+      "text": "Elsewhere it may ask everyone to accept the same relation to the room.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.15,
+      "reason": "Move to occasions without a single objective."
+    },
+    {
+      "text": "We notice the failure when a visitor brings in a chair from the kitchen, turns a seat away from the television, or settles onto the floor instead.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 2.1,
+      "reason": "Three ordinary improvised corrections accumulate; the scene should sound observed."
+    },
+    {
+      "text": "These small improvisations are often tidied away afterward.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.25,
+      "reason": "A quiet action of re-tidying, not an accusation."
+    },
+    {
+      "text": "But they may be the most accurate account of what the room was missing.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.7,
+      "reason": "The central discovery: 'mess' is evidence of missing affordances."
+    },
+    {
+      "text": "A room with several kinds of chair leaves its occupants free to change their minds.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 4.35,
+      "reason": "The final sentence lets the occupants rather than the objects decide."
+    },
+    {
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "pause_after_seconds": 2.2,
+      "reason": "Move from the conceptual discovery into the listener's own gathering."
+    },
+    {
+      "text": "At the next gathering that lasts longer than expected, notice which chairs people move, exchange, or avoid once the occasion becomes informal.",
+      "role": "practice",
+      "pause_after_seconds": 1.6,
+      "reason": "Allow time to remember an informal gathering and its chair movements."
+    },
+    {
+      "text": "What do their small corrections make possible?",
+      "role": "practice",
+      "pause_after_seconds": 4.25,
+      "reason": "End with the open question, not a performed conclusion."
+    }
+  ],
+  "quality_checks": [
+    "Confirm every sentence against the pinned source blob and every programmed pause against this score before synthesizing.",
+    "Do not use old pilot-ten.json content for episode 10; its 'living centers' draft is rejected.",
+    "Independently transcribe the final MP3 and verify exact narration and decoded format, loudness, ambience license and immutable earlier episodes.",
+    "Perform an actual listening review of syntax, stress, pauses and ambience before any episode 10 release.",
+    "Never enable withdrawn batch publishing or publish episode 10 before episodes 8 and 9."
+  ]
+}
