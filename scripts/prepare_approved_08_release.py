@@ -40,7 +40,7 @@ def prepare(now=None):
     if previous.astimezone(EASTERN).date() >= now_utc.astimezone(EASTERN).date():
         print("SKIP: a release already occurred this Eastern calendar day")
         return False
-    if now_utc < datetime(2026, 12, 30, 12, 0, tzinfo=timezone.utc):
+    if now_utc < datetime(2026, 12, 30, 12, 13, tzinfo=timezone.utc):
         print("SKIP: episode 8 must not be published on December 29")
         return False
 
