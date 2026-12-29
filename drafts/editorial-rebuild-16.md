@@ -6,7 +6,7 @@
 
 ## Reflection
 
-In January, the pear tree beside the footpath looks like an odd choice for a public square. Its branches are bare, and there is nothing under it but a patch of dark grass. Someone new to the neighborhood might pass without knowing why it stands on common ground instead of in a private garden. In late summer, a small sign appears on the fence: PEARS READY. People arrive with baskets, and the path smells faintly of fruit. The tree has changed the calendar of the place.
+In January, the pear tree beside the footpath looks like an odd choice for a public square. Its branches are bare, and there is nothing under it but a patch of dark grass. Someone new to the neighborhood might pass without knowing why it stands on common ground instead of in a private garden. In late summer, a small sign appears on the fence: Pears ready to pick. People arrive with baskets, and the path smells faintly of fruit. The tree has changed the calendar of the place.
 
 The pears are not quite gifts that arrive unaided. Someone checked the branches in winter, and someone noticed when the first fruit began to fall. Others bring a ladder, share the picking, and clear the bruised pears before the path becomes slippery. A neighbor writes the sign so nobody has to guess whether the harvest is welcome. In spring the tree seemed to be doing everything itself. By autumn, its fruit reveals a quiet arrangement among people.
 
