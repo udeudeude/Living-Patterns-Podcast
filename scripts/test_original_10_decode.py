@@ -37,8 +37,8 @@ execute(["ffmpeg", "-hide_banner", "-loglevel", "error", "-xerror",
 
 
 def volume(args):
-    output = execute(["ffmpeg", "-hide_banner", "-nostats", "-i", str(MP3),
-                      *args, "-af", "volumedetect", "-f", "null", "-"])
+    output = execute(["ffmpeg", "-hide_banner", "-nostats", *args, "-i", str(MP3),
+                      "-af", "volumedetect", "-f", "null", "-"])
     match = re.search(r"mean_volume:\s*(-?[0-9.]+) dB", output.stderr)
     assert match, "No measured waveform volume"
     return float(match.group(1))
