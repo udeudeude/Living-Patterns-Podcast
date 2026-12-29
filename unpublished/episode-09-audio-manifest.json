@@ -1,0 +1,277 @@
+{
+  "number": 9,
+  "title": "Let Privacy Arrive Gradually",
+  "audio_status": "machine_checked_mixed_candidate_needs_listening",
+  "publication": "NOT AUTHORIZED BY THIS WORKFLOW",
+  "original_script_blob_sha": "e1076829e269359948e8b8646f8957db45ac3789",
+  "pause_score_blob_sha": "639def4fba4e38217b0644b0939d9732f6cdece3",
+  "audio_sha256": "5a1cc18bc8bbe6f15573d9be1b7281f18b50738b0efd9359bc7c9066d9d38442",
+  "size_bytes": 3417277,
+  "duration_seconds": 213.5,
+  "narrator": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "segments": [
+    {
+      "index": 0,
+      "text": "Let Privacy Arrive Gradually.",
+      "role": "title",
+      "start_seconds": 0.65,
+      "duration_seconds": 3.8,
+      "following_pause_seconds": 2.35,
+      "editorial_reason": "Title is a gentle invitation; allow the word gradually to establish the temporal lens.",
+      "chunks": 1
+    },
+    {
+      "index": 1,
+      "text": "Privacy is rarely a door alone.",
+      "role": "reflection",
+      "start_seconds": 6.8,
+      "duration_seconds": 4.3,
+      "following_pause_seconds": 1.15,
+      "editorial_reason": "Opening negates the obvious door-as-privacy assumption, then keeps moving.",
+      "chunks": 1
+    },
+    {
+      "index": 2,
+      "text": "A closed room immediately beside a busy entrance can feel less private than a chair half-sheltered at the far end of a shared space.",
+      "role": "reflection",
+      "start_seconds": 12.25,
+      "duration_seconds": 12.475,
+      "following_pause_seconds": 1.65,
+      "editorial_reason": "A private room versus a screened chair is an extended contrast; let both locations appear.",
+      "chunks": 1
+    },
+    {
+      "index": 3,
+      "text": "Our sense of exposure changes before we cross any obvious boundary.",
+      "role": "reflection",
+      "start_seconds": 26.375,
+      "duration_seconds": 7.1,
+      "following_pause_seconds": 1.15,
+      "editorial_reason": "A quiet generalization links the initial contradiction to movement.",
+      "chunks": 1
+    },
+    {
+      "index": 4,
+      "text": "A turn in a passage, a change of light, or the quieting of footsteps can tell us that we are moving closer to something personal.",
+      "role": "reflection",
+      "start_seconds": 34.625,
+      "duration_seconds": 11.65,
+      "following_pause_seconds": 3.7,
+      "editorial_reason": "A turn, changing light and softer footsteps need enough room to become a lived journey.",
+      "chunks": 1
+    },
+    {
+      "index": 5,
+      "text": "A hospitable place often has several degrees of welcome.",
+      "role": "reflection",
+      "start_seconds": 49.975,
+      "duration_seconds": 6.0,
+      "following_pause_seconds": 1.2,
+      "editorial_reason": "Make the scale of welcome vivid without presenting it as a rule.",
+      "chunks": 1
+    },
+    {
+      "index": 6,
+      "text": "There may be a porch where anyone can pause, a room where visitors are received, a kitchen into which friends drift, and a corner where conversation becomes quieter.",
+      "role": "reflection",
+      "start_seconds": 57.175,
+      "duration_seconds": 14.275,
+      "following_pause_seconds": 1.85,
+      "editorial_reason": "Allow porch, visitor room, kitchen and quieter corner to unfold as a gradual route.",
+      "chunks": 1
+    },
+    {
+      "index": 7,
+      "text": "These do not need to be separated by locks.",
+      "role": "reflection",
+      "start_seconds": 73.3,
+      "duration_seconds": 4.625,
+      "following_pause_seconds": 0.85,
+      "editorial_reason": "Short denial of locks: do not perform or moralize the sentence.",
+      "chunks": 1
+    },
+    {
+      "index": 8,
+      "text": "Their arrangement makes different kinds of closeness possible without requiring anyone to announce the rules.",
+      "role": "reflection",
+      "start_seconds": 78.775,
+      "duration_seconds": 9.8,
+      "following_pause_seconds": 3.85,
+      "editorial_reason": "The human benefit of a graded sequence, preserved before the counterexample.",
+      "chunks": 1
+    },
+    {
+      "index": 9,
+      "text": "When the order is confused, ordinary encounters become difficult.",
+      "role": "reflection",
+      "start_seconds": 92.425,
+      "duration_seconds": 6.525,
+      "following_pause_seconds": 1,
+      "editorial_reason": "A clear turn toward failure, stated with restraint.",
+      "chunks": 1
+    },
+    {
+      "index": 10,
+      "text": "A visitor may arrive directly in the middle of a household's private life.",
+      "role": "reflection",
+      "start_seconds": 99.95,
+      "duration_seconds": 7.375,
+      "following_pause_seconds": 1.25,
+      "editorial_reason": "The visitor is accidentally intrusive; stress the arrangement rather than assigning blame.",
+      "chunks": 1
+    },
+    {
+      "index": 11,
+      "text": "Someone seeking a moment alone may have to cross the busiest room to reach it.",
+      "role": "reflection",
+      "start_seconds": 108.575,
+      "duration_seconds": 7.45,
+      "following_pause_seconds": 1.4,
+      "editorial_reason": "A person alone must cross the loud centre: another concrete spatial reversal.",
+      "chunks": 1
+    },
+    {
+      "index": 12,
+      "text": "Privacy then depends on a series of refusals: not here, not now, please leave.",
+      "role": "reflection",
+      "start_seconds": 117.425,
+      "duration_seconds": 8.5,
+      "following_pause_seconds": 1.75,
+      "editorial_reason": "Each refusal is socially costly; let the list 'not here, not now, please leave' remain audible.",
+      "chunks": 1
+    },
+    {
+      "index": 13,
+      "text": "The place has failed to offer a gentler way of making distinctions.",
+      "role": "reflection",
+      "start_seconds": 127.675,
+      "duration_seconds": 6.675,
+      "following_pause_seconds": 4,
+      "editorial_reason": "Pause at the central claim: architectural layout has forced interpersonal exclusion.",
+      "chunks": 1
+    },
+    {
+      "index": 14,
+      "text": "Something similar occurs in conversation.",
+      "role": "reflection",
+      "start_seconds": 138.35,
+      "duration_seconds": 4.9,
+      "following_pause_seconds": 0.85,
+      "editorial_reason": "Move from architecture into conversation quietly, without sounding like a lecture.",
+      "chunks": 1
+    },
+    {
+      "index": 15,
+      "text": "A difficult confidence seldom begins with the most private thought.",
+      "role": "reflection",
+      "start_seconds": 144.1,
+      "duration_seconds": 6.4,
+      "following_pause_seconds": 1.4,
+      "editorial_reason": "The difficult confidence approaches slowly; slow only at the idea of trust.",
+      "chunks": 1
+    },
+    {
+      "index": 16,
+      "text": "People approach it through smaller exchanges, testing whether attention and trust are present.",
+      "role": "reflection",
+      "start_seconds": 151.9,
+      "duration_seconds": 8.6,
+      "following_pause_seconds": 1.5,
+      "editorial_reason": "The exchanges are tests, not drama; permit recognition.",
+      "chunks": 1
+    },
+    {
+      "index": 17,
+      "text": "We need the freedom both to come closer and to stop where we are.",
+      "role": "reflection",
+      "start_seconds": 162.0,
+      "duration_seconds": 6.1,
+      "following_pause_seconds": 1.55,
+      "editorial_reason": "Freedom to approach and stop is the episode's ethical and perceptual discovery.",
+      "chunks": 1
+    },
+    {
+      "index": 18,
+      "text": "A good sequence of places can offer the same freedom without words.",
+      "role": "reflection",
+      "start_seconds": 169.65,
+      "duration_seconds": 6.925,
+      "following_pause_seconds": 4.2,
+      "editorial_reason": "Final bridge between spatial form and speech; allow its paradox to settle.",
+      "chunks": 1
+    },
+    {
+      "index": 19,
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "start_seconds": 180.775,
+      "duration_seconds": 3.75,
+      "following_pause_seconds": 2.25,
+      "editorial_reason": "The ending is an exploration to attempt, not a demand to improve the house.",
+      "chunks": 1
+    },
+    {
+      "index": 20,
+      "text": "Notice the journey from the most public to the most private part of a familiar place.",
+      "role": "practice",
+      "start_seconds": 186.775,
+      "duration_seconds": 8.025,
+      "following_pause_seconds": 1.65,
+      "editorial_reason": "Give the journey through a familiar place time to appear in the mind.",
+      "chunks": 1
+    },
+    {
+      "index": 21,
+      "text": "Where can someone pause, join in, or quietly withdraw?",
+      "role": "practice",
+      "start_seconds": 196.45,
+      "duration_seconds": 5.725,
+      "following_pause_seconds": 1.85,
+      "editorial_reason": "An intermediate question about joining, pausing and withdrawing should stay open.",
+      "chunks": 1
+    },
+    {
+      "index": 22,
+      "text": "Which of those choices has the arrangement forgotten?",
+      "role": "practice",
+      "start_seconds": 204.025,
+      "duration_seconds": 5.175,
+      "following_pause_seconds": 4.3,
+      "editorial_reason": "Leave the final challenge hanging as a question rather than delivering a moral.",
+      "chunks": 1
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/849/849799_8927930-hq.mp3",
+    "sha256": "e4f6e5a63a1cd87ec6eba3ee62a01e204f6ba7a7494e398cbe94d6bdf95a26ed",
+    "seconds": 52.776,
+    "source_rms": 0.019533312565673765,
+    "looped": true,
+    "source_start_seconds": 5,
+    "key": "awning-rain",
+    "label": "Light rain on an awning",
+    "creator": "prtsfr",
+    "source_url": "https://freesound.org/people/prtsfr/sounds/849799/",
+    "license": "CC0",
+    "license_url": null
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -58.0,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 0.06261832,
+    "background_mixed_rms_dbfs": -58.04,
+    "narration_peak": 0.488,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 287,
+    "script_word_count": 288,
+    "token_similarity": 0.9983,
+    "transcription_sha256": "2ba6e58a2f3f7236a61eb68fab7afa57837a19cd7f4b5c65da0c1f4d4d907da2",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "caveat": "Automated transcription does not replace an attentive listening review."
+}

@@ -1,0 +1,57 @@
+name: Build approved Episode 9 private master only
+on:
+  push:
+    branches: [prepare-approved-09-audio-20261229]
+    paths:
+      - "scripts/render_approved_09.py"
+      - ".github/workflows/render-approved-09.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: living-patterns-approved-09-private-audio
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install approved synthesizer and independent transcript checker
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install "kokoro==0.9.4" "misaki[en]" "transformers>=4.44,<5" "faster-whisper==1.2.1" soundfile numpy
+      - name: Reverify original approved manuscript before any sound
+        run: |
+          python3 scripts/test_approved_09_score.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_original_six.py
+      - name: Render exactly 23 approved utterances and independently check transcription
+        run: python3 scripts/render_approved_09.py
+      - name: Verify candidate is unpublished and earlier episodes remain immutable
+        run: |
+          python3 scripts/build.py --check
+          python3 scripts/test_approved_09_score.py
+          git diff --exit-code -- data/episodes.json feed.xml preview-feed.xml data/release-control.json data/release-ready.json
+      - name: Commit private audio and manifest only to the isolated unprotected branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- unpublished/episode-09-let-privacy-arrive-gradually.mp3 unpublished/episode-09-audio-manifest.json
+          git commit -m 'Stage exact user-approved Episode 9 narration as unpublished candidate'
+          git push origin HEAD:refs/heads/prepare-approved-09-audio-20261229
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: approved-episode-09-private-audio-check
+          path: |
+            unpublished/episode-09-audio-manifest.json
+            unpublished/episode-09-let-privacy-arrive-gradually.mp3
+          if-no-files-found: ignore
