@@ -61,6 +61,20 @@ def main():
     assert OUTPUT.stat().st_size > 1000000
     expected = " ".join(segment["text"] for segment in score["segments"])
     transcript = transcribe_and_verify(OUTPUT, expected)
+    print("E12 WORD-LEVEL INDEPENDENT QA:", json.dumps(transcript), flush=True)
+    if transcript["token_similarity"] < 0.985:
+        # Keep the threshold strict: diagnose the independent recognizer's
+        # substitutions before choosing any editorial or vocal repair.
+        from faster_whisper import WhisperModel
+        raw = invoke(["ffmpeg","-v","error","-i",str(OUTPUT),
+                      "-ar","16000","-ac","1","-f","f32le","pipe:1"])
+        wave = np.frombuffer(raw, dtype="<f4")
+        segments_asr, _ = WhisperModel("base.en", device="cpu", compute_type="int8").transcribe(
+            wave, beam_size=5, language="en", vad_filter=False,
+            condition_on_previous_text=False)
+        print("E12 EXPECTED ORIGINAL:", expected, flush=True)
+        print("E12 INDEPENDENT RECOGNITION:",
+              " ".join(z.text.strip() for z in segments_asr), flush=True)
     assert transcript["token_similarity"] >= 0.985, "Original E12 narration diverges"
     record = {
         "number": 12, "title": "Neighbors in time",
