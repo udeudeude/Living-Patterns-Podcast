@@ -7,7 +7,7 @@ from pathlib import Path
 from test_episode_15_score import check as check_editorial, extract
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "drafts/editorial-rebuild-16.md"
+SCRIPT = ROOT / "drafts/editorial-rebuild-15.md"
 SCORE = ROOT / "production/episode-15-performance-score.json"
 MP3 = ROOT / "unpublished/episode-15-a-way-through-without-a-demand.mp3"
 MANIFEST = ROOT / "unpublished/episode-15-audio-manifest.json"
