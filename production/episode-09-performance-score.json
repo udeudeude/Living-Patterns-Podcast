@@ -1,0 +1,175 @@
+{
+  "episode": 9,
+  "status": "user_approved_exact_spoken_manuscript_restored_audio_unpublished",
+  "source_file": "drafts/editorial-rebuild-09.md",
+  "source_blob_sha": "e1076829e269359948e8b8646f8957db45ac3789",
+  "narrator": "bm_george",
+  "target_speed": 0.78,
+  "pre_roll_seconds": 0.65,
+  "direction": "Exact text must not be revised during synthesis. Preserve intimacy rather than whispering: speech is warm and attentive, unhurried but not uniformly slow. Pronounce British place/social terms naturally. Consider a barely perceptible approved room tone or intentional near-silence; ambient bed stays fixed through pauses with no speech ducking. Do not confuse this with the obsolete 'Give a visit somewhere to stop' episode.",
+  "segments": [
+    {
+      "text": "Let Privacy Arrive Gradually.",
+      "role": "title",
+      "pause_after_seconds": 2.35,
+      "reason": "Title is a gentle invitation; allow the word gradually to establish the temporal lens."
+    },
+    {
+      "text": "Privacy is rarely a door alone.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.15,
+      "reason": "Opening negates the obvious door-as-privacy assumption, then keeps moving."
+    },
+    {
+      "text": "A closed room immediately beside a busy entrance can feel less private than a chair half-sheltered at the far end of a shared space.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.65,
+      "reason": "A private room versus a screened chair is an extended contrast; let both locations appear."
+    },
+    {
+      "text": "Our sense of exposure changes before we cross any obvious boundary.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.15,
+      "reason": "A quiet generalization links the initial contradiction to movement."
+    },
+    {
+      "text": "A turn in a passage, a change of light, or the quieting of footsteps can tell us that we are moving closer to something personal.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 3.7,
+      "reason": "A turn, changing light and softer footsteps need enough room to become a lived journey."
+    },
+    {
+      "text": "A hospitable place often has several degrees of welcome.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.2,
+      "reason": "Make the scale of welcome vivid without presenting it as a rule."
+    },
+    {
+      "text": "There may be a porch where anyone can pause, a room where visitors are received, a kitchen into which friends drift, and a corner where conversation becomes quieter.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.85,
+      "reason": "Allow porch, visitor room, kitchen and quieter corner to unfold as a gradual route."
+    },
+    {
+      "text": "These do not need to be separated by locks.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 0.85,
+      "reason": "Short denial of locks: do not perform or moralize the sentence."
+    },
+    {
+      "text": "Their arrangement makes different kinds of closeness possible without requiring anyone to announce the rules.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 3.85,
+      "reason": "The human benefit of a graded sequence, preserved before the counterexample."
+    },
+    {
+      "text": "When the order is confused, ordinary encounters become difficult.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1,
+      "reason": "A clear turn toward failure, stated with restraint."
+    },
+    {
+      "text": "A visitor may arrive directly in the middle of a household's private life.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.25,
+      "reason": "The visitor is accidentally intrusive; stress the arrangement rather than assigning blame."
+    },
+    {
+      "text": "Someone seeking a moment alone may have to cross the busiest room to reach it.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.4,
+      "reason": "A person alone must cross the loud centre: another concrete spatial reversal."
+    },
+    {
+      "text": "Privacy then depends on a series of refusals: not here, not now, please leave.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.75,
+      "reason": "Each refusal is socially costly; let the list 'not here, not now, please leave' remain audible."
+    },
+    {
+      "text": "The place has failed to offer a gentler way of making distinctions.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 4,
+      "reason": "Pause at the central claim: architectural layout has forced interpersonal exclusion."
+    },
+    {
+      "text": "Something similar occurs in conversation.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 0.85,
+      "reason": "Move from architecture into conversation quietly, without sounding like a lecture."
+    },
+    {
+      "text": "A difficult confidence seldom begins with the most private thought.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.4,
+      "reason": "The difficult confidence approaches slowly; slow only at the idea of trust."
+    },
+    {
+      "text": "People approach it through smaller exchanges, testing whether attention and trust are present.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.5,
+      "reason": "The exchanges are tests, not drama; permit recognition."
+    },
+    {
+      "text": "We need the freedom both to come closer and to stop where we are.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.55,
+      "reason": "Freedom to approach and stop is the episode's ethical and perceptual discovery."
+    },
+    {
+      "text": "A good sequence of places can offer the same freedom without words.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 4.2,
+      "reason": "Final bridge between spatial form and speech; allow its paradox to settle."
+    },
+    {
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "pause_after_seconds": 2.25,
+      "reason": "The ending is an exploration to attempt, not a demand to improve the house."
+    },
+    {
+      "text": "Notice the journey from the most public to the most private part of a familiar place.",
+      "role": "practice",
+      "pause_after_seconds": 1.65,
+      "reason": "Give the journey through a familiar place time to appear in the mind."
+    },
+    {
+      "text": "Where can someone pause, join in, or quietly withdraw?",
+      "role": "practice",
+      "pause_after_seconds": 1.85,
+      "reason": "An intermediate question about joining, pausing and withdrawing should stay open."
+    },
+    {
+      "text": "Which of those choices has the arrangement forgotten?",
+      "role": "practice",
+      "pause_after_seconds": 4.3,
+      "reason": "Leave the final challenge hanging as a question rather than delivering a moral."
+    }
+  ],
+  "quality_checks": [
+    "Compare every scored sentence and source blob to the preserved user-approved four paragraphs and closing invitation.",
+    "Do not synthesize from or publish old pilot-ten.json episode 9 reserve.",
+    "Render only with British Kokoro bm_george at 0.78 and confirm exact phrase-level transcript via independent speech recognition and attentive review.",
+    "Keep ambience low, licensed, and fixed-gain, with no voice-triggered ducking, then verify MP3 decode and byte identity.",
+    "Do not publish before confirmed episode 8 publication and the Eastern-calendar-day and 20-hour spacing gates."
+  ]
+}
