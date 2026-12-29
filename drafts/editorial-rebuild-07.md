@@ -12,13 +12,13 @@ A staircase carries us between rooms. For a moment, this one also tells us where
 
 Upstairs, the ridge is out of sight, but you could still point toward it. The room is unchanged. Yet the wall facing the hills is no longer merely where your sight stops. Beyond it the land rises. The view has gone, but the room has acquired a bearing.
 
-Such a glimpse need not be beautiful. A road disappearing behind another house, or the crown of a familiar tree, can give us our bearings. A picture of those things might brighten a landing; it could not, by itself, locate that landing in the world. A room has one size on a floor plan, yet in experience it can reach farther. We inhabit not only what is enclosed, but something of what we know lies outside.
+The glimpse need not be beautiful. Through a gap between buildings, you might see a railway bridge or the crown of a tree. Later, as you sit in a room where neither is visible, a train may cross that bridge, or the tree may bend in a wind you cannot feel. The glimpse has not merely given you a picture to remember. It has told you where something is happening, even while you are elsewhere.
 
 ## Ending
 
 **Here's a small practice to try.**
 
-After passing a window with a distant view, walk somewhere that hides it. Without looking back, point toward what you saw. Notice whether the room seems to have shifted, though nothing in it has moved.
+After passing a window with a view, go somewhere that hides it. Which wall faces what you saw? What might be happening in that direction now, while you cannot see?
 
 ## Concept note (not spoken)
 
@@ -26,11 +26,10 @@ Christopher Alexander and collaborators, *A Pattern Language* (1977), pattern 13
 
 ## Critical editorial record (not spoken)
 
-- The rejected historical book-report episode 7 and earlier replacement subjects "Let a good plan change" and "Let the chairs be different" failed because of exposition or overlap with published episodes 1, 4, and 6.
-- This pass challenges the previous draft's abstract "every room has two shapes" thesis and removes repeated accounts of imagined skies and surroundings. Instead the essay makes a testable, consequential distinction between *depiction* and *orientation*: a picture can show the same scene but, on its own, does not tell us where the surrounding place actually lies.
-- It also introduces an ordinary, possibly unattractive glimpse as a counterexample, preventing the essay from becoming a mere celebration of picturesque windows. The closing physical experiment is meant to produce a felt change in spatial perception instead of asking the listener to endorse the thesis. A second close read tightened the two concluding paragraphs by removing explanations already implied by the stair, the wall, and the remembered direction.
-- Remaining literary question: the closing paragraph may still explain too much. Any next revision should cut or change an actual weak sentence, not chase a word target or replace a strong idea just for novelty.
-
+- Earlier rejected drafts duplicated the established ideas of published episodes 1, 4 and 6. The revised premise remains situated in *Zen View* but concerns the orientation and continuing surroundings of a room after the brief view is lost.
+- Re-reading the original six showed that this essay's strongest move is concrete: a ridge glimpsed on the stairs changes how an upstairs room is understood without changing its dimensions.
+- The previous fourth paragraph belabored a distinction with a photograph that was too easily defeated by counterexamples. The replacement lets an ordinary railway bridge or tree continue beyond our attention, moving from orientation alone to unobserved life. The new practice asks an actual question instead of prescribing the experience the listener is supposed to have.
+- Remaining risk: an attractive but still modest intellectual claim. No recording or publication is authorized; do not turn coherence or a word count into a quality verdict.
 ## Editorial status
 
 UNPUBLISHED / UNRECORDED / NOT APPROVED. Episode 8 and later drafts remain frozen pending the suitability of episode 7. Do not alter the original six or the public feed.
