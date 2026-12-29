@@ -1,7 +1,7 @@
-name: Prepare original episode 11 for protected-main review
+name: Prepare original episode 12 for protected-main review
 on:
   schedule:
-    # 07:13/08:13 Eastern Jan 3 2027 or later; E10 must actually be live.
+    # 07:13/08:13 Eastern Jan 3 2027 or later; E11 must actually be live.
     - cron: '13 12 * * *'
     - cron: '13 13 * * *'
   workflow_dispatch:
@@ -22,7 +22,7 @@ jobs:
           persist-credentials: true
       - name: Pin original E12 script, bespoke score and exact private narration bytes
         run: python3 scripts/check_original_12_asset.py
-      - name: Require E10 published and >=20h/new Eastern date before E12 staging
+      - name: Require E11 published and >=20h/new Eastern date before E12 staging
         run: python3 scripts/prepare_original_12_release.py
       - name: Commit only E12 separate stage branch; no automatic publication
         run: |
@@ -37,7 +37,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- data/episodes.json feed.xml preview-feed.xml index.html
-          git add -- 20??-??-??-11-neighbors-in-time-spacious-v4.mp3
+          git add -- 20??-??-??-12-neighbors-in-time-spacious-v4.mp3
           git commit -m 'Stage exact original E12 for independently reviewed protected-main PR'
           git fetch origin main
           git rebase origin/main
