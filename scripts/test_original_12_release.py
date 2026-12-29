@@ -59,7 +59,7 @@ assert prepare(due) is True, "E12 did not stage after a lawful E11/day/gap"
 after = json.loads(data_path.read_text())
 assert len(after) == 12 and after[:11] == before_e12
 episode = after[11]
-assert episode["number"] == 11 and episode["title"] == script["title"]
+assert episode["number"] == 12 and episode["title"] == script["title"]
 assert episode["reflection"] == script["reflection"]
 assert episode["ending_label"] == script["ending_label"]
 assert episode["ending"] == script["ending"]
