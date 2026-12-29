@@ -2,32 +2,32 @@
 
 **Working title:** Let the chairs be different
 
-**Description:** The appearance of equality can conceal how differently bodies and moods inhabit a room. Good places offer different ways to belong to the same gathering.
+**Description:** A gathering changes its shape while people remain together. A room should allow more than one kind of attention and more than one way of staying.
 
 ## Reflection
 
-A chair proposes a way to be present. A hard upright seat invites attention; a deep armchair allows the body to withdraw a little, even while its occupant keeps listening. A stool holds someone lightly, ready to rise. None is necessarily the best chair. Yet when we arrange a room for company, we often choose one chair and repeat it until the room looks orderly.
+A chair proposes a way of staying. A stool leaves the body poised for departure; an upright chair makes it easy to lean toward another person; a deep armchair allows listening without display. The same person may want all three before an evening is over. Yet a room arranged for company often contains twelve copies of one chair, as though being together were a single activity.
 
-Twelve matching chairs around a table appear fair. No guest has been favoured. But the chairs do not receive twelve identical people. Someone's feet barely touch the floor; someone with an aching back sits too far from its support. One person leans forward, wanting to speak; another wants the freedom to be quiet without appearing absent. The furniture treats them alike, and they spend the evening correcting it with their bodies.
+An evening isn't one gathering, even when nobody leaves. At first everyone talks. Later two people lean close; somebody withdraws into listening; another remains nearby, occupied with their hands. Furniture can support these changes, or make them awkward. A person sitting in a chair that demands alertness may look inattentive the moment they relax. The room has offered no comfortable way to be present quietly.
 
-Variety is not a cure by itself. A soft chair reserved for the host and hard seats for everybody else merely turn difference into rank. What matters is whether good choices are available without requiring anyone to explain themselves. A place can belong to several people at once while allowing each a different posture within it. Their ways of sitting need not match for their company to be whole.
+Identical chairs seem fair. Nobody has been assigned the grand seat. But bodies differ, and attention does too. It is possible to make everyone sit alike without making everyone equally at ease. Nor does a jumble of chairs solve the problem if the comfortable ones belong to the powerful. The important difference is between a room that displays variety and one that offers choices people may actually take.
 
-An empty room can be beautiful in its symmetry. The people who enter it give that beauty a harder test. Watch which seats are chosen first, which remain empty, which are pulled out of alignment, and which invite someone to stay after the others have left. Those movements reveal something no furniture catalogue can show: how a room receives the particular people who come to it.
+Watch a group after the formal part of a visit has ended. Some move their chairs together; one turns slightly aside; someone settles lower without going away. The gathering grows less symmetrical and more particular. Perhaps this is why the most companionable rooms seldom look quite as tidy in use as they do when empty. A room comes alive when it can hold several kinds of attention at the same time.
 
 ## Ending
 
 **Here's a small practice to try.**
 
-At a gathering, notice one chair that someone repeatedly shifts, cushions, or avoids. Rather than straightening the arrangement, consider what the movement is trying to make possible.
+At the next gathering, notice where people move when talk slows. Does the room let someone remain part of the company without having to keep talking?
 
 ## Concept note (not spoken)
 
-Based on Christopher Alexander and collaborators' *A Pattern Language*, pattern 251, "Different Chairs", pp. 1157–1159. https://alexander.wiki/patterns/different-chairs . The essay develops a separate tension: identical furniture can suggest fairness while imposing a single idea of a body or mood; difference is worthwhile only when choice is genuinely shared, not allocated by status.
+Inspired by Christopher Alexander and collaborators' *A Pattern Language*, pattern 251, "Different Chairs", pp. 1157–1159. https://alexander.wiki/patterns/different-chairs . The independently developed essay takes choice in sitting beyond ergonomic fit: an evening changes socially, so furniture can allow people to shift among conversation, quiet presence, and departure without leaving the group. Diversity without genuinely shared choice may reinforce status, not freedom.
 
-## Editorial comparison and limits (not spoken)
+## Adversarial literary assessment (not spoken)
 
-Replaces the prior "Let a good plan change" draft, which repeated the published episode 1 (watch a place's actual use rather than imposing a plan), episode 4 (repair/revision), and episode 6 (adaptation). The new draft shifts to the ethics of shared comfort, selection, and participation, not merely irregularity for local fit. This remains a working candidate, not an editorially approved essay or authorized recording. It still requires discriminating listening-level literary review before any publication.
+The ORIGINAL replacement for episode 7, "Let a good plan change", was judged unsuitable because it repeated episode 1 (plans vs actual life) and episode 4 (revision/repair); its arguments and transitions were formulaic. A first new draft here about twelve identical chairs was also insufficient: it collapsed into the familiar "one-size-fits-all" lesson. This version moves the argument to the temporal and social life of a gathering: the same person needs different ways to remain present as the gathering changes. Remaining risk: the subject of variety may still echo the published episode 6 on useful irregularity, although episode 6 focuses on local physical adaptation, not the multiple degrees of social attention within one gathering. Do not automatically approve this candidate.
 
 ## Editorial status
 
-UNPUBLISHED / UNRECORDED / NOT APPROVED. Preserve the original six episodes unchanged; old rejected trial recordings remain ineligible.
+UNPUBLISHED / UNRECORDED / NOT APPROVED. Episodes 8–16 remain on editorial hold. Original episodes 1–6 and the public site/feed are unchanged.
