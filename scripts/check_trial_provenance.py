@@ -40,6 +40,14 @@ def file_digest(path):
 
 
 def check():
+    control = json.loads((ROOT / "data/release-control.json").read_text(encoding="utf-8"))
+    if control.get("enabled") is False:
+        withdrawn = json.loads((ROOT / "data/release-ready.json").read_text(encoding="utf-8"))
+        require(withdrawn == [], "Withdrawn manuscript remains marked release-ready")
+        require(not (ROOT / "2026-12-28-07-oregon-experiment-spacious-v4.mp3").exists(),
+                "Withdrawn episode 7 audio remains publicly accessible")
+        print("PASS: all old trial approvals withdrawn, rejected episode 7 audio removed")
+        return
     drafts = json.loads((ROOT / "drafts/pilot-ten.json").read_text(encoding="utf-8"))
     staged = json.loads((ROOT / "data/release-ready.json").read_text(encoding="utf-8"))
     drafts_by_number = {item["number"]: item for item in drafts}

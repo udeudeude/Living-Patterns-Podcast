@@ -6,7 +6,7 @@
   <description>Original short daily reflections on Christopher Alexander's living structure, wholeness, patterns, construction, repair, participation, and the fit between human life and place.</description>
   <language>en-gb</language>
   <copyright>© 2026 Daily Living Patterns</copyright>
-  <lastBuildDate>Mon, 28 Dec 2026 12:22:32 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 22:24:19 GMT</lastBuildDate>
   <atom:link href="https://udeudeude.github.io/Living-Patterns-Podcast/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-original-type.jpg</url><title>Living Patterns</title><link>https://udeudeude.github.io/Living-Patterns-Podcast/</link></image>
   <itunes:author>Daily Living Patterns</itunes:author>
@@ -15,35 +15,6 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-original-type.jpg"/>
   <itunes:category text="Arts"><itunes:category text="Design"/></itunes:category>
-  <item>
-    <title>The plan that could be revised</title>
-    <description>At the University of Oregon, Christopher Alexander proposed replacing the fixed master plan with a living process of participation, diagnosis, and piecemeal growth.</description>
-    <content:encoded><![CDATA[A master plan usually shows a place as it ought to look in the future. The buildings stand in their assigned positions, the paths are straight, and time has apparently stopped. But a university lives in a different kind of time. People cut across lawns on routes no drawing predicted. A department needs a new room. A cherished courtyard grows shady as its trees mature. A plan drawn twenty years in advance cannot know all of this.
-
-In the nineteen seventies, Christopher Alexander and his colleagues proposed an unusual alternative for the University of Oregon. Instead of treating one finished map as the authority, they designed a continuing process of growth. The people who used the campus would participate in shaping it. Shared patterns would describe what the community valued. Repeated diagnosis would reveal what needed attention. Construction would proceed through many small changes as well as necessary larger ones.
-
-The radical part was not simply inviting opinions. It was making observation and revision part of the institution itself. A path should be considered in relation to where people actually walk. An addition should strengthen the places around it. One local improvement must still be coordinated with the good of the whole. The campus, in this account, is neither a monument to a planner nor a loose collection of private wishes. It is a place whose order can emerge through care over time.
-
-Imagine walking through the campus at the end of a wet afternoon. You notice the muddy shortcut between two buildings, the crowded doorway where students wait out the rain, and the quiet patch of sheltered ground no one designed as a gathering place. Each observation is information. Alexander's experiment asks what might happen if a university could answer such information with its next act of building.
-
-Here is a question to carry with you.
-Which place you know is still being managed according to an old picture of how people ought to use it, rather than how they actually do?
-
-Concept note: Grounded in The Oregon Experiment's six principles, especially participation, piecemeal growth, diagnosis, and coordination.
-
-Ambience: Before dawn in Berlin by Pfannkuchn (https://freesound.org/people/Pfannkuchn/sounds/457616/), CC0.]]></content:encoded>
-    <link>https://udeudeude.github.io/Living-Patterns-Podcast/</link>
-    <guid isPermaLink="false">living-patterns-2026-trial-07</guid>
-    <pubDate>Mon, 28 Dec 2026 12:22:32 GMT</pubDate>
-    <enclosure url="https://udeudeude.github.io/Living-Patterns-Podcast/2026-12-28-07-oregon-experiment-spacious-v4.mp3" length="3969819" type="audio/mpeg"/>
-    <itunes:title>The plan that could be revised</itunes:title>
-    <itunes:author>Daily Living Patterns</itunes:author>
-    <itunes:summary>At the University of Oregon, Christopher Alexander proposed replacing the fixed master plan with a living process of participation, diagnosis, and piecemeal growth.</itunes:summary>
-    <itunes:duration>4:08</itunes:duration>
-    <itunes:episode>7</itunes:episode>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
   <item>
     <title>Allow the useful irregularity</title>
     <description>A coherent pattern can become more alive when each part is allowed to answer its particular conditions.</description>

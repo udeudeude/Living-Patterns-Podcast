@@ -20,6 +20,22 @@ def test_trial_sequence():
     show = json.loads((ROOT / "data/show.json").read_text(encoding="utf-8"))
     preview = json.loads((ROOT / "data/preview.json").read_text(encoding="utf-8"))
     control = json.loads((ROOT / "data/release-control.json").read_text(encoding="utf-8"))
+    # A withdrawn editorial run must not be rehearsed as if approved.
+    if control.get("enabled") is False:
+        assert [e["number"] for e in originals] == list(range(1, 7)), "Withdrawn episode remains published"
+        assert reserve == [], "Rejected reserve remains eligible for publication"
+        assert not (ROOT / "2026-12-28-07-oregon-experiment-spacious-v4.mp3").exists(), "Rejected recording remains publicly hosted"
+        validate(show, originals, preview)
+        feed = ET.fromstring(build_feed(show, originals))
+        assert len(feed.findall("./channel/item")) == 6, "Feed contains a rejected episode"
+        try:
+            select_next(originals, reserve, datetime.now(timezone.utc))
+        except ValueError as exc:
+            assert "missing" in str(exc)
+        else:
+            raise AssertionError("Withdrawn reserve produced a release candidate")
+        print("PASS: editorial hold; six original episodes; no rejected MP3 or eligible release")
+        return
     # On a release PR, canonical data already contains episode 7 (and later
     # releases). The rehearsal must remain valid throughout the trial, not
     # assume that publication has never begun.
