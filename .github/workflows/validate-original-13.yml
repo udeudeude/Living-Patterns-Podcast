@@ -1,0 +1,29 @@
+name: Validate original Episode 13 editorial score
+on:
+  pull_request:
+    paths:
+      - "drafts/editorial-rebuild-13.md"
+      - "production/episode-13-performance-score.json"
+      - "scripts/test_episode_13_score.py"
+      - ".github/workflows/validate-original-13.yml"
+  push:
+    branches: [main]
+    paths:
+      - "drafts/editorial-rebuild-13.md"
+      - "production/episode-13-performance-score.json"
+      - "scripts/test_episode_13_score.py"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate original E13 exact text, 29 meaning-led pauses, and closed gate
+        run: python3 scripts/test_episode_13_score.py
+      - name: Ensure old episodes cannot change during E13 editorial development
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py
+          python3 scripts/check_original_10_asset.py

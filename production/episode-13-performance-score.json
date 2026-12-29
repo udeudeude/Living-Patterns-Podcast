@@ -1,0 +1,211 @@
+{
+  "episode": 13,
+  "status": "internal_editorial_candidate_unpublished_no_audio_authorized",
+  "source_file": "drafts/editorial-rebuild-13.md",
+  "source_blob_sha": "8c4bede9a5521951eb90a168c25a0b845304c8c3",
+  "narrator": "bm_george",
+  "target_speed": 0.78,
+  "pre_roll_seconds": 0.7,
+  "direction": "Begin in a used patch of garden sunlight; let an attractive but devastating siting decision become progressively more visible. Point toward the disregarded bin strip as a repair opportunity, then dwell on a plan's failure to account for what disappears. The strongest intellectual reversal is not a gimmick: a precise drawing can faithfully count construction while hiding an existing life. Conclude with ecological and drainage qualifications, then dignify the portion of a plan left unbuilt. Near-silence rather than an illustrative sound bed; pause lengths serve meaning not a grid.",
+  "segments": [
+    {
+      "text": "The best site is already occupied.",
+      "role": "title",
+      "pause_after_seconds": 2.15,
+      "reason": "Let the title's claim of existing occupation provoke curiosity before revealing that no house is present."
+    },
+    {
+      "text": "In a back garden, one corner catches the afternoon sun.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.22,
+      "reason": "Open with the actual pocket of sunlight, a modest scene whose value precedes any architectural project."
+    },
+    {
+      "text": "A folding chair has left four small dents in the grass, and a narrow path runs to the kitchen door.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.35,
+      "reason": "Hold long enough to see the folding-chair impressions and path as evidence of the garden's existing use."
+    },
+    {
+      "text": "When someone comes to plan an extra room, their eye goes straight to that corner.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.12,
+      "reason": "A planner's instinctive selection feels natural; the hesitation before correction should be almost imperceptible."
+    },
+    {
+      "text": "The ground is level.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 0.64,
+      "reason": "Begin a brisk inventory of obvious advantages without turning it into a declamatory list."
+    },
+    {
+      "text": "The light is lovely.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 0.72,
+      "reason": "The second apparent virtue belongs in a rhythmic run of seductive reasons to build."
+    },
+    {
+      "text": "The view is open.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.46,
+      "reason": "The third advantage closes the inventory and opens room for the paragraph's contradiction."
+    },
+    {
+      "text": "Every reason to build there is also a reason to leave it alone.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 3.65,
+      "reason": "The central reversal requires a real silence: to appreciate a good site might require declining to claim it."
+    },
+    {
+      "text": "Along the boundary wall, a strip of cracked paving holds the bins.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.28,
+      "reason": "Shift the imagined camera from the attractive grass to the unpromising boundary and bins."
+    },
+    {
+      "text": "No one puts a chair there.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.06,
+      "reason": "The blunt dismissal of the strip should land almost casually, with little sentiment."
+    },
+    {
+      "text": "It looks like the part of the garden least worth saving, so it is usually ignored in the drawing.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.42,
+      "reason": "Expose why the unlovely edge vanishes from the planner's attention before proposing a different use."
+    },
+    {
+      "text": "But suppose the new room could occupy that hard strip instead.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.23,
+      "reason": "The alternative appears as a tentative possibility, not an architectural command."
+    },
+    {
+      "text": "Its windows might look back toward the sunlit corner, while its entrance gives the uninviting edge a purpose.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.68,
+      "reason": "Let the listener visualize the new window facing the old light, not burying it."
+    },
+    {
+      "text": "The new building would make one place better without consuming the other.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 3.24,
+      "reason": "Mark the gain without loss: improving an awkward place need not consume the garden's cherished corner."
+    },
+    {
+      "text": "This is a strange reversal of the way we usually choose sites.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.14,
+      "reason": "Move from the garden narrative to the counterintuitive intellectual principle without a formal lecture tone."
+    },
+    {
+      "text": "We look for the best spot for a building and forget to ask what the building will do to the spot.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.36,
+      "reason": "Let the audience reconsider the question 'best for whom' before the consequence is spoken."
+    },
+    {
+      "text": "The proposed room is praised for its sunny position, though its footprint will erase the patch of grass that presently receives that sun.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.64,
+      "reason": "Follow the sunlight through the thought experiment and make the displaced grass quite tangible."
+    },
+    {
+      "text": "A mature tree is admired, and then the proposed foundation is drawn straight across its roots.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.88,
+      "reason": "The threatened roots complicate the apparently appreciative rhetoric; permit their vulnerability to register."
+    },
+    {
+      "text": "The drawing records the new walls to the inch.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 0.82,
+      "reason": "The precision of the drawing is presented dryly as the beginning of its blind spot."
+    },
+    {
+      "text": "It has no symbol for the old pleasure of sitting on warm grass.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.77,
+      "reason": "The absence of a symbol for existing pleasure deserves a slower, almost rueful cadence."
+    },
+    {
+      "text": "An improvement can be accurately measured and still be a loss.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 4.05,
+      "reason": "Let the thought that measured improvement can still be loss fully unfold; this is the essay's strongest claim."
+    },
+    {
+      "text": "Of course, the least pleasant ground is not automatically suitable for construction.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.27,
+      "reason": "Introduce practical qualification immediately, without reversing the essay's own point."
+    },
+    {
+      "text": "A wet hollow may be carrying water through the whole garden, and apparently empty soil may be alive in ways we cannot see.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.83,
+      "reason": "Keep drainage and hidden ecology visible as a serious counterexample to simplistic 'build on bad ground' rules."
+    },
+    {
+      "text": "The point is not to punish the house with a bad position.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.02,
+      "reason": "Clarify briskly that site repair is not a form of architectural self-punishment."
+    },
+    {
+      "text": "It is to notice where building can repair an awkward place while allowing another place to keep doing what it already does well.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.56,
+      "reason": "Explain repair as an addition to the whole place, rather than a contest for the building's preferred position."
+    },
+    {
+      "text": "Sometimes the most important part of a building plan is the part of the ground it refuses to occupy.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 4.32,
+      "reason": "Final reversal: allow the unbuilt portion of the plan to become the real achievement."
+    },
+    {
+      "role": "transition",
+      "text": "Here's a small practice to try.",
+      "pause_after_seconds": 2.13,
+      "reason": "Cross a clear audible threshold from the complete essay to the small observational practice."
+    },
+    {
+      "role": "practice",
+      "text": "Think of an outdoor place you know well.",
+      "pause_after_seconds": 1.53,
+      "reason": "Invite the listener to recall an actual outdoors, not to adopt a design principle in the abstract."
+    },
+    {
+      "role": "practice",
+      "text": "Where would you put one new room, and what would be lost if you chose the most inviting spot?",
+      "pause_after_seconds": 4.21,
+      "reason": "Leave the final question open, particularly the cost of choosing the most immediately inviting location."
+    }
+  ]
+}
