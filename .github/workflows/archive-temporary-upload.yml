@@ -1,0 +1,39 @@
+name: Upload and verify one temporary Internet Archive MP3
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/archive-temporary-upload.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  single-test-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install deterministic audio encoder and official Internet Archive client
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng
+          python -m pip install "internetarchive==5.7.0"
+      - name: Upload only self-generated temporary test speech; verify read-only public playback endpoints
+        env:
+          IA_ACCESS_KEY_ID: ${{ secrets.IA_ACCESS_KEY_ID }}
+          IA_SECRET_ACCESS_KEY: ${{ secrets.IA_SECRET_ACCESS_KEY }}
+        run: python scripts/archive_test_upload.py
+      - name: Save machine-readable evidence (never account secrets)
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: internet-archive-temporary-audio-test-results
+          path: archive-upload-test/archive-test-result.json
+          if-no-files-found: ignore
