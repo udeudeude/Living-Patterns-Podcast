@@ -6,8 +6,8 @@ from datetime import datetime, timedelta, timezone
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
-from check_original_14_asset import ROOT, PINNED_MP3_SHA256, verify
-from prepare_original_14_release import prepare, read_manuscript
+from check_original_16_asset import ROOT, PINNED_MP3_SHA256, verify
+from prepare_original_16_release import prepare, read_manuscript
 
 score, master = verify()
 script = read_manuscript()
