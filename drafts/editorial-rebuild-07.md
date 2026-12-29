@@ -2,34 +2,33 @@
 
 **Working title:** Know where the hills are
 
-**Description:** A passing view can stay with us after it disappears. A window can give the rooms beyond it a sense of where they stand in the larger world.
+**Description:** A glimpse of distant landscape can give an enclosed room two shapes: the one we can see, and the larger place we know surrounds it.
 
 ## Reflection
 
-Halfway up an ordinary staircase, a small window looks past the neighbouring roofs to a distant ridge. You can see it for only two or three steps. On clear mornings the ridge is sharply cut against the sky. On wet days it disappears before the nearer roofs do. Then you turn, and there is only the painted wall and the stair ahead.
+Halfway up an ordinary staircase, a small window looks past the neighbouring roofs to a distant ridge. You see it for only two or three steps. On clear mornings its edge is sharply cut against the sky. When low cloud settles, the ridge disappears while the nearer roofs remain. Then the stair turns, and there is only the painted wall ahead.
 
-A staircase is meant to take us between rooms. For a moment, it also tells us where those rooms are. With one hand on the rail, our eyes travel miles. The house, so complete when viewed from inside, is suddenly a small thing among roofs, hills, and changing weather.
+A staircase carries us between rooms. For a moment, this one also tells us where those rooms are. With one hand on the rail, our eyes travel miles. The house, which can seem complete when we are inside it, becomes a small thing among roofs, hills, and changing weather.
 
-The view continues to matter when it has gone. Upstairs, the wall hides the ridge, but we still know which way it lies. A change in the light may mean clouds have reached it. Rain on the roof belongs to the same weather we glimpsed crossing the valley. A window we passed without stopping has altered what we hear and see in the next room.
+Upstairs, the ridge is out of sight, but you could still point toward it. The knowledge seems too ordinary to count as much. Yet the room has gained a direction none of its furniture can supply. When the light changes, you remember a sky extending beyond the houses, toward the hills. Nothing has been added to the room. Something has been added to your sense of where it stands.
 
-There are good reasons for wide windows and long views. They make a room generous and allow us to keep company with the world outside. But the passing view offers another pleasure. It does not ask us to stop or arrange a chair toward the scenery. We take the view with us. What stays is not so much a picture of a hill as the quiet knowledge that we have been living beside it all along.
+Perhaps every room has two shapes. One is made by its walls, doors, and the things we can see. The other is made by what we know lies beyond them: a road bending out of sight, a ridge behind the rooftops, the direction of the afternoon sun. A broad window lets us dwell with a landscape. A passing glimpse gives us another relation to it. The walls still shelter us, but they no longer seem to define the whole of our whereabouts.
 
 ## Ending
 
 **Here's a small practice to try.**
 
-On a familiar route through a building, notice a view that disappears as you move. When you reach the next room, see whether you can still sense where it lies.
+On a familiar route through a building, find a distant view that lasts only a few steps. Later, where it is hidden, see whether you can still point toward it. Notice what else has become part of the room.
 
 ## Concept note (not spoken)
 
-Christopher Alexander and collaborators, *A Pattern Language* (1977), pattern 134, "Zen View," pp. 641–643: https://alexander.wiki/patterns/zen-view . The pattern places brief views at transitions rather than assuming that a view should dominate the rooms where people stay. This essay deliberately **does not** make Alexander's habituation argument its thesis. Instead, it explores an implication of briefly relating a handrail to a horizon: a momentary view can situate a building and allow the physical world glimpsed beyond it to remain imaginatively present in otherwise enclosed rooms. It is an interpretation, not a claim that every small window will have this effect. Large windows can be valuable for different reasons.
+Christopher Alexander and collaborators, *A Pattern Language* (1977), pattern 134, "Zen View," pp. 641–643: https://alexander.wiki/patterns/zen-view . The source places brief views at transitions and argues they resist habituation. This reflection pursues a different, expressly interpretive implication: a glimpse can change our understanding of unseen surroundings without visually expanding the room. It does not claim that all rooms feel this way, or that large, continuous views are inferior.
 
 ## Critical editorial record (not spoken)
 
-- Original 7 ("The plan that could be revised") rejected as an expository book report. Replacement "Let a good plan change" rejected for duplicating episode 1 and 4; "Let the chairs be different" rejected for duplicating episode 6 and merely retelling Alexander's Different Chairs.
-- Previous "Let the view come and go" was insufficiently independent of Zen View: it repeated the limited-exposure thesis, then largely praised the staircase for becoming memorable. The current revision changes the intellectual center to **orientation persisting after a view disappears**.
-- Strongest independent move: the ridge remains present through changes of interior light and the sound of weather, even when it cannot be seen. The view changes not merely the stair where it appears, but how the listener understands the rooms that follow.
-- Editorial challenge remains: whether the argument about remembered orientation is sufficiently precise and unforced to deserve a place among episodes 1–6. Not presumed solved by this revision.
+- The rejected historical book-report episode 7 and the replacement subjects "Let a good plan change" and "Let the chairs be different" failed because of exposition or conceptual overlap with original episodes 1, 4 and 6.
+- The preceding version of this essay offered a remembered ridge but drifted into conjectural weather readings and ended by paraphrasing its opening. This revision makes the conceptual consequence explicit: **a room has both its visible boundaries and an inhabited mental relation to its surroundings**. The practice now tests that distinction, rather than merely asking whether someone remembers a view.
+- Remaining risk: the "two shapes" formulation may sound overly tidy if the narrated rhythm does not give its concrete basis enough space. Judge as spoken prose against original episodes 1–6, not by word count alone.
 
 ## Editorial status
 
