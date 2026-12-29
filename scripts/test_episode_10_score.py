@@ -79,7 +79,7 @@ def check():
     assert json.loads((ROOT / "data/release-ready.json").read_text()) == []
     assert json.loads((ROOT / "data/release-control.json").read_text())["enabled"] is False
     assert "living centers" not in manuscript.lower()
-    print("PASS: 27 exact original E10 sentences, source blob, 22+ intentional pauses, legacy gate closed")
+    print("PASS: 27 exact original E10 segments, source blob, varied intentional pauses, legacy gate closed")
 
 
 if __name__ == "__main__":
