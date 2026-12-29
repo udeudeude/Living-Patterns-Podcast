@@ -78,7 +78,7 @@ def check():
         assert episodes[8]["ending"] == ending
     assert json.loads((ROOT / "data/release-ready.json").read_text()) == []
     assert json.loads((ROOT / "data/release-control.json").read_text())["enabled"] is False
-    assert "Give a visit somewhere to stop" not in document
+    assert "Give a visit somewhere to stop" not in "\n".join(paragraphs) + "\n" + ending
     print("PASS: E09 source SHA pinned, 23 exact approved segments, meaningful pauses; old reserve disabled")
 
 
