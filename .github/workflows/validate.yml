@@ -30,6 +30,8 @@ jobs:
         run: python3 scripts/test_no_rejected_batch_workflows.py
       - name: Validate unpublished pilots and pronunciation safety
         run: python3 scripts/test_pilots.py
+      - name: Protect each exact 12:13 UTC release-candidate floor
+        run: python3 scripts/test_exact_earliest_gates.py
       - name: Validate release gating
         run: python3 scripts/test_release.py
       - name: Dry-run all ten daily releases and validate each generated feed
