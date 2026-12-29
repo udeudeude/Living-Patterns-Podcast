@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "drafts/editorial-rebuild-12.md"
+SCRIPT = ROOT / "drafts/editorial-rebuild-13.md"
 SCORE = ROOT / "production/episode-13-performance-score.json"
 PINNED_SOURCE_SHA = "8c4bede9a5521951eb90a168c25a0b845304c8c3"
 
@@ -34,7 +34,7 @@ def check():
     score = json.loads(SCORE.read_text(encoding="utf-8"))
     assert git_blob(raw) == PINNED_SOURCE_SHA, "E13 original prose unexpectedly changed"
     assert score["episode"] == 13 and score["source_blob_sha"] == PINNED_SOURCE_SHA
-    assert score["source_file"] == "drafts/editorial-rebuild-12.md"
+    assert score["source_file"] == "drafts/editorial-rebuild-13.md"
     assert score["status"] == "internal_editorial_candidate_unpublished_no_audio_authorized"
     assert score["narrator"] == "bm_george" and score["target_speed"] == 0.78
     title = extract(r"^\*\*Working title:\*\* ([^\n]+)$", manuscript)
@@ -69,7 +69,7 @@ def check():
     episodes = json.loads((ROOT / "data/episodes.json").read_text(encoding="utf-8"))
     assert [x["number"] for x in episodes] == list(range(1, len(episodes) + 1))
     assert len(episodes) <= 16
-    if len(episodes)  >= 13:
+    if len(episodes) >= 13:
         assert episodes[12]["number"] == 13 and episodes[12]["title"] == title
         assert episodes[12]["reflection"] == paragraphs
         assert episodes[12]["ending"] == ending
