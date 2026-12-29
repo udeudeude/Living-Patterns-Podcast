@@ -1,0 +1,197 @@
+{
+  "episode": 12,
+  "status": "internal_editorial_candidate_unpublished_no_audio_authorized",
+  "source_file": "drafts/editorial-rebuild-12.md",
+  "source_blob_sha": "6d3dcaeac8d4b50d493387c6a83572444db49e31",
+  "narrator": "bm_george",
+  "target_speed": 0.78,
+  "pre_roll_seconds": 0.65,
+  "direction": "A vivid post-cinema pavement scene reveals that a street's evening requires overlapping opening hours, not merely nearby addresses. Hold the progression from incidental shop need to mutual public life, then let the map's missing time axis land. Explicitly avoid empirical safety claims or a prescription for universal late opening. No mechanical pause grid or unlicensed ambience; keep source exact.",
+  "segments": [
+    {
+      "text": "Neighbors in time.",
+      "role": "title",
+      "pause_after_seconds": 2.3,
+      "reason": "A title about temporal neighbors must sound intriguing before any shopfront is described."
+    },
+    {
+      "text": "At half past nine, a film lets out and a little crowd reaches the pavement.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.25,
+      "reason": "The crowd enters the pavement all at once, a small temporary public beginning."
+    },
+    {
+      "text": "Someone suggests coffee.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.05,
+      "reason": "A brief invitation to coffee should sound impulsive rather than grand."
+    },
+    {
+      "text": "The café opposite has already stacked its chairs.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.3,
+      "reason": "Allow the visible image of chairs already stacked to quietly disappoint the suggestion."
+    },
+    {
+      "text": "A glowing pharmacy is open farther along, but its neighbors have pulled down their shutters.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.45,
+      "reason": "Move the imagined camera down the stretch of shuttered shops toward the isolated light."
+    },
+    {
+      "text": "One by one, the people search for their cars.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.1,
+      "reason": "Let the audience watch the people peel away one at a time, not as a sudden disappearance."
+    },
+    {
+      "text": "The street was briefly full, yet it has nowhere to keep them.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 3.8,
+      "reason": "The central opening problem is that a crowd needs somewhere to continue existing; give it space."
+    },
+    {
+      "text": "In daylight, a street can live on scattered errands.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.35,
+      "reason": "Change from the cinematic evening to the ordinary errands that sustain a daytime street."
+    },
+    {
+      "text": "A person buys bread, visits a library, looks into a window, goes home.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.15,
+      "reason": "The list of everyday transactions flows quickly and without dramatic pauses."
+    },
+    {
+      "text": "At night these separate destinations may not add up to an evening.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.4,
+      "reason": "The argument turns from separate daytime stops to an unsuccessful shared night."
+    },
+    {
+      "text": "One late shop is useful to the person who needs it.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.1,
+      "reason": "Admit plainly that isolated late service is useful; resist a blanket condemnation."
+    },
+    {
+      "text": "But a late café beside a theater, a food counter near a bus stop, or a pharmacy on the same short walk allows one purpose to turn into another.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.7,
+      "reason": "Let the three possible combinations accumulate until the listener sees a small public chain."
+    },
+    {
+      "text": "People who came for different reasons have a chance to occupy the street together.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 3.6,
+      "reason": "The first social reward is shared occupancy by people with unrelated purposes; hold it."
+    },
+    {
+      "text": "Two businesses may stand side by side and never really be neighbors.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.3,
+      "reason": "Use the deceptively literal idea of neighboring doors to set up the hour reversal."
+    },
+    {
+      "text": "One opens at dawn; the other comes to life at midnight.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.2,
+      "reason": "Contrast morning and midnight with a single clear, unhurried opposition."
+    },
+    {
+      "text": "They share a wall but not an hour.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 2.85,
+      "reason": "A wall is not enough to make neighbors when the opening hours never coincide."
+    },
+    {
+      "text": "Conversely, three modest places with overlapping hours may do more for a town's night than a dozen isolated lights.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.25,
+      "reason": "The surprising power of merely three overlapping places needs a decisive but not moralizing cadence."
+    },
+    {
+      "text": "Their doors give each other an audience.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.35,
+      "reason": "Give the metaphor of doors lending one another an audience a brief independent landing."
+    },
+    {
+      "text": "A person's visit ceases to be a trip between a building and a vehicle and becomes part of a small sequence of public life.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 3.75,
+      "reason": "A trip becomes a sequence of public experience, a genuine change in what a street can be."
+    },
+    {
+      "text": "None of this requires every shop to stay open or every street to become noisy.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.45,
+      "reason": "Qualify the argument without sounding apologetic: uniform nocturnal activity is not the goal."
+    },
+    {
+      "text": "A community needs darkness too.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.55,
+      "reason": "Darkness is a legitimate ingredient in a town; let this short sentence be heard."
+    },
+    {
+      "text": "The important question is where the ordinary places that do stay open can support one another, instead of being scattered as lonely exceptions.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.65,
+      "reason": "Shift toward selective support among existing late places, not a demand for new businesses."
+    },
+    {
+      "text": "We often draw a neighborhood by placing things beside one another on a map.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.2,
+      "reason": "Return to the familiar two-dimensional neighborhood map the listener imagines."
+    },
+    {
+      "text": "The evening asks us to draw it again, with time on the other axis.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 4.4,
+      "reason": "The final time-axis image should arrive as a spatial discovery with an unusually long silence."
+    },
+    {
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "pause_after_seconds": 2.2,
+      "reason": "Clearly separate the practical observation from the preceding conceptual conclusion."
+    },
+    {
+      "text": "On a familiar street after dark, notice which doors are open at the same time.",
+      "role": "practice",
+      "pause_after_seconds": 1.75,
+      "reason": "Invite the listener to count simultaneous open doors, not just colorful shop windows."
+    },
+    {
+      "text": "Can you move from one to another without leaving the life of the street?",
+      "role": "practice",
+      "pause_after_seconds": 4.25,
+      "reason": "The final question asks whether a shared walk exists, then deliberately leaves it unanswered."
+    }
+  ]
+}
