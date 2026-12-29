@@ -6,7 +6,7 @@
   <description>Original short daily reflections on Christopher Alexander's living structure, wholeness, patterns, construction, repair, participation, and the fit between human life and place.</description>
   <language>en-gb</language>
   <copyright>© 2026 Daily Living Patterns</copyright>
-  <lastBuildDate>Tue, 15 Dec 2026 22:24:19 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 15:40:01 GMT</lastBuildDate>
   <atom:link href="https://udeudeude.github.io/Living-Patterns-Podcast/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-original-type.jpg</url><title>Living Patterns</title><link>https://udeudeude.github.io/Living-Patterns-Podcast/</link></image>
   <itunes:author>Daily Living Patterns</itunes:author>
@@ -15,6 +15,35 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-original-type.jpg"/>
   <itunes:category text="Arts"><itunes:category text="Design"/></itunes:category>
+  <item>
+    <title>Know where the hills are</title>
+    <description>A missing hillside reveals the air and distance that usually remain invisible within a familiar view.</description>
+    <content:encoded><![CDATA[One morning the hill is missing. Halfway up the stairs, the roofs across the street are perfectly clear, down to their chimney pots. Beyond them there is only white. The ridge that usually rises there has disappeared into fog. The roofs are near enough to remain visible; somewhere farther off, the weather is different.
+
+The window gives you this view for three steps. You pass it going up for a book or coming down with the laundry. There are days you scarcely notice the ridge. Yet you know its outline, where the first sun reaches it, how dark it becomes after rain. Nobody taught you to look for these things. You learned them in fragments, on your way to something else. On the morning the ridge vanishes, you discover how precisely you expected it to be there.
+
+Ordinarily, the rooftops and hillside seem arranged in one picture: near roofs, distant ridge, a strip of sky. Fog pulls the picture apart. The roofs remain; the ridge is still there, though you cannot see it. What has changed is the air between them. A stretch of space you usually look through without noticing now has a presence of its own. It holds weather that may never reach the street.
+
+By the landing the window is behind you. The upstairs room faces elsewhere. But you know something about the world outside the walls that you did not know yesterday: clear air here, fog farther away, a hill still hidden beyond it. The brief glimpse has not simply failed to show the ridge. It has made you notice the distance you normally see straight through.
+
+Here's a small practice to try.
+From a window you pass every day, choose something nearby and something far off that seem to belong to the same picture. Imagine travelling through the air between them. Return at another hour, when the light has shifted. Does any of that distance now make itself visible?
+
+Concept note: An original reflection prompted by Alexander et al., A Pattern Language (1977), pattern 134, Zen View. A recurrent glimpse makes the intervening air perceptible when a familiar hillside disappears into fog.
+
+Ambience: Before dawn in Berlin by Pfannkuchn (https://freesound.org/people/Pfannkuchn/sounds/457616/), CC0.]]></content:encoded>
+    <link>https://udeudeude.github.io/Living-Patterns-Podcast/</link>
+    <guid isPermaLink="false">living-patterns-2026-12-29-07</guid>
+    <pubDate>Tue, 29 Dec 2026 15:40:01 GMT</pubDate>
+    <enclosure url="https://udeudeude.github.io/Living-Patterns-Podcast/2026-12-29-know-where-the-hills-are-spacious-v4.mp3" length="3636287" type="audio/mpeg"/>
+    <itunes:title>Know where the hills are</itunes:title>
+    <itunes:author>Daily Living Patterns</itunes:author>
+    <itunes:summary>A missing hillside reveals the air and distance that usually remain invisible within a familiar view.</itunes:summary>
+    <itunes:duration>3:47</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Allow the useful irregularity</title>
     <description>A coherent pattern can become more alive when each part is allowed to answer its particular conditions.</description>

@@ -214,5 +214,39 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/"
     }
+  },
+  {
+    "number": 7,
+    "status": "published",
+    "title": "Know where the hills are",
+    "description": "A missing hillside reveals the air and distance that usually remain invisible within a familiar view.",
+    "reflection": [
+      "One morning the hill is missing. Halfway up the stairs, the roofs across the street are perfectly clear, down to their chimney pots. Beyond them there is only white. The ridge that usually rises there has disappeared into fog. The roofs are near enough to remain visible; somewhere farther off, the weather is different.",
+      "The window gives you this view for three steps. You pass it going up for a book or coming down with the laundry. There are days you scarcely notice the ridge. Yet you know its outline, where the first sun reaches it, how dark it becomes after rain. Nobody taught you to look for these things. You learned them in fragments, on your way to something else. On the morning the ridge vanishes, you discover how precisely you expected it to be there.",
+      "Ordinarily, the rooftops and hillside seem arranged in one picture: near roofs, distant ridge, a strip of sky. Fog pulls the picture apart. The roofs remain; the ridge is still there, though you cannot see it. What has changed is the air between them. A stretch of space you usually look through without noticing now has a presence of its own. It holds weather that may never reach the street.",
+      "By the landing the window is behind you. The upstairs room faces elsewhere. But you know something about the world outside the walls that you did not know yesterday: clear air here, fog farther away, a hill still hidden beyond it. The brief glimpse has not simply failed to show the ridge. It has made you notice the distance you normally see straight through."
+    ],
+    "ending_label": "Here's a small practice to try.",
+    "ending": "From a window you pass every day, choose something nearby and something far off that seem to belong to the same picture. Imagine travelling through the air between them. Return at another hour, when the light has shifted. Does any of that distance now make itself visible?",
+    "guid": "living-patterns-2026-12-29-07",
+    "published_at": "2026-12-29T15:40:01Z",
+    "updated_at": "2026-12-29T15:40:01Z",
+    "audio": "2026-12-29-know-where-the-hills-are-spacious-v4.mp3",
+    "duration": "3:47",
+    "tags": [
+      "zen view",
+      "weather",
+      "perception"
+    ],
+    "related": [
+      5
+    ],
+    "concept_note": "An original reflection prompted by Alexander et al., A Pattern Language (1977), pattern 134, Zen View. A recurrent glimpse makes the intervening air perceptible when a familiar hillside disappears into fog.",
+    "ambience": {
+      "label": "Before dawn in Berlin",
+      "creator": "Pfannkuchn",
+      "source_url": "https://freesound.org/people/Pfannkuchn/sounds/457616/",
+      "license": "CC0"
+    }
   }
 ]
