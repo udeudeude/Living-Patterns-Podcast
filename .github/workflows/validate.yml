@@ -49,3 +49,6 @@ jobs:
 
       - name: Pin original E10 private master and verify approved words, pause timing and SHA
         run: python3 scripts/check_original_10_asset.py
+
+      - name: Rehearse isolated E10 after approved E08 and E09, strict spacing, RSS and duplicate guard
+        run: python3 scripts/test_original_10_release.py
