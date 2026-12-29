@@ -1,0 +1,45 @@
+name: Prepare original episode 10 for protected-main review
+on:
+  schedule:
+    # After Jan 1 2027, 07:13/08:13 Eastern when the preceding 9 are complete.
+    - cron: '13 12 * * *'
+    - cron: '13 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: read
+concurrency:
+  group: living-patterns-original-episode-10-release
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Pin original E10 script, score and byte-identical private George master
+        run: python3 scripts/check_original_10_asset.py
+      - name: Enforce E09 published, different Eastern date and twenty-hour gap
+        run: python3 scripts/prepare_original_10_release.py
+      - name: Commit only a single stage candidate, never publish protected main
+        run: |
+          if git diff --quiet -- data/episodes.json feed.xml preview-feed.xml index.html; then
+            echo 'No eligible E10 candidate; do nothing to the feed.'
+            exit 0
+          fi
+          if git ls-remote --exit-code --heads origin trial-original-10-next; then
+            echo 'Existing stage branch already present; preserve its candidate.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/episodes.json feed.xml preview-feed.xml index.html
+          git add -- 20??-??-??-10-let-the-chairs-disagree-spacious-v4.mp3
+          git commit -m 'Stage source-pinned original E10 for separately reviewed protected PR'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:refs/heads/trial-original-10-next
+          echo 'STAGED E10 for a separate protected-main PR; not published.'
