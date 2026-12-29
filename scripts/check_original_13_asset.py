@@ -11,7 +11,7 @@ from pathlib import Path
 from test_episode_13_score import check as check_editorial
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "drafts/editorial-rebuild-11.md"
+SCRIPT = ROOT / "drafts/editorial-rebuild-13.md"
 SCORE = ROOT / "production/episode-13-performance-score.json"
 MP3 = ROOT / "unpublished/episode-13-the-best-site-is-already-occupied.mp3"
 MANIFEST = ROOT / "unpublished/episode-13-audio-manifest.json"
