@@ -2,7 +2,7 @@
 
 **Working title:** Let the chairs disagree
 
-**Description:** A collection of matching chairs can look harmonious while leaving too few ways for people to be present. Different seats give a room permission to change with its occupants.
+**Description:** The same person can need several different chairs in a single day. Variety in a room is less a decorative choice than an acknowledgement of changing bodies and moods.
 
 ## Reflection
 
@@ -10,9 +10,9 @@ At the end of dinner, someone turns a dining chair sideways and leans an arm acr
 
 Matching chairs make sense around a table. They allow a shared activity to proceed without much negotiation. Trouble starts when the logic of a matching set becomes the logic of an entire room. A tall stool permits a passing remark without a commitment to stay. A low, soft chair lets somebody settle into listening. A firm chair with arms can make standing again easier. And the same person may want all three before the evening is over.
 
-These differences are easy to dismiss as variations in taste. Yet furniture does more than accommodate bodies. It proposes a posture, and a posture can change the terms of an encounter: who can turn toward whom, who feels able to linger, who can withdraw a little without leaving. The difference between a stool and an armchair is not simply how comfortable they are. Each allows a different degree of belonging to the gathering.
+These differences are easy to dismiss as variations in taste. Yet the right chair is not a fixed answer to a fixed person. The same body can be alert, exhausted, restless, in pain, or simply unwilling to sit the same way for another hour. The chair that was right at breakfast may be wrong by nightfall. Nothing has happened to the chair; it is the life arriving in it that has changed.
 
-An orderly row is useful when everybody needs to face one direction. Elsewhere it may ask everyone to accept the same relation to the room. We notice the failure when a visitor brings in a chair from the kitchen, turns a seat away from the television, or settles onto the floor instead. These small improvisations are often tidied away afterward. But they may be the most accurate account of what the room was missing. A room with several kinds of chair leaves its occupants free to change their minds.
+An orderly row is useful when everybody needs to face one direction. Elsewhere it may ask people to remain in the same posture long after the moment has changed. We notice the failure when someone brings a chair from the kitchen, adds a cushion, or shifts to the floor after a long evening. These small improvisations are often tidied away afterward. But they may be the most accurate account of what the room was missing. A room with several kinds of chair leaves its occupants free to change their minds.
 
 ## Ending
 
