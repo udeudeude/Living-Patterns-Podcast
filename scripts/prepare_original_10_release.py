@@ -16,7 +16,7 @@ from check_original_10_asset import ROOT, MP3, ORIGINAL_MP3_SHA256, verify
 
 EASTERN = ZoneInfo("America/New_York")
 EPISODE = 10
-EARLIEST = datetime(2027, 1, 1, 12, 0, tzinfo=timezone.utc)
+EARLIEST = datetime(2027, 1, 1, 12, 13, tzinfo=timezone.utc)
 TARGET_STEM = "let-the-chairs-disagree"
 
 
