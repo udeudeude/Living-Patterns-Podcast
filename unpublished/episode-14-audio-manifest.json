@@ -1,0 +1,336 @@
+{
+  "number": 14,
+  "title": "Within earshot",
+  "audio_status": "machine_checked_original_unpublished_needs_listening",
+  "publication": "NOT AUTHORIZED BY THIS WORKFLOW",
+  "original_script_blob_sha": "4ddc3ba3869db05b8247c5f49f79a85fc0e5484c",
+  "pause_score_blob_sha": "cfd87e57934a70e615836d1a12aa32eec3f3f1a9",
+  "audio_sha256": "7a5bfb30b2929296e3af3767cda67a3918a6ce79416127a053d5986bf98576ef",
+  "size_bytes": 4011615,
+  "duration_seconds": 250.66,
+  "narrator": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "segments": [
+    {
+      "index": 0,
+      "text": "Within earshot.",
+      "role": "title",
+      "start_seconds": 0.68,
+      "duration_seconds": 2.725,
+      "following_pause_seconds": 2.12,
+      "editorial_reason": "The spare title opens with a spatial measurement the listener does not yet know how to read.",
+      "chunks": 1
+    },
+    {
+      "index": 1,
+      "text": "At a clinic, a woman opens a book and reads the same paragraph three times.",
+      "role": "reflection",
+      "start_seconds": 5.525,
+      "duration_seconds": 7.55,
+      "following_pause_seconds": 1.36,
+      "editorial_reason": "The first woman is heard struggling to own a paragraph before the reason for distraction is named.",
+      "chunks": 1
+    },
+    {
+      "index": 2,
+      "text": "Every few moments, the reception door opens and another name is called.",
+      "role": "reflection",
+      "start_seconds": 14.435,
+      "duration_seconds": 7.025,
+      "following_pause_seconds": 1.19,
+      "editorial_reason": "The recurring opening of the reception door makes a subtle, repeated threat to attention.",
+      "chunks": 1
+    },
+    {
+      "index": 3,
+      "text": "She keeps a finger in the page.",
+      "role": "reflection",
+      "start_seconds": 22.65,
+      "duration_seconds": 3.8,
+      "following_pause_seconds": 1.06,
+      "editorial_reason": "The finger holding the place in a book is a tiny bodily response to anticipated interruption.",
+      "chunks": 1
+    },
+    {
+      "index": 4,
+      "text": "Beside her, a child walks to the water cooler and back.",
+      "role": "reflection",
+      "start_seconds": 27.51,
+      "duration_seconds": 5.7,
+      "following_pause_seconds": 1.45,
+      "editorial_reason": "Allow the child pacing to the cooler to sit alongside the adult's finger before the analogy lands.",
+      "chunks": 1
+    },
+    {
+      "index": 5,
+      "text": "They are both doing a peculiar kind of work: staying ready to be interrupted.",
+      "role": "reflection",
+      "start_seconds": 34.66,
+      "duration_seconds": 7.025,
+      "following_pause_seconds": 3.42,
+      "editorial_reason": "Waiting as the work of readiness is the opening reversal; grant the phrase a genuine silence.",
+      "chunks": 1
+    },
+    {
+      "index": 6,
+      "text": "Most waiting rooms recognize only the body's obligation.",
+      "role": "reflection",
+      "start_seconds": 45.105,
+      "duration_seconds": 6.375,
+      "following_pause_seconds": 1.31,
+      "editorial_reason": "Treat the waiting room as an institutional design problem, with plain conversational emphasis.",
+      "chunks": 1
+    },
+    {
+      "index": 7,
+      "text": "Put it on a chair.",
+      "role": "reflection",
+      "start_seconds": 52.79,
+      "duration_seconds": 2.475,
+      "following_pause_seconds": 0.63,
+      "editorial_reason": "A short command captures the body's first reduction to a chair.",
+      "chunks": 1
+    },
+    {
+      "index": 8,
+      "text": "Keep it close to a door.",
+      "role": "reflection",
+      "start_seconds": 55.895,
+      "duration_seconds": 2.9,
+      "following_pause_seconds": 0.72,
+      "editorial_reason": "The second terse order makes the user's proximity to the door feel obligatory.",
+      "chunks": 1
+    },
+    {
+      "index": 9,
+      "text": "Offer a magazine or a screen to stop it noticing the minutes.",
+      "role": "reflection",
+      "start_seconds": 59.515,
+      "duration_seconds": 6.15,
+      "following_pause_seconds": 1.49,
+      "editorial_reason": "The magazine or screen closes the list of superficial remedies, not a genuine solution.",
+      "chunks": 1
+    },
+    {
+      "index": 10,
+      "text": "But the difficulty is not simply that there is nothing to do.",
+      "role": "reflection",
+      "start_seconds": 67.155,
+      "duration_seconds": 6.025,
+      "following_pause_seconds": 1.22,
+      "editorial_reason": "The common account of boredom is rejected and prepares for a precise conflict of attention.",
+      "chunks": 1
+    },
+    {
+      "index": 11,
+      "text": "If you become deeply occupied, you may miss the call.",
+      "role": "reflection",
+      "start_seconds": 74.4,
+      "duration_seconds": 5.2,
+      "following_pause_seconds": 1.28,
+      "editorial_reason": "First half of the dilemma: absorption is risky because the summons might be missed.",
+      "chunks": 1
+    },
+    {
+      "index": 12,
+      "text": "If you listen only for the call, you cannot become occupied at all.",
+      "role": "reflection",
+      "start_seconds": 80.88,
+      "duration_seconds": 6.375,
+      "following_pause_seconds": 1.61,
+      "editorial_reason": "The reverse dilemma shows that vigilant listening also prevents absorption; let the symmetry register.",
+      "chunks": 1
+    },
+    {
+      "index": 13,
+      "text": "Waiting divides attention, then gives that division four walls.",
+      "role": "reflection",
+      "start_seconds": 88.865,
+      "duration_seconds": 6.6,
+      "following_pause_seconds": 3.76,
+      "editorial_reason": "The newly named problem becomes architectural: a split attention is enclosed in a room.",
+      "chunks": 1
+    },
+    {
+      "index": 14,
+      "text": "Now imagine the waiting area connected to something that was not invented solely for waiting.",
+      "role": "reflection",
+      "start_seconds": 99.225,
+      "duration_seconds": 9.05,
+      "following_pause_seconds": 1.14,
+      "editorial_reason": "Move from diagnosis to imaginative redesign without suggesting an instant cure.",
+      "chunks": 1
+    },
+    {
+      "index": 15,
+      "text": "Perhaps a window seat looks onto the life of the street.",
+      "role": "reflection",
+      "start_seconds": 109.415,
+      "duration_seconds": 5.3,
+      "following_pause_seconds": 1.23,
+      "editorial_reason": "The street-facing seat is the first possible positive life inside the waiting radius.",
+      "chunks": 1
+    },
+    {
+      "index": 16,
+      "text": "Perhaps a small garden lies close enough that a person can step outside and still hear their name.",
+      "role": "reflection",
+      "start_seconds": 115.945,
+      "duration_seconds": 9.15,
+      "following_pause_seconds": 1.46,
+      "editorial_reason": "Let the garden seem genuinely attainable while the listener still hears the call.",
+      "chunks": 1
+    },
+    {
+      "index": 17,
+      "text": "Perhaps there is a coffee counter where people stop whether or not they have an appointment.",
+      "role": "reflection",
+      "start_seconds": 126.555,
+      "duration_seconds": 7.775,
+      "following_pause_seconds": 1.68,
+      "editorial_reason": "The coffee counter opens public activity beyond the people awaiting appointments.",
+      "chunks": 1
+    },
+    {
+      "index": 18,
+      "text": "These places do not merely distract the people who are waiting.",
+      "role": "reflection",
+      "start_seconds": 136.01,
+      "duration_seconds": 6.05,
+      "following_pause_seconds": 1.17,
+      "editorial_reason": "Clarify that the activities must offer more than another device for distraction.",
+      "chunks": 1
+    },
+    {
+      "index": 19,
+      "text": "They allow time to belong to them again while keeping the appointment within reach.",
+      "role": "reflection",
+      "start_seconds": 143.23,
+      "duration_seconds": 7.525,
+      "following_pause_seconds": 1.63,
+      "editorial_reason": "Time belonging to the person again is a partial liberation rather than a promise of no anxiety.",
+      "chunks": 1
+    },
+    {
+      "index": 20,
+      "text": "And not everyone wants activity or conversation; a quiet corner should be possible without becoming unreachable.",
+      "role": "reflection",
+      "start_seconds": 152.385,
+      "duration_seconds": 10.75,
+      "following_pause_seconds": 3.27,
+      "editorial_reason": "The contrasting option of protected quiet guards against a one-size-fits-all social solution.",
+      "chunks": 1
+    },
+    {
+      "index": 21,
+      "text": "We tend to describe good waiting rooms as ones that make delays tolerable.",
+      "role": "reflection",
+      "start_seconds": 166.405,
+      "duration_seconds": 7.375,
+      "following_pause_seconds": 1.26,
+      "editorial_reason": "Set up the conventional aim of merely tolerable delay without sarcasm.",
+      "chunks": 1
+    },
+    {
+      "index": 22,
+      "text": "That is too small an ambition.",
+      "role": "reflection",
+      "start_seconds": 175.04,
+      "duration_seconds": 3.775,
+      "following_pause_seconds": 2.19,
+      "editorial_reason": "The abrupt rejection of that small ambition should sound decisive but not theatrical.",
+      "chunks": 1
+    },
+    {
+      "index": 23,
+      "text": "The building cannot remove the uncertainty of when your turn will come, but it can change what remains possible during that uncertainty.",
+      "role": "reflection",
+      "start_seconds": 181.005,
+      "duration_seconds": 12.25,
+      "following_pause_seconds": 1.56,
+      "editorial_reason": "Concede the real scheduling uncertainty while separating it from the space's design agency.",
+      "chunks": 1
+    },
+    {
+      "index": 24,
+      "text": "It can offer a bit of life within earshot of a summons.",
+      "role": "reflection",
+      "start_seconds": 194.815,
+      "duration_seconds": 5.775,
+      "following_pause_seconds": 2.49,
+      "editorial_reason": "Return to the title, now understood as the attainable extent of life around a summons.",
+      "chunks": 1
+    },
+    {
+      "index": 25,
+      "text": "The interesting measurement is not necessarily how many seats fit beside reception.",
+      "role": "reflection",
+      "start_seconds": 203.08,
+      "duration_seconds": 8.05,
+      "following_pause_seconds": 1.38,
+      "editorial_reason": "Turn the supposed success metric of chair count toward a different measure.",
+      "chunks": 1
+    },
+    {
+      "index": 26,
+      "text": "It is how far a person can move, in body and in attention, without losing their place.",
+      "role": "reflection",
+      "start_seconds": 212.51,
+      "duration_seconds": 8.475,
+      "following_pause_seconds": 4.16,
+      "editorial_reason": "Give the earned spatial measurement, a mental and physical radius of freedom, a long final rest.",
+      "chunks": 1
+    },
+    {
+      "index": 27,
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "start_seconds": 225.145,
+      "duration_seconds": 3.75,
+      "following_pause_seconds": 2.08,
+      "editorial_reason": "Separate the finished argument from an invitation to examine an ordinary real waiting place.",
+      "chunks": 1
+    },
+    {
+      "index": 28,
+      "text": "Next time you wait for your turn somewhere, notice how far you can wander without risking it.",
+      "role": "practice",
+      "start_seconds": 230.975,
+      "duration_seconds": 8.05,
+      "following_pause_seconds": 1.48,
+      "editorial_reason": "The observation asks the listener to test their actual movement radius rather than recall decor.",
+      "chunks": 1
+    },
+    {
+      "index": 29,
+      "text": "What else could happen inside that radius besides waiting?",
+      "role": "practice",
+      "start_seconds": 240.505,
+      "duration_seconds": 5.875,
+      "following_pause_seconds": 4.28,
+      "editorial_reason": "The question leaves the radius open to other lives, not merely the absence of boredom.",
+      "chunks": 1
+    }
+  ],
+  "atmosphere": {
+    "key": "no ambience",
+    "label": "Intentional near-silence",
+    "source": "No background audio; the interrupted book and travel radius remain in the listener's imagination"
+  },
+  "mix": {
+    "voice_triggered_ducking_db": 0,
+    "no_added_ambience": true,
+    "start_end_fades_only": true,
+    "music": false
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 351,
+    "script_word_count": 351,
+    "token_similarity": 0.9943,
+    "transcription_sha256": "a0d2f79938a71a93e3df9db874b0e52e836232be9b51d2fade3c4de7d24b9d50",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "caveat": "Machine verification does not constitute subjective listening."
+}
