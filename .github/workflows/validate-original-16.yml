@@ -1,0 +1,34 @@
+name: Validate original final-pilot Episode 16 score
+on:
+  pull_request:
+    paths:
+      - "drafts/editorial-rebuild-16.md"
+      - "production/episode-16-performance-score.json"
+      - "scripts/test_episode_16_score.py"
+      - ".github/workflows/validate-original-16.yml"
+  push:
+    branches: [main]
+    paths:
+      - "drafts/editorial-rebuild-16.md"
+      - "production/episode-16-performance-score.json"
+      - "scripts/test_episode_16_score.py"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pin final E16 exact story and individually scored pauses; refuse E17
+        run: python3 scripts/test_episode_16_score.py
+      - name: Preserve the original six, E08-E14 audio, and E15 source
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py
+          python3 scripts/check_original_10_asset.py
+          python3 scripts/check_original_11_asset.py
+          python3 scripts/check_original_12_asset.py
+          python3 scripts/check_original_13_asset.py
+          python3 scripts/check_original_14_asset.py
+          python3 scripts/test_episode_15_score.py
