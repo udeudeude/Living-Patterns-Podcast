@@ -1,0 +1,29 @@
+name: Validate original Episode 12 editorial score
+on:
+  pull_request:
+    paths:
+      - "drafts/editorial-rebuild-12.md"
+      - "production/episode-12-performance-score.json"
+      - "scripts/test_episode_12_score.py"
+      - ".github/workflows/validate-original-12.yml"
+  push:
+    branches: [main]
+    paths:
+      - "drafts/editorial-rebuild-12.md"
+      - "production/episode-12-performance-score.json"
+      - "scripts/test_episode_12_score.py"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate original E12 exact text, 27 meaning-led pauses, and closed gate
+        run: python3 scripts/test_episode_12_score.py
+      - name: Ensure old episodes cannot change during E12 editorial development
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py
+          python3 scripts/check_original_10_asset.py
