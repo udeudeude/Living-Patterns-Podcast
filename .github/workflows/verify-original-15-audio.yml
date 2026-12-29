@@ -1,0 +1,50 @@
+name: Independently audit original Episode 15 private MP3
+on:
+  pull_request:
+    paths:
+      - "unpublished/episode-15-*"
+      - "scripts/check_original_15_asset.py"
+      - "scripts/test_original_15_decode.py"
+      - "scripts/render_original_15.py"
+      - "drafts/editorial-rebuild-15.md"
+      - "production/episode-15-performance-score.json"
+      - ".github/workflows/verify-original-15-audio.yml"
+  push:
+    branches: [main]
+    paths:
+      - "unpublished/episode-15-*"
+      - "scripts/check_original_15_asset.py"
+      - "scripts/test_original_15_decode.py"
+      - "drafts/editorial-rebuild-15.md"
+      - "production/episode-15-performance-score.json"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find or install independent MP3 decoder
+        run: |
+          if command -v ffprobe && command -v ffmpeg; then
+            ffprobe -version | head -n 1
+          else
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Check original E15 exact text, 29 scored phrases and SHA-pinned master
+        run: python3 scripts/check_original_15_asset.py
+      - name: Decode the full E15 MP3 and measure real audio levels
+        run: python3 scripts/test_original_15_decode.py
+      - name: Preserve original published six and approved script/audio of E08-E15
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py
+          python3 scripts/check_original_10_asset.py
+          python3 scripts/check_original_11_asset.py
+          python3 scripts/check_original_12_asset.py
+          python3 scripts/check_original_13_asset.py
+          python3 scripts/check_original_14_asset.py
+          python3 scripts/test_episode_15_score.py
