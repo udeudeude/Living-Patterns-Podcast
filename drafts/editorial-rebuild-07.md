@@ -1,33 +1,36 @@
 # Living Patterns: Episode 7 (unpublished editorial candidate)
 
-**Working title:** Let the chairs be different
+**Working title:** Let the view come and go
 
-**Description:** A gathering changes its shape while people remain together. A room should allow more than one kind of attention and more than one way of staying.
+**Description:** A fleeting view can change how a familiar passage is experienced. What we see and the way we come upon it become part of one another.
 
 ## Reflection
 
-A chair proposes a way of staying. A stool leaves the body poised for departure; an upright chair makes it easy to lean toward another person; a deep armchair allows listening without display. The same person may want all three before an evening is over. Yet a room arranged for company often contains twelve copies of one chair, as though being together were a single activity.
+Some memorable windows are not in rooms where anyone sits. On the way upstairs, you catch a distant ridge or the top of a tree for only a few steps. When you reach the next room, the view is gone. The window has not furnished the room. It has changed the journey.
 
-An evening isn't one gathering, even when nobody leaves. At first everyone talks. Later two people lean close; somebody withdraws into listening; another remains nearby, occupied with their hands. Furniture can support these changes, or make them awkward. A person sitting in a chair that demands alertness may look inattentive the moment they relax. The room has offered no comfortable way to be present quietly.
+A magnificent view seems to call for the largest window, where people spend most of their time. Yet the longer something remains before us, the more easily it becomes background. The window on the stair gives the view a particular moment. It has an approach and a departure. We encounter it, rather than merely having it in sight.
 
-Identical chairs seem fair. Nobody has been assigned the grand seat. But bodies differ, and attention does too. It is possible to make everyone sit alike without making everyone equally at ease. Nor does a jumble of chairs solve the problem if the comfortable ones belong to the powerful. The important difference is between a room that displays variety and one that offers choices people may actually take.
+Even after many years, what appears there is never quite the same. The ridge is blue after rain. A branch bare yesterday shows its first leaves. Because we are walking, we notice these changes without arranging an occasion to look. Eventually the stair itself becomes dear to us. We know the moment before the light opens, the step on which we turn our heads. A place made for getting elsewhere has become part of what we return for.
 
-Watch a group after the formal part of a visit has ended. Some move their chairs together; one turns slightly aside; someone settles lower without going away. The gathering grows less symmetrical and more particular. Perhaps this is why the most companionable rooms seldom look quite as tidy in use as they do when empty. A room comes alive when it can hold several kinds of attention at the same time.
+A broad window can be generous. A long view gives a room light, weather, and a sense of company beyond its walls. But not every beauty needs to occupy the center of our attention. A glimpse can alter the feeling of a familiar route. What we cherish then is not merely the hillside, but the particular way the house lets us meet it.
 
 ## Ending
 
 **Here's a small practice to try.**
 
-At the next gathering, notice where people move when talk slows. Does the room let someone remain part of the company without having to keep talking?
+On a route you travel without thinking, notice where the distance opens briefly. Pay attention not only to what appears, but to the place and movement that let you see it.
 
 ## Concept note (not spoken)
 
-Inspired by Christopher Alexander and collaborators' *A Pattern Language*, pattern 251, "Different Chairs", pp. 1157–1159. https://alexander.wiki/patterns/different-chairs . The independently developed essay takes choice in sitting beyond ergonomic fit: an evening changes socially, so furniture can allow people to shift among conversation, quiet presence, and departure without leaving the group. Diversity without genuinely shared choice may reinforce status, not freedom.
+An independent interpretation of Christopher Alexander and collaborators' *A Pattern Language*, pattern 134, "Zen View" (1977), pp. 641–643: https://alexander.wiki/patterns/zen-view . The source argues for glimpses of beautiful views from transitional places rather than continuous display. This episode develops a reciprocal implication: a view approached briefly becomes an experience of movement, and the stair or passage itself gains meaning through repeated anticipation. Distinguish this idea from the original episodes' topics of centers, scales, positive space, repair, inhabited boundaries, and roughness. The explicit acknowledgment that a broad view can also be generous prevents scarcity from becoming a dogma.
 
-## Adversarial literary assessment (not spoken)
+## Critical editorial record (not spoken)
 
-The ORIGINAL replacement for episode 7, "Let a good plan change", was judged unsuitable because it repeated episode 1 (plans vs actual life) and episode 4 (revision/repair); its arguments and transitions were formulaic. A first new draft here about twelve identical chairs was also insufficient: it collapsed into the familiar "one-size-fits-all" lesson. This version moves the argument to the temporal and social life of a gathering: the same person needs different ways to remain present as the gathering changes. Remaining risk: the subject of variety may still echo the published episode 6 on useful irregularity, although episode 6 focuses on local physical adaptation, not the multiple degrees of social attention within one gathering. Do not automatically approve this candidate.
+- "Let a good plan change" was discarded because its core insight duplicates published episodes 1 and 4.
+- "Let the chairs be different" was discarded because it too closely repeats episode 6's contrast between uniformity and responsive variation, and because its account of moods and chairs closely retells Alexander's own pattern.
+- This version uses a different conceptual engine: the relation between attention, movement, anticipation, and recurring fleeting sights. Its strongest passage is the reversal that a window can deepen not a room, but the journey through the building.
+- Guard against treating the original Zen View argument as an infallible claim about habituation. The essay includes a counterexample: broad windows offer their own kind of daily pleasure. No claim of final literary or listener approval has been made.
 
 ## Editorial status
 
-UNPUBLISHED / UNRECORDED / NOT APPROVED. Episodes 8–16 remain on editorial hold. Original episodes 1–6 and the public site/feed are unchanged.
+UNPUBLISHED / UNRECORDED / NOT APPROVED. Episode 8 and later drafts remain frozen pending episode 7's suitability. Do not alter the original six or the public feed.
