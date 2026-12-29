@@ -1,91 +1,81 @@
-name: Produce private trial masters
+name: Produce approved Living Patterns episode 7 (private)
 on:
   push:
     branches:
       - production-pilots-pronunciation-20261222
     paths:
-      - "scripts/render_trial.py"
-      - "scripts/test_release.py"
-      - "drafts/pilot-ten.json"
-      - "data/show.json"
-      - "scripts/build.py"
       - ".github/workflows/render-trial.yml"
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: living-patterns-trial-production
+  group: living-patterns-approved-episode-07
   cancel-in-progress: false
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: true
-      - name: Synchronize production branch before synthesis
+      - name: Obtain listener-approved text and individually considered pause score
         run: |
-          git fetch origin production-pilots-pronunciation-20261222
-          git checkout -B trial origin/production-pilots-pronunciation-20261222
+          git fetch origin essay-rebuild-07-16
+          mkdir -p drafts production
+          git show origin/essay-rebuild-07-16:drafts/editorial-rebuild-07.md > drafts/editorial-rebuild-07.md
+          git show origin/essay-rebuild-07-16:production/episode-07-performance-score.json > production/episode-07-performance-score.json
+          python3 - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          s=json.loads(Path("production/episode-07-performance-score.json").read_text())
+          sha=subprocess.check_output(["git","hash-object","drafts/editorial-rebuild-07.md"],text=True).strip()
+          assert sha==s["source_blob_sha"]=="64f607b48629023fe3e0c4ca003b972876f4b424"
+          assert len(s["segments"])==29 and len({x["pause_after_seconds"] for x in s["segments"]})>12
+          print("Approved script and semantic timing score verified",sha)
+          PY
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install approved Kokoro and independent speech-check engine
+      - name: Install approved British George voice and independent audio checker
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg espeak-ng
           python -m pip install "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
           python -m pip install "kokoro==0.9.4" "misaki[en]" "transformers>=4.44,<5" "faster-whisper==1.2.1" "soundfile" "numpy"
-      - name: Produce next two unpublished masters
+      - name: Render ONLY approved episode 7
+        run: python scripts/render_approved_episode_07.py
+      - name: Verify the audio, complete text and unchanged public files
         run: |
-          python - <<'PY'
-          import json,subprocess
-          from pathlib import Path
-          ready={e["number"] for e in json.loads(Path("data/release-ready.json").read_text())}
-          drafts=json.loads(Path("drafts/pilot-ten.json").read_text())
-          todo=[e["number"] for e in drafts if e["number"] not in ready]
-          if any(n in ready for n in todo[:2]):
-              raise RuntimeError("Unexpected duplicate staging")
-          for n in todo[:2]:
-              subprocess.run(["python","scripts/render_trial.py","--episode",str(n)],check=True)
-          if not todo:
-              print("All ten trial masters already staged")
-          PY
-      - name: Inspect staged assets
-        run: |
-          python3 scripts/test_release.py
-          python3 scripts/build.py
-          python3 scripts/build.py --check
           python3 - <<'PY'
-          import hashlib,json
+          import hashlib,json,subprocess
           from pathlib import Path
-          ready=json.loads(Path("data/release-ready.json").read_text())
-          assert [e["number"] for e in ready] == list(range(7,7+len(ready)))
-          assert len(ready)<=10
-          for e in ready:
-            path=Path(e["audio"])
-            assert path.stat().st_size > 700000
-            assert hashlib.sha256(path.read_bytes()).hexdigest()==e["audio_sha256"]
-            assert json.loads(Path("data/trial-masters/episode-%02d.json"%e["number"]).read_text())["transcription_check"]["token_similarity"]>=.76
-            print("verified",e["number"],path.name)
+          mp3=Path("unpublished/episode-07-know-where-the-hills-are.mp3")
+          record=json.loads(Path("unpublished/episode-07-audio-manifest.json").read_text())
+          assert record["number"]==7 and record["publication"]=="NOT AUTHORIZED BY THIS WORKFLOW"
+          assert mp3.stat().st_size>700000
+          assert record["audio_sha256"]==hashlib.sha256(mp3.read_bytes()).hexdigest()
+          assert record["transcription_check"]["token_similarity"]>=.76
+          assert len(record["segments"])==29
+          assert record["original_script_blob_sha"]=="64f607b48629023fe3e0c4ca003b972876f4b424"
+          assert not subprocess.run(["git","diff","--quiet","HEAD","--","data/episodes.json","data/release-control.json","data/release-ready.json","feed.xml"],check=False).returncode
+          print("PRIVATE_AUDIO_PASS",record["audio_status"],record["duration_seconds"],"s",mp3.stat().st_size,"bytes")
           PY
-      - name: Commit complete private masters and reserve
+      - name: Save private audio and exact editorial timing manifest
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- data/release-ready.json data/trial-masters/ feed.xml preview-feed.xml index.html '*-spacious-v4.mp3'
-          if git diff --cached --quiet; then echo "No new episodes staged"; exit 0; fi
-          git commit -m "Stage next verified George trial masters without publishing"
+          git add -f unpublished/episode-07-know-where-the-hills-are.mp3 unpublished/episode-07-audio-manifest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Stage unpublished, pause-scored approved episode 7 audio"
           git fetch origin production-pilots-pronunciation-20261222
           git rebase origin/production-pilots-pronunciation-20261222
           git push origin HEAD:production-pilots-pronunciation-20261222
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: living-patterns-trial-qa
+          name: living-patterns-approved-episode-07-private-audio
           path: |
-            data/trial-masters/
-            2026-12-*-spacious-v4.mp3
-            2027-01-*-spacious-v4.mp3
+            unpublished/episode-07-know-where-the-hills-are.mp3
+            unpublished/episode-07-audio-manifest.json
           if-no-files-found: ignore
