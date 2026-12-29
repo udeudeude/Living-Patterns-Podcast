@@ -18,7 +18,7 @@ By the landing the window is behind you. The upstairs room faces elsewhere. But 
 
 **Here's a small practice to try.**
 
-Choose a distant feature you see regularly from one place. When weather hides it, look at what remains sharply visible. What has changed in the space between?
+From a window you pass every day, choose something nearby and something far off that seem to belong to the same picture. Imagine travelling through the air between them. Return at another hour, when the light has shifted. Does any of that distance now make itself visible?
 
 ## Concept note (not spoken)
 
