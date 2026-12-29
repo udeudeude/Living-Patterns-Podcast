@@ -54,9 +54,9 @@ def verify():
     assert master["transcription_check"]["token_similarity"] >= 0.985
     assert 210 <= master["duration_seconds"] <= 218
     assert MP3.stat().st_size == master["size_bytes"] == APPROVED_MP3_BYTES
-    assert hashlib.sha256(MP3.read_bytes()).hexdigest() == (
-        master["audio_sha256"] == APPROVED_MP3_SHA256
-    )
+    actual_sha256 = hashlib.sha256(MP3.read_bytes()).hexdigest()
+    assert actual_sha256 == master["audio_sha256"], "MP3 bytes do not match render manifest"
+    assert actual_sha256 == APPROVED_MP3_SHA256, "MP3 bytes do not match pinned approved master"
     published = json.loads((ROOT / "data/episodes.json").read_text(encoding="utf-8"))
     assert 7 <= len(published) <= 16
     if len(published) >= 9:
