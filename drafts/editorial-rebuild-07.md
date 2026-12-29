@@ -2,34 +2,35 @@
 
 **Working title:** Know where the hills are
 
-**Description:** A fleeting glimpse can give a familiar room its bearings in a world that cannot be seen from inside it.
+**Description:** The same brief view, encountered day after day, can reveal changes we would otherwise miss. A familiar frame can sharpen attention rather than dull it.
 
 ## Reflection
 
-Halfway up an ordinary staircase, a small window looks past the neighbouring roofs to a distant ridge. You see it for only two or three steps. On clear mornings its edge is sharply cut against the sky. When low cloud settles, the ridge disappears while the nearer roofs remain. Then the stair turns, and there is only the painted wall ahead.
+Halfway up an ordinary staircase, a narrow window catches the ridge beyond two neighbouring roofs. You see it for just three steps. On some mornings the ridge is sharply drawn against the sky. On others the roofs remain clear while the hills disappear. Nothing about the window has changed; the weather has entered the space between what you can see and what you know is there.
 
-A staircase carries us between rooms. For a moment, this one also tells us where those rooms are. With one hand on the rail, our eyes travel miles. The house, which can seem complete when we are inside it, becomes a small thing among roofs, hills, and changing weather.
+This is a view you encounter so often that your head turns toward it before you decide to look. Going upstairs for a book, carrying laundry, returning with a cup of tea, you pass the same patch of glass. Against the same two roofs, small changes register: a late band of sun on the higher slope, the first bare branches, the morning when clouds rest below the ridge instead of above it.
 
-Upstairs, the ridge is out of sight, but you could still point toward it. The room is unchanged. Yet the wall facing the hills is no longer merely where your sight stops. Beyond it the land rises. The view has gone, but the room has acquired a bearing.
+A visitor might notice the beautiful hill. Someone who passes this window every day may notice that the hill is missing. The difference is not better eyesight. Repetition has taught the second person what to expect, so a slight departure becomes an event. Familiarity does not always dull attention. Sometimes it gives attention something to compare.
 
-The glimpse need not be beautiful. Through a gap between buildings, you might see a railway bridge or the crown of a tree. Later, as you sit in a room where neither is visible, a train may cross that bridge, or the tree may bend in a wind you cannot feel. The glimpse has not merely given you a picture to remember. It has told you where something is happening, even while you are elsewhere.
+Upstairs the view is gone. Still, you know which wall faces the hills; you carry the weather of that distant place into a room that gives no sign of it. The stair has done more than take you between floors. For a moment, it placed your small movement inside a larger one: cloud crossing land, trees entering another season, light leaving a slope.
 
 ## Ending
 
 **Here's a small practice to try.**
 
-After passing a window with a view, go somewhere that hides it. Which wall faces what you saw? What might be happening in that direction now, while you cannot see?
+On a route you take daily, look through a familiar window without stopping. What is different from the last time you passed it?
 
 ## Concept note (not spoken)
 
-Christopher Alexander and collaborators, *A Pattern Language* (1977), pattern 134, "Zen View," pp. 641–643: https://alexander.wiki/patterns/zen-view . Alexander places glimpses at transitions to prevent a beautiful scene from becoming habitual. This episode develops a distinct consequence: a momentary view gives otherwise enclosed rooms an orientation in the actual world, not merely a spectacle or reminder of scenery. An unremarkable street or tree can serve this purpose as well as a grand prospect. This is an interpretive development of the pattern, not a claim about the authors' original intentions.
+Christopher Alexander, Sara Ishikawa, Murray Silverstein and collaborators, *A Pattern Language* (Oxford University Press, 1977), pattern 134, "Zen View," pp. 641–643: https://alexander.wiki/patterns/zen-view . Alexander argues that a distant view can remain alive when briefly encountered along a path instead of displayed continuously. This essay follows a different but compatible implication: returning to the same narrow frame can make subtle changes in weather, light and season legible. The interval and the familiarity of the vantage point are not merely ways to preserve a spectacle but ways to notice a changing world. These are the essay's interpretations, not attributed claims by Alexander.
 
 ## Critical editorial record (not spoken)
 
-- Earlier rejected drafts duplicated the established ideas of published episodes 1, 4 and 6. The revised premise remains situated in *Zen View* but concerns the orientation and continuing surroundings of a room after the brief view is lost.
-- Re-reading the original six showed that this essay's strongest move is concrete: a ridge glimpsed on the stairs changes how an upstairs room is understood without changing its dimensions.
-- The previous fourth paragraph belabored a distinction with a photograph that was too easily defeated by counterexamples. The replacement lets an ordinary railway bridge or tree continue beyond our attention, moving from orientation alone to unobserved life. The new practice asks an actual question instead of prescribing the experience the listener is supposed to have.
-- Remaining risk: an attractive but still modest intellectual claim. No recording or publication is authorized; do not turn coherence or a word count into a quality verdict.
+- Published episodes 1–6 reread in full. Their distinctive ideas concern repair, intermediate scale, shaped emptiness, visible mending, inhabited thresholds and situated irregularity. This essay must not retell their arguments.
+- Previous candidate centered the modest claim that a momentary view gives an enclosed room its bearings, then described an imagined train crossing a bridge or wind moving a distant tree. Those examples did not substantially deepen the argument. This revision replaces them with a more demanding distinction: repeated glimpses can create precise expectations, making change perceptible. It treats familiarity as a source of discernment rather than merely an obstacle to surprise.
+- Three editorial tests: (1) Do actual small observations carry the argument, or does prose merely announce a thesis? (2) Does the contrast between a visitor and a habitual passerby overstate the case? It is deliberately qualified as "might" and "may." (3) Is the fourth paragraph earned, or too neat in its movement from stair to wider world? Still worth challenging.
+- This is a working essay, not a final judgment of quality; no recording, release or alteration to the original six is authorized.
+
 ## Editorial status
 
 UNPUBLISHED / UNRECORDED / NOT APPROVED. Episode 8 and later drafts remain frozen pending the suitability of episode 7. Do not alter the original six or the public feed.
