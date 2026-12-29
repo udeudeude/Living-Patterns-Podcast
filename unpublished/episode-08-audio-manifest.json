@@ -1,0 +1,307 @@
+{
+  "number": 8,
+  "title": "Give the room another direction of light",
+  "audio_status": "machine_checked_mixed_candidate_needs_listening",
+  "publication": "NOT AUTHORIZED BY THIS WORKFLOW",
+  "original_script_blob_sha": "293561df5b1ba0bfabae0f0097d42cf9b5dd5b87",
+  "pause_score_blob_sha": "6cdc76f2b83caaf7e5a5514ee2320c25ffc5ee51",
+  "audio_sha256": "40c6b92bb0ee9f4d7c9a3c55e127731ddf78e55a1771b31db12361aea0d5fcc9",
+  "size_bytes": 3507556,
+  "duration_seconds": 219.15,
+  "narrator": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "segments": [
+    {
+      "index": 0,
+      "role": "title",
+      "text": "Give the room another direction of light.",
+      "start_seconds": 0.65,
+      "duration_seconds": 4.525,
+      "following_pause_seconds": 2.25,
+      "editorial_reason": "Introduce light as a spatial actor, then leave space for the paradoxical opening.",
+      "chunks": 1
+    },
+    {
+      "index": 1,
+      "role": "reflection",
+      "text": "A room can be bright and still make it difficult to see.",
+      "start_seconds": 7.425,
+      "duration_seconds": 5.525,
+      "following_pause_seconds": 1.35,
+      "editorial_reason": "Lead with the paradox, allowing 'bright' and 'difficult to see' to coexist.",
+      "chunks": 1
+    },
+    {
+      "index": 2,
+      "role": "reflection",
+      "text": "Stand beside its one large window and the far wall may seem dull; turn toward that window and a visitor's face becomes a silhouette.",
+      "start_seconds": 14.3,
+      "duration_seconds": 12.45,
+      "following_pause_seconds": 1.7,
+      "editorial_reason": "Two vantage points, dull wall and silhouette, need time to become one mental room.",
+      "chunks": 1
+    },
+    {
+      "index": 3,
+      "role": "reflection",
+      "text": "The quantity of daylight is not the problem.",
+      "start_seconds": 28.45,
+      "duration_seconds": 4.5,
+      "following_pause_seconds": 0.85,
+      "editorial_reason": "Short declaration that the issue is not amount; do not overemphasize it.",
+      "chunks": 1
+    },
+    {
+      "index": 4,
+      "role": "reflection",
+      "text": "The room has been given light, but nearly all of it arrives from one direction.",
+      "start_seconds": 33.8,
+      "duration_seconds": 7.35,
+      "following_pause_seconds": 3.6,
+      "editorial_reason": "Hold the directional-light discovery before describing how it reorganizes the room.",
+      "chunks": 1
+    },
+    {
+      "index": 5,
+      "role": "reflection",
+      "text": "Light does not simply fill space.",
+      "start_seconds": 44.75,
+      "duration_seconds": 3.725,
+      "following_pause_seconds": 0.75,
+      "editorial_reason": "Brief proposition about light should feel exploratory, not authoritative.",
+      "chunks": 1
+    },
+    {
+      "index": 6,
+      "role": "reflection",
+      "text": "It gives things a position in relation to one another.",
+      "start_seconds": 49.225,
+      "duration_seconds": 5.8,
+      "following_pause_seconds": 1.1,
+      "editorial_reason": "Allow the new idea of relative position to settle.",
+      "chunks": 1
+    },
+    {
+      "index": 7,
+      "role": "reflection",
+      "text": "A face has a lit side and a shaded side.",
+      "start_seconds": 56.125,
+      "duration_seconds": 4.875,
+      "following_pause_seconds": 0.8,
+      "editorial_reason": "A face with two sides is a quick, concrete observation.",
+      "chunks": 1
+    },
+    {
+      "index": 8,
+      "role": "reflection",
+      "text": "A book may be easy to read in one chair and uncomfortable in another.",
+      "start_seconds": 61.8,
+      "duration_seconds": 7.05,
+      "following_pause_seconds": 1.1,
+      "editorial_reason": "The book in different chairs extends the everyday evidence without slowing it.",
+      "chunks": 1
+    },
+    {
+      "index": 9,
+      "role": "reflection",
+      "text": "If daylight enters from a second wall, even through a modest window, those divisions can soften.",
+      "start_seconds": 69.95,
+      "duration_seconds": 9.15,
+      "following_pause_seconds": 1.35,
+      "editorial_reason": "A second opening changes the picture; allow the listener to adjust the room in imagination.",
+      "chunks": 1
+    },
+    {
+      "index": 10,
+      "role": "reflection",
+      "text": "People can turn toward each other without choosing between glare and gloom.",
+      "start_seconds": 80.45,
+      "duration_seconds": 7.275,
+      "following_pause_seconds": 3.5,
+      "editorial_reason": "The social result, seeing one another, needs breathing room before the critique of spectacle.",
+      "chunks": 1
+    },
+    {
+      "index": 11,
+      "role": "reflection",
+      "text": "This helps explain a curious failure of grand windows.",
+      "start_seconds": 91.225,
+      "duration_seconds": 5.8,
+      "following_pause_seconds": 0.95,
+      "editorial_reason": "A gentle lead into the complication of grand windows.",
+      "chunks": 1
+    },
+    {
+      "index": 12,
+      "role": "reflection",
+      "text": "One enormous view may be the spectacle of a room while making the rest harder to inhabit.",
+      "start_seconds": 97.975,
+      "duration_seconds": 8.575,
+      "following_pause_seconds": 1.5,
+      "editorial_reason": "Contrast impressive window with difficult inhabitation; give it weight.",
+      "chunks": 1
+    },
+    {
+      "index": 13,
+      "role": "reflection",
+      "text": "A smaller opening around a corner can do less for the photograph and more for the people.",
+      "start_seconds": 108.05,
+      "duration_seconds": 8.05,
+      "following_pause_seconds": 1.35,
+      "editorial_reason": "Photograph versus lived experience is the paragraph's perceptual reversal.",
+      "chunks": 1
+    },
+    {
+      "index": 14,
+      "role": "reflection",
+      "text": "It brightens the surfaces around the first window, reducing the harsh contrast between wall and sky.",
+      "start_seconds": 117.45,
+      "duration_seconds": 9.725,
+      "following_pause_seconds": 1.15,
+      "editorial_reason": "Technical clarification should not eclipse the lived observation.",
+      "chunks": 1
+    },
+    {
+      "index": 15,
+      "role": "reflection",
+      "text": "The room no longer demands that everyone face its brightest wall.",
+      "start_seconds": 128.325,
+      "duration_seconds": 6.825,
+      "following_pause_seconds": 3.75,
+      "editorial_reason": "Let the room's release from its brightest wall remain as a complete image.",
+      "chunks": 1
+    },
+    {
+      "index": 16,
+      "role": "reflection",
+      "text": "Not every room permits another window.",
+      "start_seconds": 138.9,
+      "duration_seconds": 4.525,
+      "following_pause_seconds": 0.85,
+      "editorial_reason": "Practical constraints enter plainly, not as an apology.",
+      "chunks": 1
+    },
+    {
+      "index": 17,
+      "role": "reflection",
+      "text": "Neighbouring buildings, privacy, and the shape of the house impose real limits.",
+      "start_seconds": 144.275,
+      "duration_seconds": 7.275,
+      "following_pause_seconds": 1.0,
+      "editorial_reason": "Three limits are named without adding a moralistic beat.",
+      "chunks": 1
+    },
+    {
+      "index": 18,
+      "role": "reflection",
+      "text": "But the question remains useful when the walls cannot change.",
+      "start_seconds": 152.55,
+      "duration_seconds": 6.0,
+      "following_pause_seconds": 1.2,
+      "editorial_reason": "Keep the question alive even when architectural changes are impossible.",
+      "chunks": 1
+    },
+    {
+      "index": 19,
+      "role": "reflection",
+      "text": "Moving a table, brightening the wall opposite a window, or turning a chair alters what light does between people.",
+      "start_seconds": 159.75,
+      "duration_seconds": 10.325,
+      "following_pause_seconds": 1.5,
+      "editorial_reason": "Concrete changes in furniture and reflected light should remain imaginable.",
+      "chunks": 1
+    },
+    {
+      "index": 20,
+      "role": "reflection",
+      "text": "We usually ask whether a room is bright enough.",
+      "start_seconds": 171.575,
+      "duration_seconds": 4.875,
+      "following_pause_seconds": 1.0,
+      "editorial_reason": "Present the familiar brightness question so the listener can recognize it.",
+      "chunks": 1
+    },
+    {
+      "index": 21,
+      "role": "reflection",
+      "text": "It may be wiser to ask whether its light lets us inhabit it from more than one position.",
+      "start_seconds": 177.45,
+      "duration_seconds": 8.725,
+      "following_pause_seconds": 4.25,
+      "editorial_reason": "Final reframing from quantity to freedom of position: end contemplatively.",
+      "chunks": 1
+    },
+    {
+      "index": 22,
+      "role": "transition",
+      "text": "Here's a small practice to try.",
+      "start_seconds": 190.425,
+      "duration_seconds": 3.75,
+      "following_pause_seconds": 2.2,
+      "editorial_reason": "Distinct shift from reflective argument to a quietly doable experiment.",
+      "chunks": 1
+    },
+    {
+      "index": 23,
+      "role": "practice",
+      "text": "Spend a moment in a familiar room when daylight is strong.",
+      "start_seconds": 196.375,
+      "duration_seconds": 5.8,
+      "following_pause_seconds": 1.3,
+      "editorial_reason": "Offer time to picture a room in strong daylight.",
+      "chunks": 1
+    },
+    {
+      "index": 24,
+      "role": "practice",
+      "text": "Move to two different seats.",
+      "start_seconds": 203.475,
+      "duration_seconds": 3.15,
+      "following_pause_seconds": 1.55,
+      "editorial_reason": "The two-seat action requires visual and bodily preparation.",
+      "chunks": 1
+    },
+    {
+      "index": 25,
+      "role": "practice",
+      "text": "Notice how the faces, corners, and sense of invitation change.",
+      "start_seconds": 208.175,
+      "duration_seconds": 6.775,
+      "following_pause_seconds": 4.2,
+      "editorial_reason": "Leave the question of faces, corners and invitation with the listener rather than resolving it.",
+      "chunks": 1
+    }
+  ],
+  "atmosphere": {
+    "download_url": "https://cdn.freesound.org/previews/805/805671_17258992-hq.mp3",
+    "sha256": "9d6f7ad897c0b95c50ad2e854a688e284ce84c8243c4f99f1f0e54f9cff504b4",
+    "seconds": 125.418,
+    "source_rms": 0.01867975600659462,
+    "looped": true,
+    "source_start_seconds": 0,
+    "key": "nashville-park-birds",
+    "label": "Morning birds in a Nashville city park",
+    "creator": "BenHarmSound",
+    "source_url": "https://freesound.org/people/BenHarmSound/sounds/805671/",
+    "license": "CC0",
+    "license_url": null
+  },
+  "mix": {
+    "fixed_ambience_dbfs_target": -57.5,
+    "voice_triggered_ducking_db": 0,
+    "fixed_gain_linear": 0.06805145,
+    "background_mixed_rms_dbfs": -57.52,
+    "narration_peak": 0.438,
+    "start_end_fades_only": true
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 310,
+    "script_word_count": 310,
+    "token_similarity": 0.9968,
+    "transcription_sha256": "8ed0a3084e3da787835b0a1889055b7227411be48242e54968e78b748ed9a15c",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "caveat": "Automated verification is not an independent listening audition; no publication."
+}
