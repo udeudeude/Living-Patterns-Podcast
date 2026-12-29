@@ -1,0 +1,217 @@
+{
+  "episode": 7,
+  "status": "approved_script_audio_production_authorized_not_published",
+  "branch": "essay-rebuild-07-16",
+  "source_file": "drafts/editorial-rebuild-07.md",
+  "source_blob_sha": "64f607b48629023fe3e0c4ca003b972876f4b424",
+  "narrator": "bm_george",
+  "target_speed": 0.78,
+  "pre_roll_seconds": 0.65,
+  "direction": "Slow, lucid and observational; not solemn or artificially breathy. Pauses are individually judged from the semantic turn and imagery, not rotated through a fixed list. Retain all exact approved words. Avoid ducking ambience; use only a previously cleared and very quiet fixed-level bed, if any.",
+  "segments": [
+    {
+      "text": "Know where the hills are.",
+      "role": "title",
+      "pause_after_seconds": 2.45,
+      "reason": "Set an unhurried space before the surprising first sentence."
+    },
+    {
+      "text": "One morning the hill is missing.",
+      "pause_after_seconds": 1.45,
+      "reason": "Opening inversion: let the missing hill register.",
+      "role": "reflection",
+      "paragraph": 1
+    },
+    {
+      "text": "Halfway up the stairs, the roofs across the street are perfectly clear, down to their chimney pots.",
+      "pause_after_seconds": 0.85,
+      "reason": "Allow precise near rooftops to appear.",
+      "role": "reflection",
+      "paragraph": 1
+    },
+    {
+      "text": "Beyond them there is only white.",
+      "pause_after_seconds": 1.65,
+      "reason": "White space deserves a long, unhurried beat.",
+      "role": "reflection",
+      "paragraph": 1
+    },
+    {
+      "text": "The ridge that usually rises there has disappeared into fog.",
+      "pause_after_seconds": 1.1,
+      "reason": "The fog identifies what the view has lost.",
+      "role": "reflection",
+      "paragraph": 1
+    },
+    {
+      "text": "The roofs are near enough to remain visible; somewhere farther off, the weather is different.",
+      "pause_after_seconds": 3.8,
+      "reason": "Leave the first discovery suspended before the ordinary stair routine.",
+      "role": "reflection",
+      "paragraph": 1
+    },
+    {
+      "text": "The window gives you this view for three steps.",
+      "pause_after_seconds": 0.75,
+      "reason": "The three-step vantage is brief, so its sentence is brisk.",
+      "role": "reflection",
+      "paragraph": 2
+    },
+    {
+      "text": "You pass it going up for a book or coming down with the laundry.",
+      "pause_after_seconds": 1.2,
+      "reason": "Ordinary errands create a relaxed domestic rhythm.",
+      "role": "reflection",
+      "paragraph": 2
+    },
+    {
+      "text": "There are days you scarcely notice the ridge.",
+      "pause_after_seconds": 0.9,
+      "reason": "Acknowledge inattentiveness without disapproval.",
+      "role": "reflection",
+      "paragraph": 2
+    },
+    {
+      "text": "Yet you know its outline, where the first sun reaches it, how dark it becomes after rain.",
+      "pause_after_seconds": 1.3,
+      "reason": "Let accumulated visual memory settle.",
+      "role": "reflection",
+      "paragraph": 2
+    },
+    {
+      "text": "Nobody taught you to look for these things.",
+      "pause_after_seconds": 0.6,
+      "reason": "Keep this understated, not a proclamation.",
+      "role": "reflection",
+      "paragraph": 2
+    },
+    {
+      "text": "You learned them in fragments, on your way to something else.",
+      "pause_after_seconds": 1.15,
+      "reason": "The phrase 'in fragments' asks for quiet recognition.",
+      "role": "reflection",
+      "paragraph": 2
+    },
+    {
+      "text": "On the morning the ridge vanishes, you discover how precisely you expected it to be there.",
+      "pause_after_seconds": 4.1,
+      "reason": "Longer paragraph turn after expectation becomes perceptible.",
+      "role": "reflection",
+      "paragraph": 2
+    },
+    {
+      "text": "Ordinarily, the rooftops and hillside seem arranged in one picture: near roofs, distant ridge, a strip of sky.",
+      "pause_after_seconds": 0.95,
+      "reason": "Invite the listener to assemble the picture.",
+      "role": "reflection",
+      "paragraph": 3
+    },
+    {
+      "text": "Fog pulls the picture apart.",
+      "pause_after_seconds": 1.9,
+      "reason": "A clear perceptual break: hold the sudden disassembly.",
+      "role": "reflection",
+      "paragraph": 3
+    },
+    {
+      "text": "The roofs remain; the ridge is still there, though you cannot see it.",
+      "pause_after_seconds": 1.05,
+      "reason": "The ridge continues to exist unseen; don't rush.",
+      "role": "reflection",
+      "paragraph": 3
+    },
+    {
+      "text": "What has changed is the air between them.",
+      "pause_after_seconds": 2,
+      "reason": "The conceptual revelation: the intervening air, followed by substantial silence.",
+      "role": "reflection",
+      "paragraph": 3
+    },
+    {
+      "text": "A stretch of space you usually look through without noticing now has a presence of its own.",
+      "pause_after_seconds": 1,
+      "reason": "Give the newly visible medium its own space.",
+      "role": "reflection",
+      "paragraph": 3
+    },
+    {
+      "text": "It holds weather that may never reach the street.",
+      "pause_after_seconds": 3.8,
+      "reason": "Hold the thought before bringing it back inside.",
+      "role": "reflection",
+      "paragraph": 3
+    },
+    {
+      "text": "By the landing the window is behind you.",
+      "pause_after_seconds": 0.8,
+      "reason": "Shift gently from outdoors to landing.",
+      "role": "reflection",
+      "paragraph": 4
+    },
+    {
+      "text": "The upstairs room faces elsewhere.",
+      "pause_after_seconds": 1.1,
+      "reason": "Leave a small space between two closing locations.",
+      "role": "reflection",
+      "paragraph": 4
+    },
+    {
+      "text": "But you know something about the world outside the walls that you did not know yesterday: clear air here, fog farther away, a hill still hidden beyond it.",
+      "pause_after_seconds": 1.4,
+      "reason": "Do not rush near/far contrast; let its list be heard.",
+      "role": "reflection",
+      "paragraph": 4
+    },
+    {
+      "text": "The brief glimpse has not simply failed to show the ridge.",
+      "pause_after_seconds": 0.85,
+      "reason": "Prepare the final reversal.",
+      "role": "reflection",
+      "paragraph": 4
+    },
+    {
+      "text": "It has made you notice the distance you normally see straight through.",
+      "pause_after_seconds": 4.5,
+      "reason": "A generous hold before inviting listener participation.",
+      "role": "reflection",
+      "paragraph": 4
+    },
+    {
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "pause_after_seconds": 2.45,
+      "reason": "Gentle change of address: contemplation to invitation."
+    },
+    {
+      "text": "From a window you pass every day, choose something nearby and something far off that seem to belong to the same picture.",
+      "role": "practice",
+      "pause_after_seconds": 1.2,
+      "reason": "Choose a regular view; don't rush the next instruction."
+    },
+    {
+      "text": "Imagine travelling through the air between them.",
+      "role": "practice",
+      "pause_after_seconds": 1.85,
+      "reason": "Leave genuine time to imagine depth between near and far."
+    },
+    {
+      "text": "Return at another hour, when the light has shifted.",
+      "role": "practice",
+      "pause_after_seconds": 1.2,
+      "reason": "Permit the listener to anticipate returning at another hour."
+    },
+    {
+      "text": "Does any of that distance now make itself visible?",
+      "role": "practice",
+      "pause_after_seconds": 4,
+      "reason": "The concluding question should remain open rather than close like a lesson."
+    }
+  ],
+  "quality_checks": [
+    "Confirm every approved title, reflection sentence and ending sentence appears exactly once, in order.",
+    "Inspect actual rendered durations for rushed or dead passages; adjust pause score by listening, not by fixed averages.",
+    "Run independent speech recognition for omissions and pronunciations; independently listen to the final master before release.",
+    "Do not resume rendering rejected historical episodes 7-16; this score is exclusively for the newly approved episode 7.",
+    "Do not edit or replace original 1-6, and do not publish unless audio review and all release constraints are met."
+  ]
+}
