@@ -1,0 +1,41 @@
+name: Independently verify original Episode 12 private MP3
+on:
+  pull_request:
+    paths:
+      - "unpublished/episode-12-*"
+      - "scripts/check_original_12_asset.py"
+      - "scripts/test_original_12_decode.py"
+      - "scripts/render_original_12.py"
+      - "drafts/editorial-rebuild-11.md"
+      - "production/episode-12-performance-score.json"
+      - ".github/workflows/verify-original-12-audio.yml"
+  push:
+    branches: [main]
+    paths:
+      - "unpublished/episode-12-*"
+      - "scripts/check_original_12_asset.py"
+      - "scripts/test_original_12_decode.py"
+      - "drafts/editorial-rebuild-11.md"
+      - "production/episode-12-performance-score.json"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install independent FFmpeg decoder
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+      - name: Pin the original 29-sentence George voice master
+        run: python3 scripts/check_original_12_asset.py
+      - name: Decode E12 MP3 and measure real waveform levels and pauses
+        run: python3 scripts/test_original_12_decode.py
+      - name: Preserve earlier original and approved episodes
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py
+          python3 scripts/check_original_10_asset.py
