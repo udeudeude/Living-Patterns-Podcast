@@ -1,0 +1,211 @@
+{
+  "episode": 15,
+  "status": "internal_editorial_candidate_unpublished_no_audio_authorized",
+  "source_file": "drafts/editorial-rebuild-15.md",
+  "source_blob_sha": "012f2f9063720dfc2a9de00a5d702470f07ce16b",
+  "narrator": "bm_george",
+  "target_speed": 0.78,
+  "pre_roll_seconds": 0.77,
+  "direction": "An everyday supper errand reveals how a supposedly efficient crossing becomes an interruption. Make the held jug and leaning listener concrete, not theatrical. Contrast routes and the same person's two arrivals, then uncover how a loop can allow voluntary greeting instead of enforced contact. Resist praising every open plan; give the center of a gathering protection from traffic. Deliver the final social reversal plainly. Original near-silent voice, no stock party sounds. Each rest protects a distinct perception.",
+  "segments": [
+    {
+      "text": "A way through without a demand.",
+      "role": "title",
+      "pause_after_seconds": 2.43,
+      "reason": "The title names a route and a social obligation; leave their relation unexplained."
+    },
+    {
+      "text": "At a crowded supper, a guest takes an empty water jug towards the kitchen.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.17,
+      "reason": "Land immediately in an ordinary supper errand before naming architecture."
+    },
+    {
+      "text": "The direct route cuts between two armchairs.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.12,
+      "reason": "The short direct path establishes the apparently efficient arrangement."
+    },
+    {
+      "text": "One person is telling a story; the other has leaned forward to listen.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.27,
+      "reason": "The leaning listener reveals what a central crossing would disturb."
+    },
+    {
+      "text": "The guest stops with the jug against his hip.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.83,
+      "reason": "The held jug makes a minor errand become a visible social hesitation."
+    },
+    {
+      "text": "He is not blocking a doorway, yet walking through would feel like opening a door in the middle of a sentence.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 3.11,
+      "reason": "Give the etiquette of walking between chairs space before introducing another route."
+    },
+    {
+      "text": "Behind the chairs, a second route follows the window and turns beside a low shelf.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.41,
+      "reason": "The second route must feel like a real spatial alternative, not a moral escape."
+    },
+    {
+      "text": "It is only a few steps longer.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.09,
+      "reason": "The extra distance names the small physical cost of social freedom."
+    },
+    {
+      "text": "The guest goes that way, catches a glimpse of the garden, and returns with water.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.34,
+      "reason": "The glimpse of the garden lets movement offer pleasure of its own."
+    },
+    {
+      "text": "This time the storyteller has finished, and someone lifts a glass towards him.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.44,
+      "reason": "Return to the same room under different circumstances, without a moral announcement."
+    },
+    {
+      "text": "He steps into the circle.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.16,
+      "reason": "The lifted glass establishes an invitation that does not require interruption."
+    },
+    {
+      "text": "The two journeys have covered almost the same ground, but the room has allowed two different kinds of arrival.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 3.32,
+      "reason": "The guest now chooses to join rather than interrupt; let that reversal settle."
+    },
+    {
+      "text": "We are used to judging a route by how directly it connects its ends.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.29,
+      "reason": "Introduce the familiar claim of efficiency without making it a straw man."
+    },
+    {
+      "text": "In a lived-in room, that is only half the question.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.25,
+      "reason": "Switch attention from distances on a plan to the use of an occupied room."
+    },
+    {
+      "text": "A path drawn straight through a gathering can make every small errand ask permission of the people who are sitting there.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.38,
+      "reason": "The straight path places a small but real demand on an absorbed group."
+    },
+    {
+      "text": "A path that skirts its edge can offer a greeting without demanding one.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.54,
+      "reason": "The edge offers a greeting as a possibility, not as an obligation."
+    },
+    {
+      "text": "The difference is not whether people meet.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.62,
+      "reason": "Reject the idea that more meetings, by themselves, are the design objective."
+    },
+    {
+      "text": "It is whether the meeting can happen without interrupting something already alive.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 2.21,
+      "reason": "Consent to encounter is revealed as the difference between social contact and disruption."
+    },
+    {
+      "text": "Two ways through a room are also two ways of attending to one another.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 3.69,
+      "reason": "State that two routes permit two ways of attending to other people, then rest."
+    },
+    {
+      "text": "That does not mean turning all rooms into thoroughfares.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.42,
+      "reason": "Firmly reject the naive transformation of every room into a thoroughfare."
+    },
+    {
+      "text": "If the only chair is placed in the main stream of movement, nobody can settle into it.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.26,
+      "reason": "Give the sole chair's exposure to traffic a moment of discomfort."
+    },
+    {
+      "text": "The generous arrangement gives the crossing an edge of its own, perhaps a window or a place to pause, while keeping the middle available to those who wish to stay.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.15,
+      "reason": "Locate the crossing along an edge so the room's center remains available for staying."
+    },
+    {
+      "text": "A loop makes the distinction practical: someone can pass, return, linger, or quietly take another way.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.67,
+      "reason": "The loop enables passing, returning, lingering and withdrawal without awkwardness."
+    },
+    {
+      "text": "The kindness of such a plan is easy to miss on paper.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.73,
+      "reason": "The plan's subtle kindness is hard to draw; leave the listener a beat to perceive it."
+    },
+    {
+      "text": "It does not force people together.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.94,
+      "reason": "Keep the negative thesis short: architecture cannot make people socialize well by force."
+    },
+    {
+      "text": "It makes their encounters voluntary.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 3.89,
+      "reason": "Let the voluntary encounter close the conceptual argument without sentimentality."
+    },
+    {
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "pause_after_seconds": 2.17,
+      "reason": "Separate the essay from the small physical observation the listener might make."
+    },
+    {
+      "text": "Watch how people move through a room that is already occupied.",
+      "role": "practice",
+      "pause_after_seconds": 1.77,
+      "reason": "Invite precise observation of actual movement through an occupied room."
+    },
+    {
+      "text": "Where must they interrupt, and where can they choose whether to join in?",
+      "role": "practice",
+      "pause_after_seconds": 4.23,
+      "reason": "End by asking which journeys compel interruption and which let contact be chosen."
+    }
+  ]
+}

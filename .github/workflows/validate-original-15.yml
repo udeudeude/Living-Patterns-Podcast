@@ -1,0 +1,33 @@
+name: Validate original Episode 15 editorial score
+on:
+  pull_request:
+    paths:
+      - "drafts/editorial-rebuild-15.md"
+      - "production/episode-15-performance-score.json"
+      - "scripts/test_episode_15_score.py"
+      - ".github/workflows/validate-original-15.yml"
+  push:
+    branches: [main]
+    paths:
+      - "drafts/editorial-rebuild-15.md"
+      - "production/episode-15-performance-score.json"
+      - "scripts/test_episode_15_score.py"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lock exact original E15 words, 29 distinct rests and no batch release
+        run: python3 scripts/test_episode_15_score.py
+      - name: Verify published originals and previous approved sound masters
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py
+          python3 scripts/check_original_10_asset.py
+          python3 scripts/check_original_11_asset.py
+          python3 scripts/check_original_12_asset.py
+          python3 scripts/check_original_13_asset.py
+          python3 scripts/check_original_14_asset.py
