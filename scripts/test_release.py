@@ -39,19 +39,29 @@ published_end = baseline + [{"number": n, "status": "published"} for n in range(
 assert select_next(published_end, [], now) is None
 print("PASS: disabled release, no reserve, no drafts, hard stop after episode 16")
 
-# Regression: protected main cannot receive direct pushes from GitHub Actions.
-# Audio and release candidates must be committed to unprotected branches and
-# merged by an authorized GitHub connector via the mandatory PR path.
-workflow = (ROOT / '.github/workflows/publish-trial.yml').read_text()
-reserve_workflow = (ROOT / '.github/workflows/replenish-trial.yml').read_text()
-assert 'git push --force origin HEAD:refs/heads/trial-release-next' in workflow
-assert 'git push --force origin HEAD:refs/heads/trial-reserve-queue' in reserve_workflow
-assert 'git push origin HEAD:main' not in workflow + reserve_workflow
-assert 'refs/heads/main' not in workflow
-assert "cron: '13 12 * * *'" in workflow
-assert "cron: '13 13 * * *'" in workflow
+# Regression: individual, source-pinned stages cannot push protected main.
+# The rejected batch-run Action definitions are intentionally deleted.
+obsolete = [
+    '.github/workflows/publish-trial.yml',
+    '.github/workflows/replenish-trial.yml',
+    '.github/workflows/render-trial.yml',
+]
+assert all(not (ROOT / p).exists() for p in obsolete)
+individual = {
+    8: ('.github/workflows/prepare-approved-08.yml', 'trial-approved-08-next'),
+    9: ('.github/workflows/prepare-approved-09.yml', 'trial-approved-09-next'),
+    10: ('.github/workflows/prepare-original-10.yml', 'trial-original-10-next'),
+    11: ('.github/workflows/prepare-original-11.yml', 'trial-original-11-next'),
+}
+for episode, (path, branch_name) in individual.items():
+    workflow = (ROOT / path).read_text()
+    assert f'git push origin HEAD:refs/heads/{branch_name}' in workflow, (
+        f'Individual E{episode:02} release must stage on its own branch')
+    assert 'git push origin HEAD:main' not in workflow
+    assert 'refs/heads/main' not in workflow
+    assert "cron: '13 12 * * *'" in workflow and "cron: '13 13 * * *'" in workflow
 assert 'not_before' in control and control['not_before'] == '2026-12-28T12:13:00Z'
-print('PASS: mandatory PR staging, retry slot, and December 28 release preparation')
+print('PASS: four individual, date-gated release candidates; old batch workflows retired')
 
 # Regression: the 08:13 fallback must never force-overwrite an unmerged
 # candidate staged by the 07:13 run; stale merged branches remain reusable.
