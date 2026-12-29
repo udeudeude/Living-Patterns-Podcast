@@ -57,15 +57,6 @@ Sources:
 - https://support.spotify.com/us/creators/article/adding-a-new-show-to-your-spotify-for-creators-account/
 - https://rss.com/pricing/
 
-## Critical separate issue: Apple Podcasts directory registration
-
-Apple's *current* first-party Podcasts Connect enrollment instructions explicitly say to activate the Apple Account with a **valid payment method** even when submitting a **free** RSS podcast:
-https://podcasters.apple.com/support/5443-create-an-account
-
-This is a **real unresolved collision** with the listener's no-billing-card rule. An Apple Account with an already-attached, acceptable payment method might satisfy enrollment without asking for a new card, but do **not** presume that the user has or is willing to use one. Investigate a legitimate card-free way of using the existing Apple Account or submission by a partner on behalf of creators, and confirm current requirements before promising Apple directory listing. Spotify's external-RSS submission is documented with free Spotify account and email verification:
-https://support.spotify.com/us/creators/article/claiming-your-podcast-on-spotify-for-creators/
-Other independent podcast indexes and card-free directory catalogs remain possible regardless of Apple's policy.
-
 ## Provider acceptance test: before selection
 
 Using a non-sensitive original test MP3 under a free account (never publish the actual unreleased scripts as a test):
