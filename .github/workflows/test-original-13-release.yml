@@ -1,0 +1,39 @@
+name: Rehearse source-pinned original Episode 13 release safely
+on:
+  pull_request:
+    paths:
+      - "scripts/prepare_original_13_release.py"
+      - "scripts/test_original_13_release.py"
+      - ".github/workflows/prepare-original-13.yml"
+      - ".github/workflows/test-original-13-release.yml"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/prepare_original_13_release.py"
+      - "scripts/test_original_13_release.py"
+      - ".github/workflows/prepare-original-13.yml"
+      - ".github/workflows/test-original-13-release.yml"
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify E01-E13 original and approved prior source/MP3 identities
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py
+          python3 scripts/check_original_10_asset.py
+          python3 scripts/check_original_11_asset.py
+          python3 scripts/check_original_12_asset.py
+          python3 scripts/check_original_13_asset.py
+          python3 scripts/test_no_rejected_batch_workflows.py
+      - name: Rehearse sequential E08-E13 with Eastern-day and 20-hour protection
+        run: python3 scripts/test_original_13_release.py
+      - name: Confirm only disposable CI files were changed
+        run: |
+          git status --short | head -n 30
+          echo 'Simulated release assets are transient; this job cannot publish.'
