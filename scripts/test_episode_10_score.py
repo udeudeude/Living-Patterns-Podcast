@@ -60,9 +60,13 @@ def check():
     assert all(x["reason"] and len(x["reason"]) >= 35 for x in scored)
     assert all(0.5 <= x["pause_after_seconds"] <= 5.0 for x in scored)
     assert len({x["pause_after_seconds"] for x in scored}) >= 15, "Mechanical pause pattern"
-    assert all(scored[i + 1]["paragraph"] == n for n, p in enumerate(paragraphs)
-               for i in [sum(len(split_sentences(z)) for z in paragraphs[:n-1]) + k
-                         for k in range(len(split_sentences(p)))])
+    position = 1
+    for n, p in enumerate(paragraphs, start=1):
+        count = len(split_sentences(p))
+        assert all(x["role"] == "reflection" and x["paragraph"] == n
+                   for x in scored[position:position + count])
+        position += count
+    assert scored[position]["role"] == "transition"
     # A future renderer may read the score, but this editorial-only process can
     # never unlock the withdrawn batch release or publish out of order.
     episodes = json.loads((ROOT / "data/episodes.json").read_text())
