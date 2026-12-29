@@ -32,3 +32,17 @@ GitHub Actions checked all of these against observed real network responses. Thi
 5. Keep the current functioning six-plus advance podcast feed intact until the replacement media delivery and backup scheme are verified.
 
 The diagnostic was run through a temporary extra unit test in a PR; that integration was removed again after the live evidence was collected. The standalone read-only probe remains reusable without making every future pull request depend on an external website.
+
+
+## Independent second-server check (2026-12-29)
+
+A second run from GitHub Actions **passed on TWO DIFFERENT redirected Archive content hosts**, not merely two paths served by one host.
+
+- Job: https://github.com/udeudeude/Living-Patterns-Podcast/actions/runs/52565412807/job/162643231570
+- Executable: `scripts/probe_internet_archive_second_server.py` (read-only, no account, no uploaded audio).
+- **United States media server:** `ia601403.us.archive.org`, item `virginbirthofchrist_2612_librivox`, MP3 `virginbirthchrist_01_machen_128kb.mp3`, 2,421,327 bytes.
+- **Canadian media server:** `dn710908.ca.archive.org`, item `householdwords21_2612_librivox`, MP3 `householdwords21_06_dickens_128kb.mp3`, 3,317,431 bytes.
+
+On **each** server, `HEAD` returned **200** with correct advertised MP3 length, and two disjoint `Range` requests (`0-1023`, `32768-33791`) returned **206**, exactly 1,024 bytes and matching `Content-Range` and `Content-Length`. Both stable `https://archive.org/download/...` URLs redirected correctly. No fetch errors occurred during sample selection.
+
+**Revised assessment:** Basic HTTP streaming compatibility is no longer a speculative objection on these tested servers. This is still not a measurement of every Archive node, slow/large downloads, reliability over time, publication/derivative latency, or first-hand Apple Podcasts seek/download behaviour for a podcast uploaded to a user-owned Archive item. Those require a disposable user-account upload and real-device subscription before migrating the podcast media.
