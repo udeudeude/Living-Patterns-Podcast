@@ -1,0 +1,30 @@
+name: Validate original episode 11 editorial score
+on:
+  pull_request:
+    paths:
+      - "drafts/editorial-rebuild-11.md"
+      - "production/episode-11-performance-score.json"
+      - "scripts/test_episode_11_score.py"
+      - ".github/workflows/verify-episode-11.yml"
+  push:
+    branches: [main]
+    paths:
+      - "drafts/editorial-rebuild-11.md"
+      - "production/episode-11-performance-score.json"
+      - "scripts/test_episode_11_score.py"
+      - ".github/workflows/verify-episode-11.yml"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify exact E11 words, source, 29 distinct scored beats
+        run: python3 scripts/test_episode_11_score.py
+      - name: Verify earlier scripts and closed withdrawn release gate
+        run: |
+          python3 scripts/test_episode_10_score.py
+          python3 scripts/test_approved_09_score.py
+          python3 scripts/check_original_six.py
+          python3 scripts/build.py --check
