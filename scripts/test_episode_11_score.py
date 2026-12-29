@@ -11,7 +11,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "drafts/editorial-rebuild-10.md"
+SOURCE = ROOT / "drafts/editorial-rebuild-11.md"
 SCORE = ROOT / "production/episode-11-performance-score.json"
 
 
@@ -37,7 +37,7 @@ def check():
     manuscript = raw.decode("utf-8")
     score = json.loads(SCORE.read_text(encoding="utf-8"))
     assert score["episode"] == 11
-    assert score["source_file"] == "drafts/editorial-rebuild-10.md"
+    assert score["source_file"] == "drafts/editorial-rebuild-11.md"
     assert blob_hash(raw) == "030325cb847addcda9da8d5c33d35d902912274a", "E11 script changed without deliberate revision"
     assert score["source_blob_sha"] == blob_hash(raw), "E11 prose changed without re-scoring"
     assert score["narrator"] == "bm_george" and score["target_speed"] == 0.78
