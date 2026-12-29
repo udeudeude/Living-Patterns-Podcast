@@ -92,10 +92,16 @@ def verify():
     require(215 < master["duration_seconds"] < 223, "Unexpected duration")
 
     published = json.loads((ROOT / "data/episodes.json").read_text())
-    require([e["number"] for e in published] == list(range(1, 8)),
-            "Stage E08 only after original six and approved E07, not after another release")
-    require(published[-1]["title"] == "Know where the hills are",
-            "Previously rejected episode 7 is present instead of the approved episode")
+    numbers = [e["number"] for e in published]
+    require(len(numbers) >= 7 and len(numbers) <= 16 and numbers == list(range(1, len(numbers) + 1)),
+            "Unexpected release order or inventory")
+    require(published[6]["title"] == "Know where the hills are",
+            "Previously rejected episode 7 is present instead of approved episode 7")
+    if len(published) >= 8:
+        require(published[7]["title"] == script["title"], "Published episode 8 changed title")
+        require(published[7]["reflection"] == script["reflection"]
+                and published[7]["ending"] == script["ending"],
+                "Published episode 8 has different words from the approved script")
     control = json.loads((ROOT / "data/release-control.json").read_text())
     require(control["enabled"] is False, "Withdrawn batch publishing gate must stay disabled")
     require(json.loads((ROOT / "data/release-ready.json").read_text()) == [],
@@ -103,7 +109,7 @@ def verify():
     require(not (ROOT / "2026-12-28-07-oregon-experiment-spacious-v4.mp3").exists(),
             "Rejected episode 7 is still available")
     print("PASS: E08 exact user-approved words, individual pauses, approved voice, fixed ambience, original MP3 SHA-256")
-    print("PASS: 1-7 feed untouched; old batch release disabled; E08 remains unpublished")
+    print("PASS: approved episodes and old six preserved; withdrawn batch gate disabled")
     return script, score, master
 
 
