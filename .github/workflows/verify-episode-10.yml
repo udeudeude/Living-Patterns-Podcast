@@ -1,0 +1,30 @@
+name: Validate original episode 10 editorial score
+on:
+  pull_request:
+    paths:
+      - "drafts/editorial-rebuild-10.md"
+      - "production/episode-10-performance-score.json"
+      - "scripts/test_episode_10_score.py"
+      - ".github/workflows/verify-episode-10.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "drafts/editorial-rebuild-10.md"
+      - "production/episode-10-performance-score.json"
+      - "scripts/test_episode_10_score.py"
+      - ".github/workflows/verify-episode-10.yml"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run exact script, source hash, 27-sentence and individual pauses checks
+        run: python3 scripts/test_episode_10_score.py
+      - name: Preserve existing published scripts and disabled old batch gate
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/build.py --check
+          python3 scripts/test_approved_08_release.py
