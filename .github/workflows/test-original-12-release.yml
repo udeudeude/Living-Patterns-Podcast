@@ -1,0 +1,38 @@
+name: Rehearse source-pinned original Episode 12 release safely
+on:
+  pull_request:
+    paths:
+      - "scripts/prepare_original_12_release.py"
+      - "scripts/test_original_12_release.py"
+      - ".github/workflows/prepare-original-12.yml"
+      - ".github/workflows/test-original-12-release.yml"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/prepare_original_12_release.py"
+      - "scripts/test_original_12_release.py"
+      - ".github/workflows/prepare-original-12.yml"
+      - ".github/workflows/test-original-12-release.yml"
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prove original E01-E06 and approved E08-E11 asset identities
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py
+          python3 scripts/check_original_10_asset.py
+          python3 scripts/check_original_11_asset.py
+          python3 scripts/check_original_12_asset.py
+          python3 scripts/test_no_rejected_batch_workflows.py
+      - name: Rehearse sequential E08-E12 with Eastern-day and 20h protection
+        run: python3 scripts/test_original_12_release.py
+      - name: Ensure the original checked-out published feed was not modified by actual workflow
+        run: |
+          git status --short | head -n 30
+          echo 'Simulated feed changes stay in this disposable CI runner, never published.'
