@@ -4,6 +4,10 @@ on:
     branches: [main]
     paths: ["feed.xml", "data/episodes.json", ".github/workflows/verify-live-feed.yml", "scripts/verify_live_feed.py"]
   workflow_dispatch:
+  schedule:
+    # Daily after the normal private-pilot release window; alert on stale RSS,
+    # bad bytes, unexpected enclosure metadata or broken HTTP 206 seeking.
+    - cron: '37 14 * * *'
 permissions:
   contents: read
 jobs:
