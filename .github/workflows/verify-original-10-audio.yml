@@ -1,0 +1,45 @@
+name: Independently verify original Episode 10 private MP3
+
+on:
+  pull_request:
+    paths:
+      - "unpublished/episode-10-*"
+      - "scripts/check_original_10_asset.py"
+      - "scripts/test_original_10_decode.py"
+      - "scripts/render_original_10.py"
+      - "drafts/editorial-rebuild-10.md"
+      - "production/episode-10-performance-score.json"
+      - ".github/workflows/verify-original-10-audio.yml"
+  push:
+    branches: [main]
+    paths:
+      - "unpublished/episode-10-*"
+      - "scripts/check_original_10_asset.py"
+      - "scripts/test_original_10_decode.py"
+      - "drafts/editorial-rebuild-10.md"
+      - "production/episode-10-performance-score.json"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFmpeg tools for independent audio decoding
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          command -v ffmpeg
+          command -v ffprobe
+      - name: Verify pinned original manuscript, scoring, narration and legacy gate
+        run: python3 scripts/check_original_10_asset.py
+      - name: Independently decode MP3 and measure program and boundary silence
+        run: python3 scripts/test_original_10_decode.py
+      - name: Verify all prior published masters still unchanged
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py

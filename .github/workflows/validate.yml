@@ -46,3 +46,6 @@ jobs:
 
       - name: Rehearse E09 exact approval after E08, 20-hour and Eastern-calendar gates
         run: python3 scripts/test_approved_09_release.py
+
+      - name: Pin original E10 private master and verify approved words, pause timing and SHA
+        run: python3 scripts/check_original_10_asset.py
