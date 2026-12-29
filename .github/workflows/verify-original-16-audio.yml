@@ -1,0 +1,46 @@
+name: Independently audit original Episode 16 private MP3
+on:
+  pull_request:
+    paths:
+      - "unpublished/episode-16-*"
+      - "scripts/check_original_16_asset.py"
+      - "scripts/test_original_16_decode.py"
+      - "scripts/render_original_16.py"
+      - "drafts/editorial-rebuild-16.md"
+      - "production/episode-16-performance-score.json"
+      - ".github/workflows/verify-original-16-audio.yml"
+  push:
+    branches: [main]
+    paths:
+      - "unpublished/episode-16-*"
+      - "scripts/check_original_16_asset.py"
+      - "scripts/test_original_16_decode.py"
+      - "drafts/editorial-rebuild-16.md"
+      - "production/episode-16-performance-score.json"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install independent MP3 decoder
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+      - name: Check original E16 exact text, 29 scored phrases and SHA-pinned master
+        run: python3 scripts/check_original_16_asset.py
+      - name: Decode the full E16 MP3 and measure real audio levels
+        run: python3 scripts/test_original_16_decode.py
+      - name: Preserve original published six and approved script/audio of E08-E15
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py
+          python3 scripts/check_original_10_asset.py
+          python3 scripts/check_original_11_asset.py
+          python3 scripts/check_original_12_asset.py
+          python3 scripts/check_original_13_asset.py
+          python3 scripts/check_original_14_asset.py
+          python3 scripts/test_episode_15_score.py

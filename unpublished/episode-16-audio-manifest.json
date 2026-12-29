@@ -1,0 +1,326 @@
+{
+  "number": 16,
+  "title": "What the pear tree asks",
+  "audio_status": "machine_checked_original_unpublished_needs_listening",
+  "publication": "NOT AUTHORIZED BY THIS WORKFLOW",
+  "original_script_blob_sha": "4aae1bf2e4930a6d716bc8eb3a593876cc0f9356",
+  "pause_score_blob_sha": "f4b9ac15876e96e4708696a5497d2f27c38beb30",
+  "audio_sha256": "53b5f83a0b09e536c07fa89433fe6872ad913f81ea84af6ed514913193840aa3",
+  "size_bytes": 4230207,
+  "duration_seconds": 264.33,
+  "narrator": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "segments": [
+    {
+      "index": 0,
+      "text": "What the pear tree asks.",
+      "role": "title",
+      "start_seconds": 0.72,
+      "duration_seconds": 2.95,
+      "following_pause_seconds": 2.27,
+      "editorial_reason": "The title is deliberately a question about an ordinary tree, not a gardening instruction.",
+      "chunks": 1
+    },
+    {
+      "index": 1,
+      "text": "In January, the pear tree beside the footpath looks like an odd choice for a public square.",
+      "role": "reflection",
+      "start_seconds": 5.94,
+      "duration_seconds": 8.525,
+      "following_pause_seconds": 1.38,
+      "editorial_reason": "Open with an actual winter month so the imagined bare tree matches the pilot's January season.",
+      "chunks": 1
+    },
+    {
+      "index": 2,
+      "text": "Its branches are bare, and there is nothing under it but a patch of dark grass.",
+      "role": "reflection",
+      "start_seconds": 15.845,
+      "duration_seconds": 7.25,
+      "following_pause_seconds": 1.16,
+      "editorial_reason": "Let the lack of visible fruit and dark grass make the tree briefly unremarkable.",
+      "chunks": 1
+    },
+    {
+      "index": 3,
+      "text": "Someone new to the neighborhood might pass without knowing why it stands on common ground instead of in a private garden.",
+      "role": "reflection",
+      "start_seconds": 24.255,
+      "duration_seconds": 10.675,
+      "following_pause_seconds": 1.74,
+      "editorial_reason": "The location on common rather than private ground introduces a quiet ownership puzzle.",
+      "chunks": 1
+    },
+    {
+      "index": 4,
+      "text": "In late summer, a small sign appears on the fence: Pears ready to pick.",
+      "role": "reflection",
+      "start_seconds": 36.67,
+      "duration_seconds": 6.975,
+      "following_pause_seconds": 1.29,
+      "editorial_reason": "The summer sign reveals the tree's seasonal public identity without yet explaining maintenance.",
+      "chunks": 1
+    },
+    {
+      "index": 5,
+      "text": "People arrive with baskets, and the path smells faintly of fruit.",
+      "role": "reflection",
+      "start_seconds": 44.935,
+      "duration_seconds": 6.4,
+      "following_pause_seconds": 1.52,
+      "editorial_reason": "People and baskets give the commons a concrete, lived harvest rather than an abstract claim.",
+      "chunks": 1
+    },
+    {
+      "index": 6,
+      "text": "The tree has changed the calendar of the place.",
+      "role": "reflection",
+      "start_seconds": 52.855,
+      "duration_seconds": 4.95,
+      "following_pause_seconds": 3.44,
+      "editorial_reason": "The first reversal is that a single tree visibly alters a neighborhood's annual calendar.",
+      "chunks": 1
+    },
+    {
+      "index": 7,
+      "text": "The pears are not quite gifts that arrive unaided.",
+      "role": "reflection",
+      "start_seconds": 61.245,
+      "duration_seconds": 5.25,
+      "following_pause_seconds": 1.17,
+      "editorial_reason": "Qualify the idea of fruit as effortless bounty before discussing human work.",
+      "chunks": 1
+    },
+    {
+      "index": 8,
+      "text": "Someone checked the branches in winter, and someone noticed when the first fruit began to fall.",
+      "role": "reflection",
+      "start_seconds": 67.665,
+      "duration_seconds": 8.7,
+      "following_pause_seconds": 1.47,
+      "editorial_reason": "Make winter inspection and noticing the first windfalls part of a year's quiet labor.",
+      "chunks": 1
+    },
+    {
+      "index": 9,
+      "text": "Others bring a ladder, share the picking, and clear the bruised pears before the path becomes slippery.",
+      "role": "reflection",
+      "start_seconds": 77.835,
+      "duration_seconds": 8.925,
+      "following_pause_seconds": 1.85,
+      "editorial_reason": "Give the picking and safety work concrete people, ladders and slippery fallen pears.",
+      "chunks": 1
+    },
+    {
+      "index": 10,
+      "text": "A neighbor writes the sign so nobody has to guess whether the harvest is welcome.",
+      "role": "reflection",
+      "start_seconds": 88.61,
+      "duration_seconds": 7.675,
+      "following_pause_seconds": 1.23,
+      "editorial_reason": "The sign explains consent and removes uncertainty about the shared harvest.",
+      "chunks": 1
+    },
+    {
+      "index": 11,
+      "text": "In spring the tree seemed to be doing everything itself.",
+      "role": "reflection",
+      "start_seconds": 97.515,
+      "duration_seconds": 5.4,
+      "following_pause_seconds": 1.64,
+      "editorial_reason": "Contrast the seeming autonomy of spring growth with the actual labor it conceals.",
+      "chunks": 1
+    },
+    {
+      "index": 12,
+      "text": "By autumn, its fruit reveals a quiet arrangement among people.",
+      "role": "reflection",
+      "start_seconds": 104.555,
+      "duration_seconds": 6.675,
+      "following_pause_seconds": 3.61,
+      "editorial_reason": "Let the network of people emerge in the very same fruit that appeared to come alone.",
+      "chunks": 1
+    },
+    {
+      "index": 13,
+      "text": "We often speak of common ground as though it were land with no particular owner and therefore no particular duties.",
+      "role": "reflection",
+      "start_seconds": 114.84,
+      "duration_seconds": 10.575,
+      "following_pause_seconds": 1.42,
+      "editorial_reason": "Interrogate the mistaken notion that common ground has no specific custodians.",
+      "chunks": 1
+    },
+    {
+      "index": 14,
+      "text": "A working fruit tree asks a more exact question: who will care for it next?",
+      "role": "reflection",
+      "start_seconds": 126.835,
+      "duration_seconds": 7.15,
+      "following_pause_seconds": 1.26,
+      "editorial_reason": "Make the tree ask a practical next-care question rather than offer a vague ideal.",
+      "chunks": 1
+    },
+    {
+      "index": 15,
+      "text": "The answer need not be a committee or a formal contract.",
+      "role": "reflection",
+      "start_seconds": 135.245,
+      "duration_seconds": 5.7,
+      "following_pause_seconds": 1.71,
+      "editorial_reason": "Rule out needlessly bureaucratic stewardship with a light conversational turn.",
+      "chunks": 1
+    },
+    {
+      "index": 16,
+      "text": "It may be three households with a ladder, a schedule that changes each year, and an understanding about what can be picked.",
+      "role": "reflection",
+      "start_seconds": 142.655,
+      "duration_seconds": 10.575,
+      "following_pause_seconds": 1.33,
+      "editorial_reason": "Offer an informal but real arrangement of ladder, changing schedule, and harvest permissions.",
+      "chunks": 1
+    },
+    {
+      "index": 17,
+      "text": "Without that understanding, abundance can become waste.",
+      "role": "reflection",
+      "start_seconds": 154.56,
+      "duration_seconds": 5.625,
+      "following_pause_seconds": 1.55,
+      "editorial_reason": "Keep the correction plain: abundance without care may spoil.",
+      "chunks": 1
+    },
+    {
+      "index": 18,
+      "text": "A path lined with fallen fruit is not automatically generous simply because the fruit is free.",
+      "role": "reflection",
+      "start_seconds": 161.735,
+      "duration_seconds": 9.325,
+      "following_pause_seconds": 3.83,
+      "editorial_reason": "The slippery fruit on the footpath sharpens the distinction between free produce and genuine public benefit.",
+      "chunks": 1
+    },
+    {
+      "index": 19,
+      "text": "A street tree can be beautiful without feeding anybody, and there is no need to turn every planting into an orchard.",
+      "role": "reflection",
+      "start_seconds": 174.89,
+      "duration_seconds": 10.4,
+      "following_pause_seconds": 1.32,
+      "editorial_reason": "Reject any implication that only edible trees or cultivated landscapes are valuable.",
+      "chunks": 1
+    },
+    {
+      "index": 20,
+      "text": "But a fruit tree on genuinely shared land can make the work of belonging unusually visible.",
+      "role": "reflection",
+      "start_seconds": 186.61,
+      "duration_seconds": 9.05,
+      "following_pause_seconds": 1.14,
+      "editorial_reason": "Show why a fruit tree makes the duties of belonging unusually perceptible.",
+      "chunks": 1
+    },
+    {
+      "index": 21,
+      "text": "It flowers before there is anything to collect.",
+      "role": "reflection",
+      "start_seconds": 196.8,
+      "duration_seconds": 4.8,
+      "following_pause_seconds": 1.62,
+      "editorial_reason": "Allow flowering to be beautiful before any harvest can repay the work.",
+      "chunks": 1
+    },
+    {
+      "index": 22,
+      "text": "It needs care when there is nothing to show for the work.",
+      "role": "reflection",
+      "start_seconds": 203.22,
+      "duration_seconds": 5.175,
+      "following_pause_seconds": 1.91,
+      "editorial_reason": "Make delayed care tangible by admitting that much labor yields no immediate display.",
+      "chunks": 1
+    },
+    {
+      "index": 23,
+      "text": "Then, briefly, several people enjoy what no one of them could have made alone.",
+      "role": "reflection",
+      "start_seconds": 210.305,
+      "duration_seconds": 7.3,
+      "following_pause_seconds": 1.48,
+      "editorial_reason": "Give the shared benefit its brief season without pretending everybody contributes identically.",
+      "chunks": 1
+    },
+    {
+      "index": 24,
+      "text": "The harvest is not the tree's only product.",
+      "role": "reflection",
+      "start_seconds": 219.085,
+      "duration_seconds": 4.875,
+      "following_pause_seconds": 1.77,
+      "editorial_reason": "Prepare a measured turn from produce to the social record the harvest carries.",
+      "chunks": 1
+    },
+    {
+      "index": 25,
+      "text": "It is also evidence that a place has been kept in common across the year.",
+      "role": "reflection",
+      "start_seconds": 225.73,
+      "duration_seconds": 7.325,
+      "following_pause_seconds": 4.17,
+      "editorial_reason": "The second thesis says the fruit is evidence of years of shared work, not only biological yield.",
+      "chunks": 1
+    },
+    {
+      "index": 26,
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "start_seconds": 237.225,
+      "duration_seconds": 3.75,
+      "following_pause_seconds": 2.09,
+      "editorial_reason": "Finish the essay before offering a small optional observation about seasonal change.",
+      "chunks": 1
+    },
+    {
+      "index": 27,
+      "text": "The next time you pass a bare tree, imagine what it will ask of its neighbors in another season.",
+      "role": "practice",
+      "start_seconds": 243.065,
+      "duration_seconds": 8.65,
+      "following_pause_seconds": 1.68,
+      "editorial_reason": "Ask the listener to imagine time beyond the bare January branches and the neighborhood's response.",
+      "chunks": 1
+    },
+    {
+      "index": 28,
+      "text": "What would make its future fruit, shade, or shelter genuinely shared?",
+      "role": "practice",
+      "start_seconds": 253.395,
+      "duration_seconds": 6.375,
+      "following_pause_seconds": 4.56,
+      "editorial_reason": "End with an open question about genuine sharing, not a call to plant or harvest where it is unsafe.",
+      "chunks": 1
+    }
+  ],
+  "atmosphere": {
+    "key": "no ambience",
+    "label": "Intentional near-silence",
+    "source": "No background audio; the bare winter tree and shared summer harvest remain in the listener's imagination"
+  },
+  "mix": {
+    "voice_triggered_ducking_db": 0,
+    "no_added_ambience": true,
+    "start_end_fades_only": true,
+    "music": false
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 392,
+    "script_word_count": 391,
+    "token_similarity": 0.986,
+    "transcription_sha256": "2d474259c608713d9f1c822b777007baf318254fea09ff6398fe22d3bea8b8f9",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "caveat": "Machine verification does not constitute subjective listening."
+}
