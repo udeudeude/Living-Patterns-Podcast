@@ -1,0 +1,197 @@
+{
+  "episode": 8,
+  "status": "listener_approved_script_audio_production_authorized_not_published",
+  "branch": "essay-rebuild-07-16",
+  "source_file": "drafts/editorial-rebuild-08.md",
+  "source_blob_sha": "293561df5b1ba0bfabae0f0097d42cf9b5dd5b87",
+  "narrator": "bm_george",
+  "target_speed": 0.78,
+  "pre_roll_seconds": 0.65,
+  "direction": "Lively enough for the contrast between bright and visible to surprise; quietly attentive, never lecturing. Use different pauses for visual assembly, conceptual turns and the final open question. Avoid a metronomic rhythm. Preserve all approved words verbatim. Fixed, unobtrusive approved ambience only, no voice-triggered ducking.",
+  "segments": [
+    {
+      "text": "Give the room another direction of light.",
+      "role": "title",
+      "pause_after_seconds": 2.25,
+      "reason": "Introduce light as a spatial actor, then leave space for the paradoxical opening."
+    },
+    {
+      "text": "A room can be bright and still make it difficult to see.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.35,
+      "reason": "Lead with the paradox, allowing 'bright' and 'difficult to see' to coexist."
+    },
+    {
+      "text": "Stand beside its one large window and the far wall may seem dull; turn toward that window and a visitor's face becomes a silhouette.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 1.7,
+      "reason": "Two vantage points, dull wall and silhouette, need time to become one mental room."
+    },
+    {
+      "text": "The quantity of daylight is not the problem.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 0.85,
+      "reason": "Short declaration that the issue is not amount; do not overemphasize it."
+    },
+    {
+      "text": "The room has been given light, but nearly all of it arrives from one direction.",
+      "role": "reflection",
+      "paragraph": 1,
+      "pause_after_seconds": 3.6,
+      "reason": "Hold the directional-light discovery before describing how it reorganizes the room."
+    },
+    {
+      "text": "Light does not simply fill space.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 0.75,
+      "reason": "Brief proposition about light should feel exploratory, not authoritative."
+    },
+    {
+      "text": "It gives things a position in relation to one another.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.1,
+      "reason": "Allow the new idea of relative position to settle."
+    },
+    {
+      "text": "A face has a lit side and a shaded side.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 0.8,
+      "reason": "A face with two sides is a quick, concrete observation."
+    },
+    {
+      "text": "A book may be easy to read in one chair and uncomfortable in another.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.1,
+      "reason": "The book in different chairs extends the everyday evidence without slowing it."
+    },
+    {
+      "text": "If daylight enters from a second wall, even through a modest window, those divisions can soften.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 1.35,
+      "reason": "A second opening changes the picture; allow the listener to adjust the room in imagination."
+    },
+    {
+      "text": "People can turn toward each other without choosing between glare and gloom.",
+      "role": "reflection",
+      "paragraph": 2,
+      "pause_after_seconds": 3.5,
+      "reason": "The social result, seeing one another, needs breathing room before the critique of spectacle."
+    },
+    {
+      "text": "This helps explain a curious failure of grand windows.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 0.95,
+      "reason": "A gentle lead into the complication of grand windows."
+    },
+    {
+      "text": "One enormous view may be the spectacle of a room while making the rest harder to inhabit.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.5,
+      "reason": "Contrast impressive window with difficult inhabitation; give it weight."
+    },
+    {
+      "text": "A smaller opening around a corner can do less for the photograph and more for the people.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.35,
+      "reason": "Photograph versus lived experience is the paragraph's perceptual reversal."
+    },
+    {
+      "text": "It brightens the surfaces around the first window, reducing the harsh contrast between wall and sky.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 1.15,
+      "reason": "Technical clarification should not eclipse the lived observation."
+    },
+    {
+      "text": "The room no longer demands that everyone face its brightest wall.",
+      "role": "reflection",
+      "paragraph": 3,
+      "pause_after_seconds": 3.75,
+      "reason": "Let the room's release from its brightest wall remain as a complete image."
+    },
+    {
+      "text": "Not every room permits another window.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 0.85,
+      "reason": "Practical constraints enter plainly, not as an apology."
+    },
+    {
+      "text": "Neighbouring buildings, privacy, and the shape of the house impose real limits.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1,
+      "reason": "Three limits are named without adding a moralistic beat."
+    },
+    {
+      "text": "But the question remains useful when the walls cannot change.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.2,
+      "reason": "Keep the question alive even when architectural changes are impossible."
+    },
+    {
+      "text": "Moving a table, brightening the wall opposite a window, or turning a chair alters what light does between people.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1.5,
+      "reason": "Concrete changes in furniture and reflected light should remain imaginable."
+    },
+    {
+      "text": "We usually ask whether a room is bright enough.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 1,
+      "reason": "Present the familiar brightness question so the listener can recognize it."
+    },
+    {
+      "text": "It may be wiser to ask whether its light lets us inhabit it from more than one position.",
+      "role": "reflection",
+      "paragraph": 4,
+      "pause_after_seconds": 4.25,
+      "reason": "Final reframing from quantity to freedom of position: end contemplatively."
+    },
+    {
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "pause_after_seconds": 2.2,
+      "reason": "Distinct shift from reflective argument to a quietly doable experiment."
+    },
+    {
+      "text": "Spend a moment in a familiar room when daylight is strong.",
+      "role": "practice",
+      "pause_after_seconds": 1.3,
+      "reason": "Offer time to picture a room in strong daylight."
+    },
+    {
+      "text": "Move to two different seats.",
+      "role": "practice",
+      "pause_after_seconds": 1.55,
+      "reason": "The two-seat action requires visual and bodily preparation."
+    },
+    {
+      "text": "Notice how the faces, corners, and sense of invitation change.",
+      "role": "practice",
+      "pause_after_seconds": 4.2,
+      "reason": "Leave the question of faces, corners and invitation with the listener rather than resolving it."
+    }
+  ],
+  "quality_checks": [
+    "Compare exact approved source blob and every sentence against this score before synthesizing.",
+    "Confirm all 26 scored segments appear exactly once with their individual pause timings in the rendered manifest.",
+    "Run speech recognition and check tone, face/room comparisons, the transition and closing invitation through actual listening.",
+    "Preserve source episode 7 and published originals 1–6, stage without editing the live feed or enabling broad release.",
+    "Do not publish this audio based on automated transcription alone."
+  ]
+}
