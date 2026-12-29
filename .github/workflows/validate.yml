@@ -52,3 +52,9 @@ jobs:
 
       - name: Rehearse isolated E10 after approved E08 and E09, strict spacing, RSS and duplicate guard
         run: python3 scripts/test_original_10_release.py
+
+      - name: Pin original E11 private 29-segment master and verify exact words and checksum
+        run: python3 scripts/check_original_11_asset.py
+
+      - name: Rehearse strictly dated original E11 after releases E08-E10 and check eleven-item RSS
+        run: python3 scripts/test_original_11_release.py
