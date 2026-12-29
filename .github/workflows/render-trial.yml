@@ -1,4 +1,4 @@
-name: Produce approved Living Patterns episode 7 (private)
+name: Produce approved Living Patterns audio (private)
 on:
   push:
     branches:
@@ -9,10 +9,11 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: living-patterns-approved-episode-07
+  group: living-patterns-approved-private-audio
   cancel-in-progress: false
 jobs:
   render:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -78,4 +79,72 @@ jobs:
           path: |
             unpublished/episode-07-know-where-the-hills-are.mp3
             unpublished/episode-07-audio-manifest.json
+          if-no-files-found: ignore
+  render8:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Obtain listener-approved text and individually considered pause score
+        run: |
+          git fetch origin essay-rebuild-07-16
+          mkdir -p drafts production
+          git show origin/essay-rebuild-07-16:drafts/editorial-rebuild-08.md > drafts/editorial-rebuild-08.md
+          git show origin/essay-rebuild-07-16:production/episode-08-performance-score.json > production/episode-08-performance-score.json
+          python3 - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          s=json.loads(Path("production/episode-08-performance-score.json").read_text())
+          sha=subprocess.check_output(["git","hash-object","drafts/editorial-rebuild-08.md"],text=True).strip()
+          assert sha==s["source_blob_sha"]=="293561df5b1ba0bfabae0f0097d42cf9b5dd5b87"
+          assert len(s["segments"])==26 and len({x["pause_after_seconds"] for x in s["segments"]})>12
+          print("Approved script and semantic timing score verified",sha)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install approved British George voice and independent audio checker
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install "kokoro==0.9.4" "misaki[en]" "transformers>=4.44,<5" "faster-whisper==1.2.1" "soundfile" "numpy"
+      - name: Render ONLY approved episode 8
+        run: python scripts/render_approved_episode_08.py
+      - name: Verify the audio, complete text and unchanged public files
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,subprocess
+          from pathlib import Path
+          mp3=Path("unpublished/episode-08-give-the-room-another-direction-of-light.mp3")
+          record=json.loads(Path("unpublished/episode-08-audio-manifest.json").read_text())
+          assert record["number"]==8 and record["publication"]=="NOT AUTHORIZED BY THIS WORKFLOW"
+          assert mp3.stat().st_size>700000
+          assert record["audio_sha256"]==hashlib.sha256(mp3.read_bytes()).hexdigest()
+          assert record["transcription_check"]["token_similarity"]>=.76
+          assert len(record["segments"])==26
+          assert record["original_script_blob_sha"]=="293561df5b1ba0bfabae0f0097d42cf9b5dd5b87"
+          assert not subprocess.run(["git","diff","--quiet","HEAD","--","data/episodes.json","data/release-control.json","data/release-ready.json","feed.xml"],check=False).returncode
+          print("PRIVATE_AUDIO_PASS",record["audio_status"],record["duration_seconds"],"s",mp3.stat().st_size,"bytes")
+          PY
+      - name: Save private audio and exact editorial timing manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f unpublished/episode-08-give-the-room-another-direction-of-light.mp3 unpublished/episode-08-audio-manifest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Stage unpublished, pause-scored approved episode 8 audio"
+          git fetch origin production-pilots-pronunciation-20261222
+          git rebase origin/production-pilots-pronunciation-20261222
+          git push origin HEAD:production-pilots-pronunciation-20261222
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: living-patterns-approved-episode-08-private-audio
+          path: |
+            unpublished/episode-08-give-the-room-another-direction-of-light.mp3
+            unpublished/episode-08-audio-manifest.json
           if-no-files-found: ignore
