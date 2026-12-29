@@ -2,11 +2,11 @@
   "episode": 10,
   "status": "internal_editorial_candidate_unpublished_no_audio_authorized",
   "source_file": "drafts/editorial-rebuild-10.md",
-  "source_blob_sha": "5600e15eb276afda114c35e382cd6e99e11c91ff",
+  "source_blob_sha": "91616fd8801d07582134db7ff8a62b9c30437f47",
   "narrator": "bm_george",
   "target_speed": 0.78,
   "pre_roll_seconds": 0.65,
-  "direction": "Observe two chairs physically moving before making the social discovery. The leap is from matching objects to freedom to change one's participation. Underplay the language of belonging; let physical examples do the work. Use pauses for reorientation and contrast, never an even rhythm. No alternate or rejected source. Any mixed audio must use only approved licensed ambience at a fixed very low gain, without ducking.",
+  "direction": "Focus on the same person's bodily needs changing over one day, not gradations of privacy or social invitation (the distinct theme of approved Episode 9). Begin with chairs moving as a meal turns into an evening, then let the unchanged object / changing inhabitant reversal land. Keep attentive rhythm, individualized rests, original words exact, and fixed barely audible approved ambience without ducking.",
   "segments": [
     {
       "text": "Let the chairs disagree.",
@@ -106,32 +106,32 @@
       "reason": "Lead with the conventional interpretation of furniture variety."
     },
     {
-      "text": "Yet furniture does more than accommodate bodies.",
+      "text": "Yet the right chair is not a fixed answer to a fixed person.",
       "role": "reflection",
       "paragraph": 3,
-      "pause_after_seconds": 0.9,
-      "reason": "Push beyond taste to bodily participation immediately."
+      "pause_after_seconds": 1.15,
+      "reason": "A chair is a relation, not a personality label: introduce that interpretive reversal."
     },
     {
-      "text": "It proposes a posture, and a posture can change the terms of an encounter: who can turn toward whom, who feels able to linger, who can withdraw a little without leaving.",
+      "text": "The same body can be alert, exhausted, restless, in pain, or simply unwilling to sit the same way for another hour.",
       "role": "reflection",
       "paragraph": 3,
-      "pause_after_seconds": 2.05,
-      "reason": "This long sentence contains three distinct kinds of social freedom; allow its cadence to register."
+      "pause_after_seconds": 1.7,
+      "reason": "The long list contains different bodily states, not social rankings; give it an audible cadence."
     },
     {
-      "text": "The difference between a stool and an armchair is not simply how comfortable they are.",
+      "text": "The chair that was right at breakfast may be wrong by nightfall.",
       "role": "reflection",
       "paragraph": 3,
-      "pause_after_seconds": 1.35,
-      "reason": "Set up a seeming ergonomic explanation before overturning it."
+      "pause_after_seconds": 1.3,
+      "reason": "Return to the same person's changing needs over time, rather than comparing different guests."
     },
     {
-      "text": "Each allows a different degree of belonging to the gathering.",
+      "text": "Nothing has happened to the chair; it is the life arriving in it that has changed.",
       "role": "reflection",
       "paragraph": 3,
       "pause_after_seconds": 4,
-      "reason": "Leave the distinction of belonging available for quiet thought."
+      "reason": "Hold the surprise: the unchanged chair is right or wrong because life has moved."
     },
     {
       "text": "An orderly row is useful when everybody needs to face one direction.",
@@ -141,18 +141,18 @@
       "reason": "Qualify the argument honestly: rows have an essential purpose."
     },
     {
-      "text": "Elsewhere it may ask everyone to accept the same relation to the room.",
+      "text": "Elsewhere it may ask people to remain in the same posture long after the moment has changed.",
       "role": "reflection",
       "paragraph": 4,
-      "pause_after_seconds": 1.15,
-      "reason": "Move to occasions without a single objective."
+      "pause_after_seconds": 1.1,
+      "reason": "Quietly reveal why a useful uniform row can become unsuitable over time."
     },
     {
-      "text": "We notice the failure when a visitor brings in a chair from the kitchen, turns a seat away from the television, or settles onto the floor instead.",
+      "text": "We notice the failure when someone brings a chair from the kitchen, adds a cushion, or shifts to the floor after a long evening.",
       "role": "reflection",
       "paragraph": 4,
-      "pause_after_seconds": 2.1,
-      "reason": "Three ordinary improvised corrections accumulate; the scene should sound observed."
+      "pause_after_seconds": 1.9,
+      "reason": "Concrete adjustments to changing bodily needs, not the politics of who may join the group."
     },
     {
       "text": "These small improvisations are often tidied away afterward.",
