@@ -57,6 +57,18 @@ Sources:
 - https://support.spotify.com/us/creators/article/adding-a-new-show-to-your-spotify-for-creators-account/
 - https://rss.com/pricing/
 
+## Corrections from listener review (December 29, 2026)
+
+1. **Upload/processing delay is a queueing problem, not a fundamental drawback.** IA says item creation and derived versions can take seconds, hours or occasionally days. With 365 manuscripts finished ahead and recordings prepared early, upload well ahead of the advance-feed date and verify the original MP3 is downloadable before adding the feed item. Do not confuse derivative processing with original-file availability; test both. Source: https://archivesupport.zendesk.com/hc/en-us/articles/360016475032-Uploading-Tips .
+2. **Apple and Spotify do provide listening analytics**, but only for their respective listening platforms if we self-host RSS; cross-app totals usually come from the media host. IA reports coarse daily per-IP item views. This is not a launch blocker for Living Patterns. Sources: https://podcasters.apple.com/support/5392-listener-analytics , https://support.spotify.com/cg-en/creators/article/overview-analytics/ , https://archivesupport.zendesk.com/hc/en-us/articles/360004650632-Internet-Archive-Statistics .
+3. **Long-term preservation is a benefit**, not a drawback. IA aims at indefinite preservation, duplicates uploaded files and explicitly lets creators edit metadata, delete individual owned files and remove items. Public URLs and third-party caches can outlast deletions, and noindex does not make a preview private. Sources: https://archivesupport.zendesk.com/hc/en-us/articles/360014755952-Archive-org-Information and https://archivesupport.zendesk.com/hc/en-us/articles/360016403272-Managing-and-Editing-Your-Items-A-Basic-Guide .
+4. **CRITICAL AUDIO-COMPATIBILITY WARNING:** Established podcast host Blubrry advises against archive.org for podcast audio, saying it is 'not completely HTTP/1.1 compatible': https://blubrry.com/manual/can-i-host-my-podcast-on-my-website/ . Apple requires MP3 enclosures to support HEAD and byte-range requests: https://podcasters.apple.com/support/823-podcast-requirements . Before choosing IA, test the original media URL after redirects with HEAD and GET Range bytes=0-1023 (expect 206 and exactly 1024 bytes), plus direct playback and seeking from an Apple Podcasts RSS follow. If this fails, use a specialist card-free podcast host instead. We cannot assume compatibility merely because audio streams in a web page.
+5. **Apple Podcasts account issue resolved.** Listener has a valid existing Apple Account with a payment method and already navigated podcast submission for *Play By Ear*. Do not demand any new billing card; Apple registration is no longer an unresolved condition.
+
+### Immediate next steps
+
+**Before any user signup:** Run the HEAD/206/range and Apple-compatibility test against an existing publicly available IA audio MP3. No new account is necessary for that first test. If the protocol test passes, listener creates or uses a free Internet Archive account with email verification but no billing card, and sets up a scoped uploader key in GitHub Actions Secrets (never share secrets in chat). Upload a harmless original MP3 with `noindex`; measure direct-media readiness latency, public search exclusion, 7-day RSS separation, hold/veto behavior, and playback in a subscribed iPhone podcast app. Only after full verification select IA and migrate long-term audio. The current ten-day pilot must continue independently.
+
 ## Provider acceptance test: before selection
 
 Using a non-sensitive original test MP3 under a free account (never publish the actual unreleased scripts as a test):
