@@ -15,7 +15,7 @@ from render_trial import transcribe_and_verify
 from test_episode_12_score import check as check_editorial
 
 SCORE = ROOT / "production/episode-12-performance-score.json"
-SOURCE = ROOT / "drafts/editorial-rebuild-11.md"
+SOURCE = ROOT / "drafts/editorial-rebuild-12.md"
 OUTPUT = ROOT / "unpublished/episode-12-neighbors-in-time.mp3"
 MANIFEST = ROOT / "unpublished/episode-12-audio-manifest.json"
 
