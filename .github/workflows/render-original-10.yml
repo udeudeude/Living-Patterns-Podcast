@@ -1,0 +1,56 @@
+name: Create original Episode 10 private narration candidate
+on:
+  push:
+    branches: [synthesize-original-episode-10-20261229]
+    paths:
+      - "scripts/render_original_10.py"
+      - ".github/workflows/render-original-10.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: living-patterns-original-episode-10-private-audio
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install established George synthesizer and independent speech checker
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install "kokoro==0.9.4" "misaki[en]" "transformers>=4.44,<5" "faster-whisper==1.2.1" soundfile numpy
+      - name: Verify exact original E10 score and never activate old batch reserve
+        run: |
+          python3 scripts/test_episode_10_score.py
+          python3 scripts/test_approved_09_score.py
+          python3 scripts/check_original_six.py
+      - name: Render exact sentence-by-sentence George audio, independent transcript and byte hash
+        run: python3 scripts/render_original_10.py
+      - name: Confirm published podcast remains unchanged
+        run: |
+          python3 scripts/build.py --check
+          git diff --exit-code -- data/episodes.json feed.xml preview-feed.xml data/release-control.json data/release-ready.json
+      - name: Commit only private audio and proof manifest on isolated branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- unpublished/episode-10-let-the-chairs-disagree.mp3 unpublished/episode-10-audio-manifest.json
+          git commit -m 'Render original Episode 10 as unpublished George narration candidate'
+          git push origin HEAD:refs/heads/synthesize-original-episode-10-20261229
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-episode-10-private-audio
+          path: |
+            unpublished/episode-10-audio-manifest.json
+            unpublished/episode-10-let-the-chairs-disagree.mp3
+          if-no-files-found: ignore
