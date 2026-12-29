@@ -1,0 +1,45 @@
+name: Prepare approved episode 9 for protected-main review
+on:
+  schedule:
+    # 07:13/08:13 EST, and never before Dec 31; exact approved E08 is required.
+    - cron: '13 12 * * *'
+    - cron: '13 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: read
+concurrency:
+  group: living-patterns-approved-episode-09-release
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Require exact approved Episode 9 text and verified original MP3
+        run: python3 scripts/check_approved_09_asset.py
+      - name: Enforce approved E08, next Eastern day, >=20h elapsed, then stage E09
+        run: python3 scripts/prepare_approved_09_release.py
+      - name: Commit only independent E09 release candidate, never protected main
+        run: |
+          if git diff --quiet -- data/episodes.json feed.xml index.html preview-feed.xml; then
+            echo 'No E09 release candidate due, leave live RSS untouched.'
+            exit 0
+          fi
+          if git ls-remote --exit-code --heads origin trial-approved-09-next; then
+            echo 'E09 staging branch already exists. Preserve previous candidate.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/episodes.json feed.xml preview-feed.xml index.html
+          git add -- 20??-??-??-09-let-privacy-arrive-gradually-spacious-v4.mp3
+          git commit -m 'Stage exact approved E09 for protected-main reviewed merge'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:refs/heads/trial-approved-09-next
+          echo 'STAGED E09 for separate connected GitHub PR and CI review, NOT PUBLISHED.'
