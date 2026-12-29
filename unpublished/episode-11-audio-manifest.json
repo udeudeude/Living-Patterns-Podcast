@@ -1,0 +1,326 @@
+{
+  "number": 11,
+  "title": "A bridge for five minutes",
+  "audio_status": "machine_checked_original_unpublished_needs_listening",
+  "publication": "NOT AUTHORIZED BY THIS WORKFLOW",
+  "original_script_blob_sha": "030325cb847addcda9da8d5c33d35d902912274a",
+  "pause_score_blob_sha": "2e4ca9b2be46c96c55076b3d9db14f3c1a0fcc40",
+  "audio_sha256": "15a9dc567ffc99b5fed7154af9db4588fca00883f16003fe8870c3e190df9daf",
+  "size_bytes": 3958952,
+  "duration_seconds": 247.375,
+  "narrator": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "segments": [
+    {
+      "index": 0,
+      "text": "A bridge for five minutes.",
+      "role": "title",
+      "start_seconds": 0.65,
+      "duration_seconds": 3.15,
+      "following_pause_seconds": 2.3,
+      "editorial_reason": "A temporary bridge is introduced as an ordinary object, then allowed to become a question.",
+      "chunks": 1
+    },
+    {
+      "index": 1,
+      "text": "A child puts a plank across a muddy rut.",
+      "role": "reflection",
+      "start_seconds": 6.1,
+      "duration_seconds": 4.95,
+      "following_pause_seconds": 1.1,
+      "editorial_reason": "Place the raw plank concretely in the mud.",
+      "chunks": 1
+    },
+    {
+      "index": 2,
+      "text": "Five minutes earlier it was a ramp for a toy truck.",
+      "role": "reflection",
+      "start_seconds": 12.15,
+      "duration_seconds": 4.975,
+      "following_pause_seconds": 1.2,
+      "editorial_reason": "Flip the plank backward in time from bridge to ramp.",
+      "chunks": 1
+    },
+    {
+      "index": 3,
+      "text": "Now two other children have declared the rut a river and the plank its only crossing.",
+      "role": "reflection",
+      "start_seconds": 18.325,
+      "duration_seconds": 7.95,
+      "following_pause_seconds": 1.6,
+      "editorial_reason": "Let the children's improvised river take physical shape.",
+      "chunks": 1
+    },
+    {
+      "index": 4,
+      "text": "A grown-up who brings a neat little bridge might solve the apparent problem and end the game.",
+      "role": "reflection",
+      "start_seconds": 27.875,
+      "duration_seconds": 8.35,
+      "following_pause_seconds": 1.75,
+      "editorial_reason": "The adult intervention initially sounds useful but changes the meaning of the game.",
+      "chunks": 1
+    },
+    {
+      "index": 5,
+      "text": "What matters is not that the children have found a bridge.",
+      "role": "reflection",
+      "start_seconds": 37.975,
+      "duration_seconds": 5.575,
+      "following_pause_seconds": 0.8,
+      "editorial_reason": "The first half of a deliberately split conceptual reversal.",
+      "chunks": 1
+    },
+    {
+      "index": 6,
+      "text": "It is that they have decided what counts as a river.",
+      "role": "reflection",
+      "start_seconds": 44.35,
+      "duration_seconds": 5.2,
+      "following_pause_seconds": 4,
+      "editorial_reason": "The river is an act of collective invention, not a drainage ditch: hold the surprise.",
+      "chunks": 1
+    },
+    {
+      "index": 7,
+      "text": "Finished playgrounds come with verbs attached: climb here, swing there, slide down.",
+      "role": "reflection",
+      "start_seconds": 53.55,
+      "duration_seconds": 7.4,
+      "following_pause_seconds": 1.3,
+      "editorial_reason": "A completed playground supplies preselected verbs, an audible three-beat list.",
+      "chunks": 1
+    },
+    {
+      "index": 8,
+      "text": "There is pleasure in all of those, and skill in learning them.",
+      "role": "reflection",
+      "start_seconds": 62.25,
+      "duration_seconds": 5.65,
+      "following_pause_seconds": 1.05,
+      "editorial_reason": "Credit the real pleasure of familiar playground equipment.",
+      "chunks": 1
+    },
+    {
+      "index": 9,
+      "text": "But the equipment keeps its identity while the children grow older and braver.",
+      "role": "reflection",
+      "start_seconds": 68.95,
+      "duration_seconds": 7.425,
+      "following_pause_seconds": 1.75,
+      "editorial_reason": "Contrast changing children with unchanged equipment.",
+      "chunks": 1
+    },
+    {
+      "index": 10,
+      "text": "Loose things behave differently.",
+      "role": "reflection",
+      "start_seconds": 78.125,
+      "duration_seconds": 3.675,
+      "following_pause_seconds": 0.85,
+      "editorial_reason": "Short turn toward material capable of many roles.",
+      "chunks": 1
+    },
+    {
+      "index": 11,
+      "text": "A board, a bucket, a length of rope, or a box gives no single instruction.",
+      "role": "reflection",
+      "start_seconds": 82.65,
+      "duration_seconds": 7.55,
+      "following_pause_seconds": 1.35,
+      "editorial_reason": "Four loose objects carry no built-in label; allow an imaginary pile.",
+      "chunks": 1
+    },
+    {
+      "index": 12,
+      "text": "To make a game together, the children have to work out what each thing might become.",
+      "role": "reflection",
+      "start_seconds": 91.55,
+      "duration_seconds": 7.475,
+      "following_pause_seconds": 1.5,
+      "editorial_reason": "Make negotiating purpose sound active and collective.",
+      "chunks": 1
+    },
+    {
+      "index": 13,
+      "text": "That argument, with its sudden changes and improvised agreements, is part of the play.",
+      "role": "reflection",
+      "start_seconds": 100.525,
+      "duration_seconds": 8.15,
+      "following_pause_seconds": 4.15,
+      "editorial_reason": "The discussion itself is play, not preparation; leave this inference room.",
+      "chunks": 1
+    },
+    {
+      "index": 14,
+      "text": "From a distance this can look like an afternoon of unfinished work.",
+      "role": "reflection",
+      "start_seconds": 112.825,
+      "duration_seconds": 6.725,
+      "following_pause_seconds": 1.25,
+      "editorial_reason": "Move to the watcher outside the child's imaginative frame.",
+      "chunks": 1
+    },
+    {
+      "index": 15,
+      "text": "A fort falls down, a plan is abandoned, and the carefully arranged stones are scattered.",
+      "role": "reflection",
+      "start_seconds": 120.8,
+      "duration_seconds": 8.175,
+      "following_pause_seconds": 1.5,
+      "editorial_reason": "Disorderly outcomes accumulate before revealing their value.",
+      "chunks": 1
+    },
+    {
+      "index": 16,
+      "text": "The adult instinct is to restore order, or to help complete what was begun.",
+      "role": "reflection",
+      "start_seconds": 130.475,
+      "duration_seconds": 7.55,
+      "following_pause_seconds": 1.55,
+      "editorial_reason": "Make intervention tempting, not foolish or cruel.",
+      "chunks": 1
+    },
+    {
+      "index": 17,
+      "text": "Yet the little settlement was never meant to be permanent.",
+      "role": "reflection",
+      "start_seconds": 139.575,
+      "duration_seconds": 5.5,
+      "following_pause_seconds": 1.15,
+      "editorial_reason": "Reveal the actual design criterion: impermanence.",
+      "chunks": 1
+    },
+    {
+      "index": 18,
+      "text": "Its value lay partly in the power to dismantle it.",
+      "role": "reflection",
+      "start_seconds": 146.225,
+      "duration_seconds": 5.35,
+      "following_pause_seconds": 1.55,
+      "editorial_reason": "Give the counterintuitive value of undoing work weight.",
+      "chunks": 1
+    },
+    {
+      "index": 19,
+      "text": "A child learns that the world can answer back, that a friend can propose a different use, and that an arrangement can be revised without being a failure.",
+      "role": "reflection",
+      "start_seconds": 153.125,
+      "duration_seconds": 13.2,
+      "following_pause_seconds": 4.3,
+      "editorial_reason": "A child can revise the world and another child's proposal without experiencing failure.",
+      "chunks": 1
+    },
+    {
+      "index": 20,
+      "text": "Of course a place for children needs care.",
+      "role": "reflection",
+      "start_seconds": 170.625,
+      "duration_seconds": 4.675,
+      "following_pause_seconds": 0.9,
+      "editorial_reason": "Acknowledge care directly without ruining the essay's momentum.",
+      "chunks": 1
+    },
+    {
+      "index": 21,
+      "text": "Loose materials have to be suitable for their age, and freedom from a fixed programme is not freedom from hazards.",
+      "role": "reflection",
+      "start_seconds": 176.2,
+      "duration_seconds": 10.25,
+      "following_pause_seconds": 1.5,
+      "editorial_reason": "Do not confuse freedom with unmanaged risk; name age and hazards plainly.",
+      "chunks": 1
+    },
+    {
+      "index": 22,
+      "text": "But care and prescription are different acts.",
+      "role": "reflection",
+      "start_seconds": 187.95,
+      "duration_seconds": 4.45,
+      "following_pause_seconds": 1.25,
+      "editorial_reason": "Separate care from rigid control in one unforced sentence.",
+      "chunks": 1
+    },
+    {
+      "index": 23,
+      "text": "One protects the possibility of invention; the other specifies the invention in advance.",
+      "role": "reflection",
+      "start_seconds": 193.65,
+      "duration_seconds": 9.075,
+      "following_pause_seconds": 1.55,
+      "editorial_reason": "Protect invention versus prescribe invention: contrast requires distinct phrasing.",
+      "chunks": 1
+    },
+    {
+      "index": 24,
+      "text": "We tend to judge a playground by what has been installed.",
+      "role": "reflection",
+      "start_seconds": 204.275,
+      "duration_seconds": 5.475,
+      "following_pause_seconds": 1.3,
+      "editorial_reason": "Return to the conventional playground assessment, fixtures installed.",
+      "chunks": 1
+    },
+    {
+      "index": 25,
+      "text": "The more revealing question may be what its children can alter.",
+      "role": "reflection",
+      "start_seconds": 211.05,
+      "duration_seconds": 5.975,
+      "following_pause_seconds": 4.35,
+      "editorial_reason": "Final reversal from built inventory to children's power to change place; leave spacious.",
+      "chunks": 1
+    },
+    {
+      "index": 26,
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "start_seconds": 221.375,
+      "duration_seconds": 3.75,
+      "following_pause_seconds": 2.3,
+      "editorial_reason": "The closing invitation offers perception, not a moral or parenting directive.",
+      "chunks": 1
+    },
+    {
+      "index": 27,
+      "text": "When you next pass somewhere children are making a game, notice the object that changes its purpose.",
+      "role": "practice",
+      "start_seconds": 227.425,
+      "duration_seconds": 8.8,
+      "following_pause_seconds": 1.65,
+      "editorial_reason": "Invite memory of play without urging the adult to intervene.",
+      "chunks": 1
+    },
+    {
+      "index": 28,
+      "text": "What new possibility did that small change create?",
+      "role": "practice",
+      "start_seconds": 237.875,
+      "duration_seconds": 5.25,
+      "following_pause_seconds": 4.25,
+      "editorial_reason": "The open question gives the child-created possibility the last word.",
+      "chunks": 1
+    }
+  ],
+  "atmosphere": {
+    "key": "no ambience",
+    "label": "Intentional near-silence",
+    "source": "No outdoor recording; listener imagines children and landscape"
+  },
+  "mix": {
+    "voice_triggered_ducking_db": 0,
+    "no_added_ambience": true,
+    "start_end_fades_only": true,
+    "music": false
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 356,
+    "script_word_count": 357,
+    "token_similarity": 0.9902,
+    "transcription_sha256": "7fe3cc91281607db98daa0fa8d9d1ce247bed95b8e880a6a05ef7c21d6b457e6",
+    "limitations": "Automated recognition and checks are not a subjective listening audition."
+  },
+  "caveat": "Machine verification does not constitute subjective listening."
+}
