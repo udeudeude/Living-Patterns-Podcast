@@ -1,0 +1,41 @@
+name: Rehearse original Episode 16 safe stage
+on:
+  pull_request:
+    paths:
+      - "scripts/prepare_original_16_release.py"
+      - "scripts/test_original_16_release.py"
+      - ".github/workflows/prepare-original-16.yml"
+      - ".github/workflows/test-original-16-release.yml"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/prepare_original_16_release.py"
+      - "scripts/test_original_16_release.py"
+      - ".github/workflows/prepare-original-16.yml"
+      - ".github/workflows/test-original-16-release.yml"
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lock all original masters and permanently retired batch
+        run: |
+          python3 scripts/check_original_six.py
+          python3 scripts/check_approved_08_asset.py
+          python3 scripts/check_approved_09_asset.py
+          python3 scripts/check_original_10_asset.py
+          python3 scripts/check_original_11_asset.py
+          python3 scripts/check_original_12_asset.py
+          python3 scripts/check_original_13_asset.py
+          python3 scripts/check_original_14_asset.py
+          python3 scripts/test_episode_15_score.py
+          python3 scripts/check_original_15_asset.py
+          python3 scripts/check_original_16_asset.py
+          python3 scripts/test_no_rejected_batch_workflows.py
+      - name: Rehearse E08-E16 chronology including exact MP3 and RSS
+        run: python3 scripts/test_original_16_release.py
+      - name: Show disposable changes, never publish from this test
+        run: git status --short | head -n 30
