@@ -18,7 +18,7 @@ from check_approved_09_asset import ROOT, MP3, APPROVED_MP3_SHA256, verify
 
 EASTERN = ZoneInfo("America/New_York")
 EPISODE = 9
-EARLIEST = datetime(2026, 12, 31, 12, 0, tzinfo=timezone.utc)
+EARLIEST = datetime(2026, 12, 31, 12, 13, tzinfo=timezone.utc)
 NAME_STEM = "give-the-room-another-direction-of-light"
 TARGET_STEM = "let-privacy-arrive-gradually"
 

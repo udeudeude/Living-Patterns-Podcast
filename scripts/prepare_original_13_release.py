@@ -15,7 +15,7 @@ from check_original_13_asset import ROOT, MP3, PINNED_MP3_SHA256, verify
 
 EPISODE = 13
 EASTERN = ZoneInfo("America/New_York")
-EARLIEST = datetime(2027, 1, 4, 12, 0, tzinfo=timezone.utc)
+EARLIEST = datetime(2027, 1, 4, 12, 13, tzinfo=timezone.utc)
 STEM = "the-best-site-is-already-occupied"
 
 
