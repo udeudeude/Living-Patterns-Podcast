@@ -15,7 +15,7 @@ from check_original_12_asset import ROOT, MP3, PINNED_MP3_SHA256, verify
 
 EPISODE = 12
 EASTERN = ZoneInfo("America/New_York")
-EARLIEST = datetime(2027, 1, 3, 12, 0, tzinfo=timezone.utc)
+EARLIEST = datetime(2027, 1, 3, 12, 13, tzinfo=timezone.utc)
 STEM = "neighbors-in-time"
 
 
