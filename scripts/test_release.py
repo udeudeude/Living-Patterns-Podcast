@@ -8,8 +8,8 @@ from release_next import select_next, ROOT
 published = json.loads((ROOT / "data/episodes.json").read_text())
 control = json.loads((ROOT / "data/release-control.json").read_text())
 reserve = json.loads((ROOT / "data/release-ready.json").read_text())
-assert isinstance(control["enabled"], bool)
-assert all(e["status"] == "ready" for e in reserve)
+assert control["enabled"] is False, "Editorial hold must prevent scheduled publication"
+assert reserve == [], "Withdrawn trial episodes must not remain marked ready"
 baseline = [e for e in published if e["number"] <= 6]
 assert len(baseline) == 6
 assert [e["number"] for e in baseline] == [1,2,3,4,5,6]
@@ -57,14 +57,14 @@ print('PASS: mandatory PR staging, retry slot, and December 28 release preparati
 # candidate staged by the 07:13 run; stale merged branches remain reusable.
 from publish_trial import has_pending_release_candidate
 
-fresh = dict(reserve[0])
+fresh = {"number": 7, "status": "published", "guid": "withdrawn-trial-synthetic-07"}
 fresh["status"] = "published"
 assert fresh["number"] == 7
 assert has_pending_release_candidate(baseline, baseline + [fresh])
 assert not has_pending_release_candidate(baseline + [fresh], baseline + [fresh])
 assert not has_pending_release_candidate(baseline + [fresh], baseline)
 try:
-    has_pending_release_candidate(baseline, baseline + [fresh, dict(reserve[1], status="published")])
+    has_pending_release_candidate(baseline, baseline + [fresh, dict(fresh, number=8, guid="withdrawn-trial-synthetic-08")])
 except RuntimeError as exc:
     assert "numbers" in str(exc)
 else:
