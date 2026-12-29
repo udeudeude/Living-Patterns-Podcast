@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+ xmlns:atom="http://www.w3.org/2005/Atom"
+ xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Living Patterns Archive Audio Test (Temporary)</title>
+  <link>https://udeudeude.github.io/Living-Patterns-Podcast/</link>
+  <description>A temporary test feed for verifying Internet Archive audio playback in podcast apps. Not an episode of Living Patterns and not intended for directories.</description>
+  <language>en-gb</language>
+  <copyright>Original technical test audio, Living Patterns, 2026</copyright>
+  <atom:link href="https://udeudeude.github.io/Living-Patterns-Podcast/auditions/archive-delivery-test/feed.xml" rel="self" type="application/rss+xml"/>
+  <itunes:author>Living Patterns technical test</itunes:author>
+  <itunes:summary>One disposable audio test for playback, seeking and offline download.</itunes:summary>
+  <itunes:type>episodic</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <itunes:image href="https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-original-type.jpg"/>
+  <itunes:category text="Arts"><itunes:category text="Design"/></itunes:category>
+  <item>
+    <title>Temporary Internet Archive Audio Delivery Test</title>
+    <description>Original synthetic spoken recording used solely to test Internet Archive streaming; not a podcast episode.</description>
+    <guid isPermaLink="false">living-patterns-archive-test-20261229-2230</guid>
+    <pubDate>Tue, 29 Dec 2026 22:48:55 GMT</pubDate>
+    <enclosure url="https://archive.org/download/living-patterns-audio-delivery-test-20261229-2230/living-patterns-temporary-streaming-test.mp3" length="657074" type="audio/mpeg"/>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:title>Temporary Internet Archive Audio Delivery Test</itunes:title>
+    <itunes:duration>0:41</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
