@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage one E15 candidate only after published E13 on an earlier Eastern date,
+"""Stage one E15 candidate only after published E14 on an earlier Eastern date,
 >=20 elapsed hours, Jan 6 2027 or later. Does NOT publish or bypass review.
 """
 import json
