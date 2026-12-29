@@ -24,7 +24,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg espeak-ng
-          python -m pip install "internetarchive==5.7.0"
+          python -m pip install "internetarchive==5.13.0"
       - name: Upload only self-generated temporary test speech; verify read-only public playback endpoints
         env:
           IA_ACCESS_KEY_ID: ${{ secrets.IA_ACCESS_KEY_ID }}
