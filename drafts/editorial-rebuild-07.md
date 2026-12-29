@@ -1,29 +1,33 @@
-# Living Patterns: Episode 7 (unpublished editorial revision)
+# Living Patterns: Episode 7 (unpublished editorial candidate)
 
-**Working title:** Let a good plan change
+**Working title:** Let the chairs be different
 
-**Description:** A place may need to change precisely because an earlier decision worked. Good revision recognizes the new possibilities that success has created.
+**Description:** The appearance of equality can conceal how differently bodies and moods inhabit a room. Good places offer different ways to belong to the same gathering.
 
 ## Reflection
 
-Sometimes a place becomes troublesome because it has worked. A seat put in a quiet corner attracts readers. The readers bring conversation. Before long, the corner is no longer quiet. The first arrangement was not mistaken. It made a possibility visible that nobody had seen before.
+A chair proposes a way to be present. A hard upright seat invites attention; a deep armchair allows the body to withdraw a little, even while its occupant keeps listening. A stool holds someone lightly, ready to rise. None is necessarily the best chair. Yet when we arrange a room for company, we often choose one chair and repeat it until the room looks orderly.
 
-We tend to treat a good plan as an answer that ought to remain true. Yet a change that gives people new possibilities also changes the conditions under which it will be judged. The path that makes a garden accessible may alter where people meet. A doorway that eases a crowded corridor may make the next room noisier. These consequences are not distractions from the design. They are part of what it has made possible.
+Twelve matching chairs around a table appear fair. No guest has been favoured. But the chairs do not receive twelve identical people. Someone's feet barely touch the floor; someone with an aching back sits too far from its support. One person leans forward, wanting to speak; another wants the freedom to be quiet without appearing absent. The furniture treats them alike, and they spend the evening correcting it with their bodies.
 
-That is why revising a place requires more than collecting complaints. A complaint names a difficulty; it does not tell us which relationships deserve protecting. Widening the path might solve a bottleneck while destroying the sheltered edge that made people linger there. The interesting question is not merely what has gone wrong, but what has begun to go right without anyone intending it.
+Variety is not a cure by itself. A soft chair reserved for the host and hard seats for everybody else merely turn difference into rank. What matters is whether good choices are available without requiring anyone to explain themselves. A place can belong to several people at once while allowing each a different posture within it. Their ways of sitting need not match for their company to be whole.
 
-There is a kind of humility here that does not require indecision. We can make a firm choice without pretending it is the last. A place will answer back through use, wear, growth, weather, and the ingenuity of those who live with it. The next decision need not be an admission that the first was inadequate. It may be a consequence of allowing life to continue.
+An empty room can be beautiful in its symmetry. The people who enter it give that beauty a harder test. Watch which seats are chosen first, which remain empty, which are pulled out of alignment, and which invite someone to stay after the others have left. Those movements reveal something no furniture catalogue can show: how a room receives the particular people who come to it.
 
 ## Ending
 
 **Here's a small practice to try.**
 
-Find something that has grown awkward because people use it more, or differently, than expected. Before changing it, name the unexpected success you would want the new arrangement to preserve.
+At a gathering, notice one chair that someone repeatedly shifts, cushions, or avoids. Rather than straightening the arrangement, consider what the movement is trying to make possible.
 
 ## Concept note (not spoken)
 
-An exploration of Alexander's organic order and piecemeal growth in *The Oregon Experiment*. Its central insight is that success changes a place's requirements, so a good plan needs the capacity to learn.
+Based on Christopher Alexander and collaborators' *A Pattern Language*, pattern 251, "Different Chairs", pp. 1157–1159. https://alexander.wiki/patterns/different-chairs . The essay develops a separate tension: identical furniture can suggest fairness while imposing a single idea of a body or mood; difference is worthwhile only when choice is genuinely shared, not allocated by status.
+
+## Editorial comparison and limits (not spoken)
+
+Replaces the prior "Let a good plan change" draft, which repeated the published episode 1 (watch a place's actual use rather than imposing a plan), episode 4 (repair/revision), and episode 6 (adaptation). The new draft shifts to the ethics of shared comfort, selection, and participation, not merely irregularity for local fit. This remains a working candidate, not an editorially approved essay or authorized recording. It still requires discriminating listening-level literary review before any publication.
 
 ## Editorial status
 
-Unpublished working draft. No new narration or audio is approved or authorized. This is not a release-ready item. Preserve the six original episodes and do not republish the withdrawn episode 7.
+UNPUBLISHED / UNRECORDED / NOT APPROVED. Preserve the original six episodes unchanged; old rejected trial recordings remain ineligible.
