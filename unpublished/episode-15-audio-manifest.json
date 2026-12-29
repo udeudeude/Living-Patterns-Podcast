@@ -1,0 +1,329 @@
+{
+  "number": 15,
+  "title": "A way through without a demand",
+  "audio_status": "machine_checked_original_unpublished_needs_listening",
+  "publication": "NOT AUTHORIZED BY THIS WORKFLOW",
+  "original_script_blob_sha": "012f2f9063720dfc2a9de00a5d702470f07ce16b",
+  "pause_score_blob_sha": "a77dc509109df7531fe36d0efeb0f0f362fd513b",
+  "audio_sha256": "861f24de0c7115ce6c512c8cc15debb43e2779b996880578c2392efd6376b88b",
+  "size_bytes": 3948503,
+  "duration_seconds": 246.72,
+  "narrator": "bm_george",
+  "speed": 0.78,
+  "sample_rate": 24000,
+  "segments": [
+    {
+      "index": 0,
+      "text": "A way through without a demand.",
+      "role": "title",
+      "start_seconds": 0.77,
+      "duration_seconds": 3.975,
+      "following_pause_seconds": 2.43,
+      "editorial_reason": "The title names a route and a social obligation; leave their relation unexplained.",
+      "chunks": 1
+    },
+    {
+      "index": 1,
+      "text": "At a crowded supper, a guest takes an empty water jug towards the kitchen.",
+      "role": "reflection",
+      "start_seconds": 7.175,
+      "duration_seconds": 7.2,
+      "following_pause_seconds": 1.17,
+      "editorial_reason": "Land immediately in an ordinary supper errand before naming architecture.",
+      "chunks": 1
+    },
+    {
+      "index": 2,
+      "text": "The direct route cuts between two armchairs.",
+      "role": "reflection",
+      "start_seconds": 15.545,
+      "duration_seconds": 4.8,
+      "following_pause_seconds": 1.12,
+      "editorial_reason": "The short direct path establishes the apparently efficient arrangement.",
+      "chunks": 1
+    },
+    {
+      "index": 3,
+      "text": "One person is telling a story; the other has leaned forward to listen.",
+      "role": "reflection",
+      "start_seconds": 21.465,
+      "duration_seconds": 7.0,
+      "following_pause_seconds": 1.27,
+      "editorial_reason": "The leaning listener reveals what a central crossing would disturb.",
+      "chunks": 1
+    },
+    {
+      "index": 4,
+      "text": "The guest stops with the jug against his hip.",
+      "role": "reflection",
+      "start_seconds": 29.735,
+      "duration_seconds": 4.575,
+      "following_pause_seconds": 1.83,
+      "editorial_reason": "The held jug makes a minor errand become a visible social hesitation.",
+      "chunks": 1
+    },
+    {
+      "index": 5,
+      "text": "He is not blocking a doorway, yet walking through would feel like opening a door in the middle of a sentence.",
+      "role": "reflection",
+      "start_seconds": 36.14,
+      "duration_seconds": 9.425,
+      "following_pause_seconds": 3.11,
+      "editorial_reason": "Give the etiquette of walking between chairs space before introducing another route.",
+      "chunks": 1
+    },
+    {
+      "index": 6,
+      "text": "Behind the chairs, a second route follows the window and turns beside a low shelf.",
+      "role": "reflection",
+      "start_seconds": 48.675,
+      "duration_seconds": 7.975,
+      "following_pause_seconds": 1.41,
+      "editorial_reason": "The second route must feel like a real spatial alternative, not a moral escape.",
+      "chunks": 1
+    },
+    {
+      "index": 7,
+      "text": "It is only a few steps longer.",
+      "role": "reflection",
+      "start_seconds": 58.06,
+      "duration_seconds": 3.5,
+      "following_pause_seconds": 1.09,
+      "editorial_reason": "The extra distance names the small physical cost of social freedom.",
+      "chunks": 1
+    },
+    {
+      "index": 8,
+      "text": "The guest goes that way, catches a glimpse of the garden, and returns with water.",
+      "role": "reflection",
+      "start_seconds": 62.65,
+      "duration_seconds": 7.625,
+      "following_pause_seconds": 1.34,
+      "editorial_reason": "The glimpse of the garden lets movement offer pleasure of its own.",
+      "chunks": 1
+    },
+    {
+      "index": 9,
+      "text": "This time the storyteller has finished, and someone lifts a glass towards him.",
+      "role": "reflection",
+      "start_seconds": 71.615,
+      "duration_seconds": 7.4,
+      "following_pause_seconds": 1.44,
+      "editorial_reason": "Return to the same room under different circumstances, without a moral announcement.",
+      "chunks": 1
+    },
+    {
+      "index": 10,
+      "text": "He steps into the circle.",
+      "role": "reflection",
+      "start_seconds": 80.455,
+      "duration_seconds": 3.2,
+      "following_pause_seconds": 1.16,
+      "editorial_reason": "The lifted glass establishes an invitation that does not require interruption.",
+      "chunks": 1
+    },
+    {
+      "index": 11,
+      "text": "The two journeys have covered almost the same ground, but the room has allowed two different kinds of arrival.",
+      "role": "reflection",
+      "start_seconds": 84.815,
+      "duration_seconds": 9.575,
+      "following_pause_seconds": 3.32,
+      "editorial_reason": "The guest now chooses to join rather than interrupt; let that reversal settle.",
+      "chunks": 1
+    },
+    {
+      "index": 12,
+      "text": "We are used to judging a route by how directly it connects its ends.",
+      "role": "reflection",
+      "start_seconds": 97.71,
+      "duration_seconds": 6.375,
+      "following_pause_seconds": 1.29,
+      "editorial_reason": "Introduce the familiar claim of efficiency without making it a straw man.",
+      "chunks": 1
+    },
+    {
+      "index": 13,
+      "text": "In a lived-in room, that is only half the question.",
+      "role": "reflection",
+      "start_seconds": 105.375,
+      "duration_seconds": 5.025,
+      "following_pause_seconds": 1.25,
+      "editorial_reason": "Switch attention from distances on a plan to the use of an occupied room.",
+      "chunks": 1
+    },
+    {
+      "index": 14,
+      "text": "A path drawn straight through a gathering can make every small errand ask permission of the people who are sitting there.",
+      "role": "reflection",
+      "start_seconds": 111.65,
+      "duration_seconds": 10.4,
+      "following_pause_seconds": 1.38,
+      "editorial_reason": "The straight path places a small but real demand on an absorbed group.",
+      "chunks": 1
+    },
+    {
+      "index": 15,
+      "text": "A path that skirts its edge can offer a greeting without demanding one.",
+      "role": "reflection",
+      "start_seconds": 123.43,
+      "duration_seconds": 7.2,
+      "following_pause_seconds": 1.54,
+      "editorial_reason": "The edge offers a greeting as a possibility, not as an obligation.",
+      "chunks": 1
+    },
+    {
+      "index": 16,
+      "text": "The difference is not whether people meet.",
+      "role": "reflection",
+      "start_seconds": 132.17,
+      "duration_seconds": 4.5,
+      "following_pause_seconds": 1.62,
+      "editorial_reason": "Reject the idea that more meetings, by themselves, are the design objective.",
+      "chunks": 1
+    },
+    {
+      "index": 17,
+      "text": "It is whether the meeting can happen without interrupting something already alive.",
+      "role": "reflection",
+      "start_seconds": 138.29,
+      "duration_seconds": 7.4,
+      "following_pause_seconds": 2.21,
+      "editorial_reason": "Consent to encounter is revealed as the difference between social contact and disruption.",
+      "chunks": 1
+    },
+    {
+      "index": 18,
+      "text": "Two ways through a room are also two ways of attending to one another.",
+      "role": "reflection",
+      "start_seconds": 147.9,
+      "duration_seconds": 6.775,
+      "following_pause_seconds": 3.69,
+      "editorial_reason": "State that two routes permit two ways of attending to other people, then rest.",
+      "chunks": 1
+    },
+    {
+      "index": 19,
+      "text": "That does not mean turning all rooms into thoroughfares.",
+      "role": "reflection",
+      "start_seconds": 158.365,
+      "duration_seconds": 5.475,
+      "following_pause_seconds": 1.42,
+      "editorial_reason": "Firmly reject the naive transformation of every room into a thoroughfare.",
+      "chunks": 1
+    },
+    {
+      "index": 20,
+      "text": "If the only chair is placed in the main stream of movement, nobody can settle into it.",
+      "role": "reflection",
+      "start_seconds": 165.26,
+      "duration_seconds": 8.05,
+      "following_pause_seconds": 1.26,
+      "editorial_reason": "Give the sole chair's exposure to traffic a moment of discomfort.",
+      "chunks": 1
+    },
+    {
+      "index": 21,
+      "text": "The generous arrangement gives the crossing an edge of its own, perhaps a window or a place to pause, while keeping the middle available to those who wish to stay.",
+      "role": "reflection",
+      "start_seconds": 174.57,
+      "duration_seconds": 13.825,
+      "following_pause_seconds": 1.15,
+      "editorial_reason": "Locate the crossing along an edge so the room's center remains available for staying.",
+      "chunks": 1
+    },
+    {
+      "index": 22,
+      "text": "A loop makes the distinction practical: someone can pass, return, linger, or quietly take another way.",
+      "role": "reflection",
+      "start_seconds": 189.545,
+      "duration_seconds": 10.0,
+      "following_pause_seconds": 1.67,
+      "editorial_reason": "The loop enables passing, returning, lingering and withdrawal without awkwardness.",
+      "chunks": 1
+    },
+    {
+      "index": 23,
+      "text": "The kindness of such a plan is easy to miss on paper.",
+      "role": "reflection",
+      "start_seconds": 201.215,
+      "duration_seconds": 6.0,
+      "following_pause_seconds": 1.73,
+      "editorial_reason": "The plan's subtle kindness is hard to draw; leave the listener a beat to perceive it.",
+      "chunks": 1
+    },
+    {
+      "index": 24,
+      "text": "It does not force people together.",
+      "role": "reflection",
+      "start_seconds": 208.945,
+      "duration_seconds": 3.575,
+      "following_pause_seconds": 1.94,
+      "editorial_reason": "Keep the negative thesis short: architecture cannot make people socialize well by force.",
+      "chunks": 1
+    },
+    {
+      "index": 25,
+      "text": "It makes their encounters voluntary.",
+      "role": "reflection",
+      "start_seconds": 214.46,
+      "duration_seconds": 4.3,
+      "following_pause_seconds": 3.89,
+      "editorial_reason": "Let the voluntary encounter close the conceptual argument without sentimentality.",
+      "chunks": 1
+    },
+    {
+      "index": 26,
+      "text": "Here's a small practice to try.",
+      "role": "transition",
+      "start_seconds": 222.65,
+      "duration_seconds": 3.75,
+      "following_pause_seconds": 2.17,
+      "editorial_reason": "Separate the essay from the small physical observation the listener might make.",
+      "chunks": 1
+    },
+    {
+      "index": 27,
+      "text": "Watch how people move through a room that is already occupied.",
+      "role": "practice",
+      "start_seconds": 228.57,
+      "duration_seconds": 6.1,
+      "following_pause_seconds": 1.77,
+      "editorial_reason": "Invite precise observation of actual movement through an occupied room.",
+      "chunks": 1
+    },
+    {
+      "index": 28,
+      "text": "Where must they interrupt, and where can they choose whether to join in?",
+      "role": "practice",
+      "start_seconds": 236.44,
+      "duration_seconds": 6.05,
+      "following_pause_seconds": 4.23,
+      "editorial_reason": "End by asking which journeys compel interruption and which let contact be chosen.",
+      "chunks": 1
+    }
+  ],
+  "atmosphere": {
+    "key": "no ambience",
+    "label": "Intentional near-silence",
+    "source": "No background audio; the interrupted supper conversation remains in the listener's imagination"
+  },
+  "mix": {
+    "voice_triggered_ducking_db": 0,
+    "no_added_ambience": true,
+    "start_end_fades_only": true,
+    "music": false
+  },
+  "transcription_check": {
+    "engine": "faster-whisper base.en CPU",
+    "recognized_word_count": 358,
+    "script_word_count": 361,
+    "token_similarity": 0.9972,
+    "transcription_sha256": "5f6e655c4f8630e44b3bcc2dabd684ba41ea1814955d98aa5c6543c1c7811c8e",
+    "limitations": "Automated recognition and checks are not a subjective listening audition.",
+    "raw_token_similarity": 0.9903,
+    "metric_basis": "Independent faster-whisper base.en recognition; explicitly normalize route/root British vowel and main stream/mainstream spacing; original spoken words unchanged",
+    "recognized_text_sha256": "5f6e655c4f8630e44b3bcc2dabd684ba41ea1814955d98aa5c6543c1c7811c8e"
+  },
+  "caveat": "Machine verification does not constitute subjective listening."
+}
