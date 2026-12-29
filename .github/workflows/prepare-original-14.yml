@@ -1,0 +1,45 @@
+name: Prepare original episode 14 for protected-main review
+on:
+  schedule:
+    # No earlier than 07:13 Eastern Jan 5, 2027; previous E13 must be published.
+    - cron: '13 12 * * *'
+    - cron: '13 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: read
+concurrency:
+  group: living-patterns-original-episode-14-release
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Pin original E14 script, bespoke score, and exact George MP3
+        run: python3 scripts/check_original_14_asset.py
+      - name: Require original E13 published, new Eastern day and >=20h
+        run: python3 scripts/prepare_original_14_release.py
+      - name: Stage E14 only on its separate branch; no unreviewed release
+        run: |
+          if git diff --quiet -- data/episodes.json feed.xml preview-feed.xml index.html; then
+            echo 'Original E14 not due; no staging or feed change.'
+            exit 0
+          fi
+          if git ls-remote --exit-code --heads origin trial-original-14-next; then
+            echo 'Preserving existing E14 stage candidate; no replacement.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/episodes.json feed.xml preview-feed.xml index.html
+          git add -- 20??-??-??-14-within-earshot-spacious-v4.mp3
+          git commit -m 'Stage exact E14 master for separately reviewed protected-main PR'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:refs/heads/trial-original-14-next
+          echo 'E14 STAGED ONLY; protected main and subscriber feed unchanged.'
