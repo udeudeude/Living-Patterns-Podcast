@@ -32,7 +32,7 @@ jobs:
         run: python3 scripts/test_release.py
       - name: Dry-run all ten daily releases and validate each generated feed
         run: python3 scripts/test_trial_sequence.py
-      - name: Reject stale narration, altered provenance or mismatched MP3 masters
+      - name: Validate individually approved episode 8 script, sound, and semantic timing\n        run: python3 scripts/check_approved_08_asset.py\n      - name: Reject stale narration, altered provenance or mismatched MP3 masters
         run: python3 scripts/check_trial_provenance.py
       - name: Regression-test live publication and byte-range checks
         run: python3 scripts/test_verify_live_feed.py
