@@ -3,7 +3,7 @@
 import json
 import re
 import subprocess
-from check_original_16_asset import MP3, verify
+from check_original_15_asset import MP3, verify
 
 verify()
 
@@ -22,7 +22,6 @@ assert stream["codec_name"] == "mp3"
 assert int(stream["sample_rate"]) == 44100
 assert int(stream["channels"]) == 2
 duration = float(result["format"]["duration"])
-print(f'E15 diagnostic FFprobe duration={duration:.6f}s, size={result["format"]["size"]}, bitrate={result["format"]["bit_rate"]}', flush=True)
 assert 245 < duration < 249
 assert int(result["format"]["size"]) == 3948503
 assert int(result["format"]["bit_rate"]) >= 120000
