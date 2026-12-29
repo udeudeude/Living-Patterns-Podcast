@@ -10,9 +10,9 @@ Halfway up an ordinary staircase, a small window looks past the neighbouring roo
 
 A staircase carries us between rooms. For a moment, this one also tells us where those rooms are. With one hand on the rail, our eyes travel miles. The house, which can seem complete when we are inside it, becomes a small thing among roofs, hills, and changing weather.
 
-Upstairs, the ridge is out of sight, but you could still point toward it. Nothing about the room has changed, yet its walls no longer seem to be the limit of what you know. The wall facing the ridge is now something more particular than a wall: it is the side of the room beyond which the land rises. The view has gone, but the room has acquired a bearing.
+Upstairs, the ridge is out of sight, but you could still point toward it. The room is unchanged. Yet the wall facing the hills is no longer merely where your sight stops. Beyond it the land rises. The view has gone, but the room has acquired a bearing.
 
-Such a glimpse need not be beautiful. A street disappearing behind a row of houses, or a single familiar tree, can orient us just as well. A picture of those things can decorate a landing, but it cannot, on its own, place the landing in the world. A room has one size on a floor plan; in experience, it can have a larger reach. We inhabit not only what is enclosed, but something of the world we know lies outside.
+Such a glimpse need not be beautiful. A road disappearing behind another house, or the crown of a familiar tree, can give us our bearings. A picture of those things might brighten a landing; it could not, by itself, locate that landing in the world. A room has one size on a floor plan, yet in experience it can reach farther. We inhabit not only what is enclosed, but something of what we know lies outside.
 
 ## Ending
 
@@ -28,7 +28,7 @@ Christopher Alexander and collaborators, *A Pattern Language* (1977), pattern 13
 
 - The rejected historical book-report episode 7 and earlier replacement subjects "Let a good plan change" and "Let the chairs be different" failed because of exposition or overlap with published episodes 1, 4, and 6.
 - This pass challenges the previous draft's abstract "every room has two shapes" thesis and removes repeated accounts of imagined skies and surroundings. Instead the essay makes a testable, consequential distinction between *depiction* and *orientation*: a picture can show the same scene but, on its own, does not tell us where the surrounding place actually lies.
-- It also introduces an ordinary, possibly unattractive glimpse as a counterexample, preventing the essay from becoming a mere celebration of picturesque windows. The closing physical experiment is meant to produce a felt change in spatial perception instead of asking the listener to endorse the thesis.
+- It also introduces an ordinary, possibly unattractive glimpse as a counterexample, preventing the essay from becoming a mere celebration of picturesque windows. The closing physical experiment is meant to produce a felt change in spatial perception instead of asking the listener to endorse the thesis. A second close read tightened the two concluding paragraphs by removing explanations already implied by the stair, the wall, and the remembered direction.
 - Remaining literary question: the closing paragraph may still explain too much. Any next revision should cut or change an actual weak sentence, not chase a word target or replace a strong idea just for novelty.
 
 ## Editorial status
