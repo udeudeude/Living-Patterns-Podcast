@@ -20,21 +20,28 @@ def test_trial_sequence():
     show = json.loads((ROOT / "data/show.json").read_text(encoding="utf-8"))
     preview = json.loads((ROOT / "data/preview.json").read_text(encoding="utf-8"))
     control = json.loads((ROOT / "data/release-control.json").read_text(encoding="utf-8"))
-    # A withdrawn editorial run must not be rehearsed as if approved.
+    # With the rejected reserve permanently disabled, a separately reviewed
+    # episode can be published without reactivating the withdrawn batch.
     if control.get("enabled") is False:
-        assert [e["number"] for e in originals] == list(range(1, 7)), "Withdrawn episode remains published"
+        numbers = [e["number"] for e in originals]
+        assert len(originals) >= 6 and len(originals) <= LAST, "Published episode count outside pilot"
+        assert numbers == list(range(1, len(originals) + 1)), "Missing or duplicate published episode"
+        assert all(e["status"] == "published" for e in originals), "Unpublished episode in canonical feed"
         assert reserve == [], "Rejected reserve remains eligible for publication"
         assert not (ROOT / "2026-12-28-07-oregon-experiment-spacious-v4.mp3").exists(), "Rejected recording remains publicly hosted"
         validate(show, originals, preview)
         feed = ET.fromstring(build_feed(show, originals))
-        assert len(feed.findall("./channel/item")) == 6, "Feed contains a rejected episode"
-        try:
-            select_next(originals, reserve, datetime.now(timezone.utc))
-        except ValueError as exc:
-            assert "missing" in str(exc)
+        assert len(feed.findall("./channel/item")) == len(originals), "Feed doesn't match published episodes"
+        if len(originals) < LAST:
+            try:
+                select_next(originals, reserve, datetime.now(timezone.utc))
+            except ValueError as exc:
+                assert "missing" in str(exc)
+            else:
+                raise AssertionError("Withdrawn reserve produced a release candidate")
         else:
-            raise AssertionError("Withdrawn reserve produced a release candidate")
-        print("PASS: editorial hold; six original episodes; no rejected MP3 or eligible release")
+            assert select_next(originals, reserve, datetime.now(timezone.utc)) is None
+        print(f"PASS: editorial hold and {len(originals)} separately reviewed episodes; no rejected reserve")
         return
     # On a release PR, canonical data already contains episode 7 (and later
     # releases). The rehearsal must remain valid throughout the trial, not
