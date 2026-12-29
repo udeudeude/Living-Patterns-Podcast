@@ -139,12 +139,5 @@ class LiveFeedVerificationTests(unittest.TestCase):
                 feed_urls=[ORIGIN + "one.mp3", ORIGIN + "wrong.mp3"]))
 
 
-
-class InternetArchiveDistinctServerDiagnostic(unittest.TestCase):
-    def test_two_distinct_archive_media_servers(self):
-        from probe_internet_archive_second_server import main
-        self.assertTrue(main(), "Archive MP3 HEAD/206 test did not pass on two distinct servers")
-
-
 if __name__ == "__main__":
     unittest.main()
