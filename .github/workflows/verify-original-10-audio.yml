@@ -28,8 +28,10 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: Require actual FFmpeg and FFprobe
+      - name: Install FFmpeg tools for independent audio decoding
         run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
           command -v ffmpeg
           command -v ffprobe
       - name: Verify pinned original manuscript, scoring, narration and legacy gate
