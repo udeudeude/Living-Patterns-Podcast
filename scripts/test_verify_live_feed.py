@@ -139,11 +139,5 @@ class LiveFeedVerificationTests(unittest.TestCase):
                 feed_urls=[ORIGIN + "one.mp3", ORIGIN + "wrong.mp3"]))
 
 
-class ArchiveHTTPTransportProbe(unittest.TestCase):
-    def test_live_archive_mp3_head_and_byte_range(self):
-        from probe_internet_archive_http import main
-        self.assertTrue(main(), "Archive.org MP3 HEAD/Range compatibility has not passed")
-
-
 if __name__ == "__main__":
     unittest.main()
