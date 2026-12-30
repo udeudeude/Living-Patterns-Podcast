@@ -133,7 +133,13 @@ def process(ep):
             raise ValueError("Archive unlisted episode missing noindex; refusing silent reuse")
         files = get_remote_metadata(identifier).get("files", [])
         if not any(f.get("name") == name for f in files):
-            raise ValueError("Archive identifier exists but approved original MP3 absent; will NOT overwrite")
+            remote_state = get_remote_metadata(identifier)
+            pending = bool(remote_state.get("pending_tasks"))
+            task_status = [str(t.get("status", "")) for t in remote_state.get("tasks", [])][:5]
+            raise ValueError(
+                f"Archive item exists but approved MP3 absent; no reupload. "
+                f"Server processing pending={pending}, task_status={task_status}"
+            )
     else:
         if any(not os.environ.get(k) for k in ("IA_ACCESS_KEY_ID", "IA_SECRET_ACCESS_KEY")):
             raise ValueError("Missing required GitHub encrypted Archive credentials")
@@ -184,14 +190,20 @@ def main():
               "podcast_feed_modified": False, "results": []}
     try:
         for ep in approved:
-            info = process(ep)
+            try:
+                info = process(ep)
+                print("ARCHIVE_SHADOW_PASS " + json.dumps(info, sort_keys=True), flush=True)
+            except Exception as err:
+                info = {"number": ep["number"], "title": ep["title"],
+                        "status": "NOT_VERIFIED", "error": str(err)[:300]}
+                print("ARCHIVE_SHADOW_PENDING_OR_FAILED " + json.dumps(info, sort_keys=True), flush=True)
             output["results"].append(info)
-            print("ARCHIVE_SHADOW_PASS " + json.dumps(info, sort_keys=True), flush=True)
-        output["success"] = True
+        output["success"] = all(x.get("status") == "PASS" for x in output["results"])
     finally:
         OUTPUT.write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if not output["success"]:
+        raise RuntimeError("At least one Archive shadow episode is not yet verified; see ledger. Other episodes were still tested.")
     print(f"ARCHIVE_SHADOW_COMPLETE {len(output['results'])} published masters checked", flush=True)
-
 
 if __name__ == "__main__":
     main()
