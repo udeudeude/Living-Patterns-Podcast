@@ -248,5 +248,41 @@
       "source_url": "https://freesound.org/people/Pfannkuchn/sounds/457616/",
       "license": "CC0"
     }
+  },
+  {
+    "number": 8,
+    "status": "published",
+    "title": "Give the room another direction of light",
+    "description": "Brightness is a quantity, but light also has a direction. A room becomes easier to inhabit when daylight reaches people from more than one side.",
+    "reflection": [
+      "A room can be bright and still make it difficult to see. Stand beside its one large window and the far wall may seem dull; turn toward that window and a visitor's face becomes a silhouette. The quantity of daylight is not the problem. The room has been given light, but nearly all of it arrives from one direction.",
+      "Light does not simply fill space. It gives things a position in relation to one another. A face has a lit side and a shaded side. A book may be easy to read in one chair and uncomfortable in another. If daylight enters from a second wall, even through a modest window, those divisions can soften. People can turn toward each other without choosing between glare and gloom.",
+      "This helps explain a curious failure of grand windows. One enormous view may be the spectacle of a room while making the rest harder to inhabit. A smaller opening around a corner can do less for the photograph and more for the people. It brightens the surfaces around the first window, reducing the harsh contrast between wall and sky. The room no longer demands that everyone face its brightest wall.",
+      "Not every room permits another window. Neighbouring buildings, privacy, and the shape of the house impose real limits. But the question remains useful when the walls cannot change. Moving a table, brightening the wall opposite a window, or turning a chair alters what light does between people. We usually ask whether a room is bright enough. It may be wiser to ask whether its light lets us inhabit it from more than one position."
+    ],
+    "ending_label": "Here's a small practice to try.",
+    "ending": "Spend a moment in a familiar room when daylight is strong. Move to two different seats. Notice how the faces, corners, and sense of invitation change.",
+    "guid": "living-patterns-approved-episode-08-2026-12-30",
+    "published_at": "2026-12-30T13:05:08.759070Z",
+    "updated_at": "2026-12-30T13:05:08.759070Z",
+    "audio": "2026-12-30-08-give-the-room-another-direction-of-light-spacious-v4.mp3",
+    "duration": "3:39",
+    "tags": [
+      "light on two sides",
+      "glare",
+      "inhabited rooms"
+    ],
+    "related": [
+      2,
+      5
+    ],
+    "concept_note": "From Christopher Alexander and collaborators, A Pattern Language (1977), pattern 159, Light on Two Sides of Every Room, pp. 746-751. Light from several directions reduces glare and lets people face one another.",
+    "ambience": {
+      "label": "Morning birds in a Nashville city park",
+      "creator": "BenHarmSound",
+      "source_url": "https://freesound.org/people/BenHarmSound/sounds/805671/",
+      "license": "CC0",
+      "license_url": ""
+    }
   }
 ]
