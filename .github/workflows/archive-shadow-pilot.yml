@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'data/episodes.json'
+      - 'scripts/archive_shadow_pilot.py'
       - '.github/workflows/archive-shadow-pilot.yml'
   schedule:
     - cron: '15 12 * * *'
