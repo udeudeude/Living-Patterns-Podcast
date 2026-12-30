@@ -1,5 +1,8 @@
 name: Prepare approved episode 8 for protected-main review
 on:
+  push:
+    branches:
+      - operation/trigger-episode-08-stage-20261230
   schedule:
     # 07:13 / 08:13 Eastern Standard Time. Both are AFTER E07's 20-hour gap.
     - cron: '13 12 * * *'
