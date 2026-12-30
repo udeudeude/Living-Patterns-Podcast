@@ -1,6 +1,4 @@
-# Living Patterns: card-free audio-hosting decision research
-
-**Status:** Research-backed shortlist, **not an activated/verified external hosting service**. Dated December 29, 2026. The ten-day pilot remains on the current existing feed and does not require changing hosting mid-run.
+# Living Patterns: card-free audio-hosting decision research\n\n> **Decision update, December 29, 2026:** Internet Archive has now been **selected** as the intended long-term card-free audio host after user-authorized uploading and actual Apple Podcasts app tests. Authenticated original test recording uploaded and verified in [GitHub Actions run 52630659658](https://github.com/udeudeude/Living-Patterns-Podcast/actions/runs/52630659658); real iPhone playback, seeking and offline download were each confirmed successful by the user. See [the canonical adopted-host decision on main](https://github.com/udeudeude/Living-Patterns-Podcast/blob/main/docs/AUDIO_HOSTING_DECISION.md). The comparison below is the earlier research, retained for provenance. Production migration and public year launch remain separate later stages; current ten-day trial unchanged.\n\n**Status:** Research-backed shortlist, **not an activated/verified external hosting service**. Dated December 29, 2026. The ten-day pilot remains on the current existing feed and does not require changing hosting mid-run.
 
 ## Nonnegotiable requirements
 
