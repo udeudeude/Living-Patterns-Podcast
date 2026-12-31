@@ -23,7 +23,7 @@ jobs:
       - name: Audit newest episode only when a release or media verifier changes
         if: github.event_name == 'push'
         run: |
-          if git diff --name-only HEAD^ HEAD | grep -Eq '^(data/episodes\.json|\.github/workflows/verify-live-feed\.yml|scripts/audit_live_media\.py); then
+          if git diff --name-only HEAD^ HEAD | grep -Fqx -e data/episodes.json -e .github/workflows/verify-live-feed.yml -e scripts/audit_live_media.py; then
             python3 scripts/audit_live_media.py --latest-only
           else
             echo 'Unchanged episode masters: no repeated full audio verification.'
