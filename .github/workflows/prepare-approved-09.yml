@@ -1,5 +1,8 @@
 name: Prepare approved episode 9 for protected-main review
 on:
+  push:
+    branches:
+      - operation/trigger-approved-09-20261231
   schedule:
     # 07:13/08:13 EST, and never before Dec 31; exact approved E08 is required.
     - cron: '13 12 * * *'
