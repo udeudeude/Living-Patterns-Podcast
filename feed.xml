@@ -6,7 +6,7 @@
   <description>Original short daily reflections on Christopher Alexander's living structure, wholeness, patterns, construction, repair, participation, and the fit between human life and place.</description>
   <language>en-gb</language>
   <copyright>© 2026 Daily Living Patterns</copyright>
-  <lastBuildDate>Wed, 30 Dec 2026 13:05:08 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 13:38:29 GMT</lastBuildDate>
   <atom:link href="https://udeudeude.github.io/Living-Patterns-Podcast/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-original-type.jpg</url><title>Living Patterns</title><link>https://udeudeude.github.io/Living-Patterns-Podcast/</link></image>
   <itunes:author>Daily Living Patterns</itunes:author>
@@ -15,6 +15,35 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-original-type.jpg"/>
   <itunes:category text="Arts"><itunes:category text="Design"/></itunes:category>
+  <item>
+    <title>Let Privacy Arrive Gradually</title>
+    <description>A private place is not made by a closed door alone. A gentle progression from shared to intimate spaces lets people approach and withdraw without awkward refusals.</description>
+    <content:encoded><![CDATA[Privacy is rarely a door alone. A closed room immediately beside a busy entrance can feel less private than a chair half-sheltered at the far end of a shared space. Our sense of exposure changes before we cross any obvious boundary. A turn in a passage, a change of light, or the quieting of footsteps can tell us that we are moving closer to something personal.
+
+A hospitable place often has several degrees of welcome. There may be a porch where anyone can pause, a room where visitors are received, a kitchen into which friends drift, and a corner where conversation becomes quieter. These do not need to be separated by locks. Their arrangement makes different kinds of closeness possible without requiring anyone to announce the rules.
+
+When the order is confused, ordinary encounters become difficult. A visitor may arrive directly in the middle of a household's private life. Someone seeking a moment alone may have to cross the busiest room to reach it. Privacy then depends on a series of refusals: not here, not now, please leave. The place has failed to offer a gentler way of making distinctions.
+
+Something similar occurs in conversation. A difficult confidence seldom begins with the most private thought. People approach it through smaller exchanges, testing whether attention and trust are present. We need the freedom both to come closer and to stop where we are. A good sequence of places can offer the same freedom without words.
+
+Here's a small practice to try.
+Notice the journey from the most public to the most private part of a familiar place. Where can someone pause, join in, or quietly withdraw? Which of those choices has the arrangement forgotten?
+
+Concept note: An original reflection after Christopher Alexander and collaborators, A Pattern Language (1977), pattern 127, Intimacy Gradient: a sequence of degrees of welcome is more humane than binary inclusion.
+
+Ambience: Light rain on an awning by prtsfr (https://freesound.org/people/prtsfr/sounds/849799/), CC0.]]></content:encoded>
+    <link>https://udeudeude.github.io/Living-Patterns-Podcast/</link>
+    <guid isPermaLink="false">living-patterns-approved-episode-09-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 13:38:29 GMT</pubDate>
+    <enclosure url="https://udeudeude.github.io/Living-Patterns-Podcast/2026-12-31-09-let-privacy-arrive-gradually-spacious-v4.mp3" length="3417277" type="audio/mpeg"/>
+    <itunes:title>Let Privacy Arrive Gradually</itunes:title>
+    <itunes:author>Daily Living Patterns</itunes:author>
+    <itunes:summary>A private place is not made by a closed door alone. A gentle progression from shared to intimate spaces lets people approach and withdraw without awkward refusals.</itunes:summary>
+    <itunes:duration>3:34</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Give the room another direction of light</title>
     <description>Brightness is a quantity, but light also has a direction. A room becomes easier to inhabit when daylight reaches people from more than one side.</description>

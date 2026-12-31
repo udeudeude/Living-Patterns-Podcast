@@ -284,5 +284,41 @@
       "license": "CC0",
       "license_url": ""
     }
+  },
+  {
+    "number": 9,
+    "status": "published",
+    "title": "Let Privacy Arrive Gradually",
+    "description": "A private place is not made by a closed door alone. A gentle progression from shared to intimate spaces lets people approach and withdraw without awkward refusals.",
+    "reflection": [
+      "Privacy is rarely a door alone. A closed room immediately beside a busy entrance can feel less private than a chair half-sheltered at the far end of a shared space. Our sense of exposure changes before we cross any obvious boundary. A turn in a passage, a change of light, or the quieting of footsteps can tell us that we are moving closer to something personal.",
+      "A hospitable place often has several degrees of welcome. There may be a porch where anyone can pause, a room where visitors are received, a kitchen into which friends drift, and a corner where conversation becomes quieter. These do not need to be separated by locks. Their arrangement makes different kinds of closeness possible without requiring anyone to announce the rules.",
+      "When the order is confused, ordinary encounters become difficult. A visitor may arrive directly in the middle of a household's private life. Someone seeking a moment alone may have to cross the busiest room to reach it. Privacy then depends on a series of refusals: not here, not now, please leave. The place has failed to offer a gentler way of making distinctions.",
+      "Something similar occurs in conversation. A difficult confidence seldom begins with the most private thought. People approach it through smaller exchanges, testing whether attention and trust are present. We need the freedom both to come closer and to stop where we are. A good sequence of places can offer the same freedom without words."
+    ],
+    "ending_label": "Here's a small practice to try.",
+    "ending": "Notice the journey from the most public to the most private part of a familiar place. Where can someone pause, join in, or quietly withdraw? Which of those choices has the arrangement forgotten?",
+    "guid": "living-patterns-approved-episode-09-2026-12-31",
+    "published_at": "2026-12-31T13:38:29.105482Z",
+    "updated_at": "2026-12-31T13:38:29.105482Z",
+    "audio": "2026-12-31-09-let-privacy-arrive-gradually-spacious-v4.mp3",
+    "duration": "3:34",
+    "tags": [
+      "intimacy gradient",
+      "privacy",
+      "degrees of welcome"
+    ],
+    "related": [
+      5,
+      8
+    ],
+    "concept_note": "An original reflection after Christopher Alexander and collaborators, A Pattern Language (1977), pattern 127, Intimacy Gradient: a sequence of degrees of welcome is more humane than binary inclusion.",
+    "ambience": {
+      "label": "Light rain on an awning",
+      "creator": "prtsfr",
+      "source_url": "https://freesound.org/people/prtsfr/sounds/849799/",
+      "license": "CC0",
+      "license_url": ""
+    }
   }
 ]
