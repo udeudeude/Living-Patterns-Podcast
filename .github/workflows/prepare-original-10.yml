@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
   pull-requests: read
 concurrency:
   group: living-patterns-original-episode-10-release
@@ -24,6 +25,10 @@ jobs:
         run: python3 scripts/check_original_10_asset.py
       - name: Enforce E09 published, different Eastern date and twenty-hour gap
         run: python3 scripts/prepare_original_10_release.py
+      - name: Enforce 20 full hours since PRECEDING ACTUAL Pages deployment (not metadata)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/enforce_actual_pages_gap.py 10
       - name: Commit only a single stage candidate, never publish protected main
         run: |
           if git diff --quiet -- data/episodes.json feed.xml preview-feed.xml index.html; then
