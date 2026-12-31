@@ -2,8 +2,8 @@
 """Mirror only ALREADY PUBLISHED, approved episode 7-16 MP3s to Internet Archive.
 
 This is a shadow test of REAL mastered podcast audio. It NEVER edits RSS, original
-MP3 files, episode metadata, or Archive items that already exist. Reruns
-reverify rather than overwrite. Runs only on protected main with Actions secrets.
+MP3 files, episode metadata, or Archive items that already exist. Reruns perform lightweight Archive checksum / seeking checks rather than repeated
+whole-media downloads, and never overwrite. Runs only on protected main with Actions secrets.
 """
 import hashlib
 import json
@@ -60,7 +60,10 @@ def local_master(ep):
     return path, digest
 
 
-def remote_check(identifier, name, local, digest):
+def remote_check(identifier, name, local, digest, full_download=True):
+    """Verify every new upload completely; existing mirrors with Archive's
+    stored whole-file checksums and three exact seek probes, avoiding repeated
+    transfer and hashing of unchanged remote audio."""
     url = f"https://archive.org/download/{quote(identifier)}/{quote(name)}"
     size = local.stat().st_size
     with request(url, method="HEAD") as response:
@@ -79,15 +82,40 @@ def remote_check(identifier, name, local, digest):
         with local.open("rb") as original:
             original.seek(pos)
             assert received == original.read(1024), "Archive range differs from master"
-    with request(url, timeout=70) as response:
-        assert response.status == 200, "Archive whole-file download failed"
-        remote = hashlib.sha256()
-        while chunk := response.read(512 * 1024):
-            remote.update(chunk)
-    assert remote.hexdigest() == digest, "Archive full MP3 hash differs from approved master"
-    return {"url": url, "sha256": digest, "bytes": size, "head": 200,
-            "range_statuses": [206, 206, 206], "full_hash_matches": True}
-
+    details = {"url": url, "sha256": digest, "bytes": size, "head": 200,
+               "range_statuses": [206, 206, 206]}
+    if full_download:
+        with request(url, timeout=70) as response:
+            assert response.status == 200, "Archive whole-file download failed"
+            remote = hashlib.sha256()
+            while chunk := response.read(512 * 1024):
+                remote.update(chunk)
+        assert remote.hexdigest() == digest, "Archive full MP3 hash differs from approved master"
+        return {**details, "verification_mode": "new_upload_full_remote_sha256",
+                "full_hash_matches": True}
+    # The item's server-recorded whole-file checksums are enough to monitor
+    # an already existing, previously verified master. This is deliberately
+    # not reported as a repeat full HTTP download / SHA-256 verification.
+    records = [x for x in get_remote_metadata(identifier).get("files", [])
+               if x.get("name") == name]
+    assert len(records) == 1, "Archive master missing from file inventory"
+    record = records[0]
+    assert str(record.get("size")) == str(size), "Archive recorded original size differs"
+    proofs = []
+    for algorithm in ("sha1", "md5"):
+        expected = str(record.get(algorithm, "")).lower().strip()
+        if not expected:
+            continue
+        h = hashlib.new(algorithm)
+        with local.open("rb") as original:
+            for chunk in iter(lambda: original.read(512 * 1024), b""):
+                h.update(chunk)
+        assert h.hexdigest() == expected, f"Archive recorded {algorithm} differs from original master"
+        proofs.append(algorithm)
+    assert proofs, "Archive did not provide a whole-file checksum for lightweight verification"
+    return {**details, "verification_mode": "existing_item_archive_checksum_and_exact_206",
+            "archive_original_checksums_matched": proofs,
+            "full_remote_download_this_run": False}
 
 def metadata_for(ep):
     ambience = ep.get("ambience") or {}
@@ -166,7 +194,7 @@ def process(ep):
                 collections = [collections]
             if md.get("mediatype") != "audio" or "noindex" not in md or "opensource_audio" not in collections:
                 raise ValueError("Archive returned unexpected metadata or missing noindex")
-            audio = remote_check(identifier, name, local, digest)
+            audio = remote_check(identifier, name, local, digest, full_download=not remote_was_present)
             return {"number": ep["number"], "title": ep["title"], "archive_id": identifier,
                     "existing_item": remote_was_present,
                     "upload_or_lookup_seconds": upload_or_lookup_seconds,
