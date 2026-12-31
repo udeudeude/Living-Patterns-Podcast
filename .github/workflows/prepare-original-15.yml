@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
   pull-requests: read
 concurrency:
   group: living-patterns-original-episode-15-release
@@ -24,6 +25,10 @@ jobs:
         run: python3 scripts/check_original_15_asset.py
       - name: Require original E14 published, new Eastern day and >=20h
         run: python3 scripts/prepare_original_15_release.py
+      - name: Enforce 20 full hours since PRECEDING ACTUAL Pages deployment (not metadata)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/enforce_actual_pages_gap.py 15
       - name: Stage E15 only on its separate branch; no unreviewed release
         run: |
           if git diff --quiet -- data/episodes.json feed.xml preview-feed.xml index.html; then
