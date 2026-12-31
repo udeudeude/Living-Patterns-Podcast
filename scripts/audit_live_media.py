@@ -118,5 +118,9 @@ def audit_media(episodes, origin=ORIGIN, opener=urlopen, root=ROOT):
 if __name__ == "__main__":
     import json
     episodes = json.loads((ROOT / "data/episodes.json").read_text(encoding="utf-8"))
+    import sys
+    if "--latest-only" in sys.argv:
+        assert len(episodes) > 0 and all(ep.get("status") == "published" for ep in episodes)
+        episodes = [episodes[-1]]
     count = audit_media(episodes)
     print(f"PASS: {count} deployed audio files fully verified byte-for-byte", flush=True)
