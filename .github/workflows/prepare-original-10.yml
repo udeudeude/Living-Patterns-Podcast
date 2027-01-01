@@ -1,5 +1,8 @@
 name: Prepare original episode 10 for protected-main review
 on:
+  push:
+    branches:
+      - operation/trigger-original-10-20270101
   schedule:
     # After Jan 1 2027, 07:13/08:13 Eastern when the preceding 9 are complete.
     - cron: '13 12 * * *'
