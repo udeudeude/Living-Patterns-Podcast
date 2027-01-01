@@ -76,7 +76,7 @@ class ActualPagesClockTests(unittest.TestCase):
         previous[-1]["published_at"] = "2027-01-01T11:00:00Z"
         candidate = copy.deepcopy(CANDIDATE)
         candidate[-2]["published_at"] = previous[-1]["published_at"]
-        with self.assertRaisesRegex(RuntimeError, "same Eastern calendar day"):
+        with self.assertRaisesRegex(RuntimeError, "this Eastern calendar day"):
             validate(10, candidate, previous, NOW, api)
 
 
