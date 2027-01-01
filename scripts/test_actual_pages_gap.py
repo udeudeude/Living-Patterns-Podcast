@@ -73,7 +73,7 @@ class ActualPagesClockTests(unittest.TestCase):
 
     def test_cross_day_calendar_rule(self):
         previous = copy.deepcopy(ORIGINAL)
-        previous[-1]["published_at"] = "2027-01-01T00:00:00Z"
+        previous[-1]["published_at"] = "2027-01-01T11:00:00Z"
         with self.assertRaisesRegex(RuntimeError, "same Eastern calendar day"):
             validate(10, CANDIDATE, previous, NOW, api)
 
