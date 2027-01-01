@@ -6,7 +6,7 @@
   <description>Original short daily reflections on Christopher Alexander's living structure, wholeness, patterns, construction, repair, participation, and the fit between human life and place.</description>
   <language>en-gb</language>
   <copyright>© 2026 Daily Living Patterns</copyright>
-  <lastBuildDate>Thu, 31 Dec 2026 13:38:29 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 13:28:28 GMT</lastBuildDate>
   <atom:link href="https://udeudeude.github.io/Living-Patterns-Podcast/feed.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-original-type.jpg</url><title>Living Patterns</title><link>https://udeudeude.github.io/Living-Patterns-Podcast/</link></image>
   <itunes:author>Daily Living Patterns</itunes:author>
@@ -15,6 +15,33 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:image href="https://udeudeude.github.io/Living-Patterns-Podcast/living-patterns-cover-20261213-original-type.jpg"/>
   <itunes:category text="Arts"><itunes:category text="Design"/></itunes:category>
+  <item>
+    <title>Let the chairs disagree</title>
+    <description>The same person can need several different chairs in a single day. Variety in a room is less a decorative choice than an acknowledgement of changing bodies and moods.</description>
+    <content:encoded><![CDATA[At the end of dinner, someone turns a dining chair sideways and leans an arm across its back. Another person leaves the table for the deeper chair near the wall. Nothing has been announced, but the furniture has begun to register a change of occasion. Eating together required people to face the same centre. Conversation no longer does.
+
+Matching chairs make sense around a table. They allow a shared activity to proceed without much negotiation. Trouble starts when the logic of a matching set becomes the logic of an entire room. A tall stool permits a passing remark without a commitment to stay. A low, soft chair lets somebody settle into listening. A firm chair with arms can make standing again easier. And the same person may want all three before the evening is over.
+
+These differences are easy to dismiss as variations in taste. Yet the right chair is not a fixed answer to a fixed person. The same body can be alert, exhausted, restless, in pain, or simply unwilling to sit the same way for another hour. The chair that was right at breakfast may be wrong by nightfall. Nothing has happened to the chair; it is the life arriving in it that has changed.
+
+An orderly row is useful when everybody needs to face one direction. Elsewhere it may ask people to remain in the same posture long after the moment has changed. We notice the failure when someone brings a chair from the kitchen, adds a cushion, or shifts to the floor after a long evening. These small improvisations are often tidied away afterward. But they may be the most accurate account of what the room was missing. A room with several kinds of chair leaves its occupants free to change their minds.
+
+Here's a small practice to try.
+At the next gathering that lasts longer than expected, notice which chairs people move, exchange, or avoid once the occasion becomes informal. What do their small corrections make possible?
+
+Concept note: An original interpretation of Christopher Alexander and collaborators, A Pattern Language (1977), pattern 251, Different Chairs: different postures and changing bodily needs require varied seating.]]></content:encoded>
+    <link>https://udeudeude.github.io/Living-Patterns-Podcast/</link>
+    <guid isPermaLink="false">living-patterns-original-episode-10-2027</guid>
+    <pubDate>Fri, 01 Jan 2027 13:28:28 GMT</pubDate>
+    <enclosure url="https://udeudeude.github.io/Living-Patterns-Podcast/2027-01-01-10-let-the-chairs-disagree-spacious-v4.mp3" length="3826459" type="audio/mpeg"/>
+    <itunes:title>Let the chairs disagree</itunes:title>
+    <itunes:author>Daily Living Patterns</itunes:author>
+    <itunes:summary>The same person can need several different chairs in a single day. Variety in a room is less a decorative choice than an acknowledgement of changing bodies and moods.</itunes:summary>
+    <itunes:duration>3:59</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Let Privacy Arrive Gradually</title>
     <description>A private place is not made by a closed door alone. A gentle progression from shared to intimate spaces lets people approach and withdraw without awkward refusals.</description>
