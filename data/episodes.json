@@ -349,5 +349,34 @@
       9
     ],
     "concept_note": "An original interpretation of Christopher Alexander and collaborators, A Pattern Language (1977), pattern 251, Different Chairs: different postures and changing bodily needs require varied seating."
+  },
+  {
+    "number": 11,
+    "status": "published",
+    "title": "A bridge for five minutes",
+    "description": "The difference between a playground and an adventure playground is partly who gets to change the rules. An unfinished place can give children authority over what happens next.",
+    "reflection": [
+      "A child puts a plank across a muddy rut. Five minutes earlier it was a ramp for a toy truck. Now two other children have declared the rut a river and the plank its only crossing. A grown-up who brings a neat little bridge might solve the apparent problem and end the game. What matters is not that the children have found a bridge. It is that they have decided what counts as a river.",
+      "Finished playgrounds come with verbs attached: climb here, swing there, slide down. There is pleasure in all of those, and skill in learning them. But the equipment keeps its identity while the children grow older and braver. Loose things behave differently. A board, a bucket, a length of rope, or a box gives no single instruction. To make a game together, the children have to work out what each thing might become. That argument, with its sudden changes and improvised agreements, is part of the play.",
+      "From a distance this can look like an afternoon of unfinished work. A fort falls down, a plan is abandoned, and the carefully arranged stones are scattered. The adult instinct is to restore order, or to help complete what was begun. Yet the little settlement was never meant to be permanent. Its value lay partly in the power to dismantle it. A child learns that the world can answer back, that a friend can propose a different use, and that an arrangement can be revised without being a failure.",
+      "Of course a place for children needs care. Loose materials have to be suitable for their age, and freedom from a fixed programme is not freedom from hazards. But care and prescription are different acts. One protects the possibility of invention; the other specifies the invention in advance. We tend to judge a playground by what has been installed. The more revealing question may be what its children can alter."
+    ],
+    "ending_label": "Here's a small practice to try.",
+    "ending": "When you next pass somewhere children are making a game, notice the object that changes its purpose. What new possibility did that small change create?",
+    "guid": "living-patterns-original-episode-11-2027",
+    "published_at": "2027-01-02T13:35:07.156751Z",
+    "updated_at": "2027-01-02T13:35:07.156751Z",
+    "audio": "2027-01-02-11-a-bridge-for-five-minutes-spacious-v4.mp3",
+    "duration": "4:07",
+    "tags": [
+      "adventure playground",
+      "children's authorship",
+      "improvisation"
+    ],
+    "related": [
+      6,
+      10
+    ],
+    "concept_note": "An original reflection after Christopher Alexander and collaborators, A Pattern Language (1977), pattern 73, Adventure Playground: children need suitable loose materials they can rearrange and reinvent."
   }
 ]
